@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美股盘后与亚太盘前速览 · 2026-12-17（周四）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;padding:16px;}
+header{text-align:center;margin-bottom:14px;}
+h1{color:#d4af37;font-size:22px;letter-spacing:1px;}
+.meta{color:var(--muted);font-size:12.5px;margin-top:6px;text-align:left;max-width:900px;margin-left:auto;margin-right:auto;}
+.notice{background:var(--card2);border:1px solid var(--line);border-left:3px solid #d4af37;border-radius:8px;padding:10px 14px;font-size:12.5px;color:var(--muted);margin-top:10px;text-align:left;max-width:900px;margin-left:auto;margin-right:auto;}
+h2{font-size:17px;margin:26px 0 10px;padding-left:10px;border-left:4px solid #d4af37;color:var(--txt);}
+h2.small{font-size:14px;color:#c9d1d9;border-left-color:#6e7681;}
+.half{margin:30px 0 8px;padding:10px 14px;background:linear-gradient(90deg,rgba(212,175,55,.18),transparent);border-top:1px solid #d4af37;border-bottom:1px solid #d4af37;font-size:16px;font-weight:700;color:#d4af37;letter-spacing:2px;text-align:center;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px;}
+.tbl-wrap{overflow-x:auto;margin:8px 0;}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px;}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;color:#c9d1d9;}
+tbody td{padding:7px 9px;border-bottom:1px solid #21262d;vertical-align:top;}
+tbody td:first-child{position:sticky;left:0;background:var(--card);}
+.up{color:var(--up);font-weight:700;}
+.down{color:var(--down);font-weight:700;}
+.na{color:var(--muted);font-style:italic;}
+.mut{color:var(--muted);font-size:12px;}
+.pill{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:10px;margin:2px 4px 2px 0;border:1px solid var(--line);white-space:nowrap;}
+.p-up{color:#ff7b72;border-color:#8a3a3a;background:rgba(255,92,92,.10);}
+.p-down{color:#3ddc97;border-color:#2a6e52;background:rgba(38,194,129,.10);}
+.p-neutral{color:#8b949e;border-color:#444c56;background:rgba(139,148,158,.10);}
+.p-watch{color:#e3b341;border-color:#7a5c16;background:rgba(227,179,65,.10);}
+.p-funds{color:#79b8ff;border-color:#2c5a88;background:rgba(121,184,255,.10);}
+.p-var{color:#d2a8ff;border-color:#6e4a8a;background:rgba(210,168,255,.10);}
+.p-ah{color:#ffa657;border-color:#8a5a20;background:rgba(255,166,87,.10);}
+.tag-new{display:inline-block;font-size:10px;color:#3ddc97;border:1px solid #2a6e52;border-radius:4px;padding:0 5px;margin-left:5px;vertical-align:middle;}
+.tag-cont{display:inline-block;font-size:10px;color:#8b949e;border:1px solid #444c56;border-radius:4px;padding:0 5px;margin-left:5px;vertical-align:middle;}
+.tbc{background:#1b1f27;border:1px solid #30363d;border-left:3px solid #6e7681;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px;color:#9ea7b3;}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0;}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:10px 12px;}
+.kpi .k1{color:var(--muted);font-size:11.5px;}
+.kpi .k2{font-size:16px;font-weight:700;margin-top:3px;}
+.kpi .k3{font-size:11px;color:var(--muted);margin-top:3px;}
+.op{font-size:13.5px;}
+.b{font-weight:700;}
+nav{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.5px;margin-top:12px;}
+nav a{color:#79b8ff;text-decoration:none;margin-right:6px;white-space:nowrap;}
+.last{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:13px;margin-top:12px;}
+footer{margin-top:24px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:12px;}
+section{margin-bottom:8px;}
+</style>
+</head>
+<body>
+<header>
+<h1>美股盘后与亚太盘前速览 · 2026-12-17（周四）</h1>
+<div class="meta">
+第一行：北京 09:00 推送 · 美股：美东 12-16（周三）收盘 / 盘后快照截至北京 09:00 · 日韩：当地 10:00 盘中 · A股/港股：盘前 · 数据口径：腾讯自选股 / 英为财情 / 东方财富 / 智通财经 / 第一财经 / 富途 / 金十 / 华尔街见闻 / 公司公告（本期实际以多源检索转述为主，详见正文标注）
+</div>
+<div class="notice">
+<b>数据说明提示条：</b>美股收盘数据截至美东 12-16 16:00（冬令时，北京 09:00 = 美东 12-16 20:00，盘后交易刚结束，盘后快照截至北京 09:00，盘后流动性较低、波动可能放大）；日韩为北京 08:01—08:10 快照（当地 09:01—09:10）盘中数据、<b>非收盘</b>、非 09:00 整点，已如实标注；A股 09:00 未开盘、港股为开市前时段，均不含盘前涨跌幅；Crypto 为 7×24 交易，标注快照时点；涨红跌绿；本简报仅供信息整理，非投资建议。本期为准点轮次（09:00 开始执行）。
+</div>
+<nav>
+<b>锚点导航：</b><a href="#s0">速览</a>｜<a href="#h1">上半场·美股</a>｜<a href="#s1">一 收盘复盘</a>｜<a href="#s2">二 板块风格</a>｜<a href="#s3">三 七姐妹</a>｜<a href="#s4">四 半导科技</a>｜<a href="#s5">五 医疗</a>｜<a href="#s6">六 全市场</a>｜<a href="#s7">七 盘后财报</a>｜<a href="#s8">八 全天信息</a>｜<a href="#s9">九 次日关注</a>｜<a href="#h2">下半场·亚太</a>｜<a href="#s10">十 日韩盘中</a>｜<a href="#s11">十一 隔夜全球</a>｜<a href="#s12">十二 A股盘前</a>｜<a href="#s13">十三 港股盘前</a>｜<a href="#s14">十四 异动个股</a>｜<a href="#s15">十五 今晨信息</a>｜<a href="#s16">十六 开盘关注</a>
+</nav>
+</header>
+
+<h2 id="s0">60 秒速览</h2>
+<div class="card">
+<p>
+<span class="pill p-up">利好</span>美股止跌反弹：纳指 +1.48%、费半 +5.99% 创逾三周最大涨幅（美东 12-16 收盘）<span class="tag-new">新增</span><br>
+<span class="pill p-up">利好</span>苹果-美光 85 亿美元存储大单＋特朗普称愿向中国出口更多芯片，芯片股全面爆发<span class="tag-new">新增</span><br>
+<span class="pill p-up">利好</span>捷普 FY27Q1 超预期大涨 15% 并上调指引；OpenAI 传最快明年 2 月提交 IPO 申请<span class="tag-new">新增</span><br>
+<span class="pill p-watch">关注</span>美元 106.617 创 21 个月新高、现货金 3658 两周低、BTC 击穿 4.4 万美元<span class="tag-new">新增</span><br>
+<span class="pill p-up">利好</span>日韩高开：KOSPI 开 +2.7%~3% 后回落至 +2.47%，三星 +4%、SK海力士 +6%（08:10 快照）<span class="tag-new">新增</span><br>
+<span class="pill p-down">利空</span>港股昨日恒指 21,956.81 收创年内新低（盘中低 21,714），南向净买 65.07 亿托底<span class="tag-new">新增</span><br>
+<span class="pill p-var">变量</span>今晚欧央行/英央行决议、明日日央行（或加息至 1.5%）；A股缩量分化后看量能回补
+</p>
+<p class="last">美股最强主线：<b>存储/光通信</b>｜最弱板块：<b>中概金龙（−1.09%）</b>｜盘后最大变量：<b>欧英央行决议（今晚）</b>｜日韩盘中方向：<b>高开 +2.5% 附近（08:10 快照）</b>｜A股情绪：<b>分化</b>｜港股情绪：<b>偏弱·南向托底</b>｜今日最大变量：<b>欧英央行决议（今晚）＋A股半小时量能（09:30）</b></p>
+</div>
+
+<div class="half" id="h1">上半场 · 美股盘后（美东 12-16 周三交易日）</div>
+
+<h2 id="s1">一、美股收盘复盘</h2>
+<div class="card">
+<div class="kpis">
+<div class="kpi"><div class="k1">道琼斯（收盘 16:00 ET）</div><div class="k2 up">47,916.42 +0.43%</div><div class="k3">+202.91 点，终结连跌</div></div>
+<div class="kpi"><div class="k1">标普500（收盘 16:00 ET）</div><div class="k2 up">6,974.08 +1.17%</div><div class="k3">+80.62 点</div></div>
+<div class="kpi"><div class="k1">纳斯达克（收盘 16:00 ET）</div><div class="k2 up">23,448.50 +1.48%</div><div class="k3">+342.07 点，领涨</div></div>
+<div class="kpi"><div class="k1">费城半导体（收盘）</div><div class="k2 up">+5.99%</div><div class="k3">30 成分全涨，逾三周最大涨幅</div></div>
+<div class="kpi"><div class="k1">罗素2000</div><div class="k2 na">暂无</div><div class="k3">暂未取到</div></div>
+</div>
+<div class="kpis">
+<div class="kpi"><div class="k1">VIX（收盘）</div><div class="k2 na">暂无</div><div class="k3">暂未取到</div></div>
+<div class="kpi"><div class="k1">10Y 美债（美盘时段）</div><div class="k2 down">4.855%</div><div class="k3">+1bp+，收益率上行</div></div>
+<div class="kpi"><div class="k1">30Y 美债（美盘时段）</div><div class="k2 down">5.275%</div><div class="k3">+3bp+，盘中曾 +6bp 至 5.29%</div></div>
+<div class="kpi"><div class="k1">美元指数（尾市）</div><div class="k2 up">106.617 +0.85%</div><div class="k3">21 个月高点</div></div>
+<div class="kpi"><div class="k1">现货黄金（收盘）</div><div class="k2 down">3,658.31 −1.22%</div><div class="k3">盘中低 3,613.44，12-02 来最低</div></div>
+<div class="kpi"><div class="k1">WTI（收盘，两源分歧）</div><div class="k2 up">约 78.3—78.8</div><div class="k3">78.83 +0.63%（同花顺）vs 78.29 +3%（百家号）</div></div>
+<div class="kpi"><div class="k1">布伦特（收盘）</div><div class="k2 up">86.52 +4%</div><div class="k3">双源一致，大涨</div></div>
+<div class="kpi"><div class="k1">BTC（今晨快照）</div><div class="k2 down">约 4.4 万下方</div><div class="k3">击穿 4.4 万；年内累跌约 50%</div></div>
+<div class="kpi"><div class="k1">在岸人民币（03:00 夜盘收）</div><div class="k2 down">6.7130</div><div class="k3">较周二夜盘 −110 点</div></div>
+</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>市场情绪项</th><th>读数 / 状态</th><th>备注（来源与时间）</th></tr></thead>
+<tbody>
+<tr><td>上涨/下跌家数</td><td class="na">暂无</td><td class="mut">暂未取到</td></tr>
+<tr><td>板块广度</td><td class="up">费半 30 成分全涨</td><td class="mut">财联社 12-17 05:00；半导体为唯一明确广度扩张板块</td></tr>
+<tr><td>成交额/成交量变化</td><td class="na">暂无</td><td class="mut">全市场成交额 TOP20 未取得</td></tr>
+<tr><td>资金流向</td><td class="na">暂无</td><td class="mut">暂未取到</td></tr>
+<tr><td>盘中路径</td><td>高开冲高→数据后回落→尾盘拉回</td><td class="mut">开盘芯片股走强费半一度 +5%；零售持平/工业产值 −0.1%/30Y 上行后道指标普一度转跌（东财 12-16 23:30 道指 −0.06%）；尾盘收复</td></tr>
+</tbody></table></div>
+<p class="op"><span class="pill p-watch">观点</span><b>一句话总结：</b>这是一次「利率与美元新高压制下的硬科技反弹」——指数修复集中在存储/光通信/半导体这类有订单与现金流锚定的资产，而美元 21 个月新高、金价两周低、BTC 破位说明流动性并未放松，反弹属超跌修复而非风险偏好全面回升（依据：费半 +5.99% vs 金 −1.22%、美元 +0.85% 同日并存）。</p>
+<p class="mut">来源：财联社 12-17 05:00、网易/百家号 12-17 05:52、新浪美股 12-17 06:51、同花顺 12-17 07:34、东财「隔夜欧美」12-17 07:29。</p>
+</div>
+
+<h2 id="s2">二、板块与风格复盘</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>板块 / 方向</th><th>表现</th><th>代表个股</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>半导体（SOX）</td><td class="up">+5.99%</td><td>ARM/超微 +9%+、高通 +7.69%、美光 +7.87%、台积电 +5.04%</td><td class="mut">30 成分全涨；逾三周最大涨幅（财联社）</td></tr>
+<tr><td>存储/光通信</td><td class="up">大涨</td><td>Ciena +13%+、闪迪 +11.87%、希捷 +11.14%、西数 +11.06%</td><td class="mut">前两日重挫后报复性反弹；苹果-美光订单催化</td></tr>
+<tr><td>大型科技（七姐妹）</td><td>分化</td><td>NVDA +3.41%、META +3.07%、GOOGL-A +1.31% vs TSLA −0.72%、AAPL −0.34%</td><td class="mut">AI 硬件敞口越高弹性越大</td></tr>
+<tr><td>中概股（金龙）</td><td class="down">−1.09%</td><td>名创优品 −8%+、理想 −4%、小鹏 −3%+、腾讯音乐 −3%</td><td class="mut">与美股科技背离（新浪晨报 12-17 08:00，单源）</td></tr>
+<tr><td>欧股</td><td class="down">集体收跌</td><td>富时100 −1.02%、CAC40 −1.37%、DAX 跌（点位暂无）</td><td class="mut">PMI 六个月低点压制（央广财经早报 12-17 07:43）</td></tr>
+<tr><td>医疗/能源/金融/必需消费</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">板块完整榜单未取得</td></tr>
+</tbody></table></div>
+<p class="op"><span class="pill p-watch">观点</span><b>风格与轮动：</b>资金从「杀 AI 融资链」单日切换回「买 AI 硬件订单确定性」——捷普（代工/服务器）、美光-苹果（存储长单）代表的现金流型标的首日修复最强；但美元新高与金油同涨的再通胀组合未变，风格切换的持续性待今晚欧央行决议验证（依据：涨跌结构集中、防御与中概未跟随）。</p>
+<p class="mut">来源：财联社、新浪美股收盘点评（微博 12-17 06:51）、央广财经早报。</p>
+</div>
+
+<h2 id="s3">三、美股七姐妹收盘与盘后异动</h2>
+<div class="card">
+<div class="mut" style="margin-bottom:6px;">快照口径：收盘 16:00 ET / 盘后快照 北京 09:00（英伟达收盘价为按涨跌幅与上期收盘 119.22 推算，非官方）</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅</th><th>收盘价</th><th>盘后涨跌幅</th><th>盘后异动原因</th></tr></thead>
+<tbody>
+<tr><td>NVDA</td><td>英伟达</td><td class="up">+3.41%</td><td>约 123.3（推算）</td><td class="up">+1%+</td><td class="mut">止跌反弹：特朗普「愿向中国出口更多芯片」缓解出口与需求担忧；上期 −3.56% 创年内收盘新低 119.22 后修复（盘后口径：中新经纬 12-17 08:50）</td></tr>
+<tr><td>META</td><td>Meta</td><td class="up">+3.07%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">随 AI 硬件修复反弹（东财「隔夜欧美」）</td></tr>
+<tr><td>GOOGL</td><td>谷歌-A</td><td class="up">+1.31%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">随大盘修复</td></tr>
+<tr><td>MSFT</td><td>微软</td><td>持平</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">涨跌互现中偏平（东财口径「微软持平」）</td></tr>
+<tr><td>AMZN</td><td>亚马逊</td><td class="down">−0.23%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">随大盘波动</td></tr>
+<tr><td>AAPL</td><td>苹果</td><td class="down">−0.34%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">与美光达成 85 亿美元存储协议（成本锁定叙事）但股价微跌——合作支出前置（CNBC 12-17 07:20）</td></tr>
+<tr><td>TSLA</td><td>特斯拉</td><td class="down">−0.72%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">随大盘波动；Optimus 周产指引（明年 Q1 有望 1 万台/周）为后续变量（12-17 盘前资讯）</td></tr>
+</tbody></table></div>
+<p class="mut">来源：同花顺 12-17 07:34、东财「隔夜欧美」12-17 07:29、新浪美股（微博 12-17 07:48）、中新经纬 12-17 08:50。盘后报价为中新经纬盘后速递单源转述，仅供参考。</p>
+</div>
+
+<h2 id="s4">四、半导体与科技股收盘与盘后异动</h2>
+<div class="card">
+<div class="mut" style="margin-bottom:6px;">快照口径：收盘 16:00 ET / 盘后快照 北京 09:00；按涨幅排序；「盘后」列仅有权重的中新经纬盘后速递单源口径</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅</th><th>收盘价</th><th>盘后涨跌幅</th><th>异动原因</th></tr></thead>
+<tbody>
+<tr><td>ARM</td><td>ARM</td><td class="up">+9%+</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">半导体普涨领先梯队（财联社）</td></tr>
+<tr><td>SMCI</td><td>超微电脑</td><td class="up">+9%+</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">服务器/AI 硬件链修复；捷普超预期带动代工与服务器预期（财联社）</td></tr>
+<tr><td>AMD</td><td>超威半导体</td><td class="up">约 +9%（单源待核）</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">微博收盘点评「AMD、ARM涨超9%」，财联社未列 AMD，两源口径不一致，标待核（灰底）</td></tr>
+<tr><td>SK海力士 ADR</td><td>SK海力士</td><td class="up">+9.27%（单源）</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">存储大反弹；微博/21财经口径（此前两日重挫后修复）</td></tr>
+<tr><td>QCOM</td><td>高通</td><td class="up">+7.69%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">芯片普涨（新浪美股微博）</td></tr>
+<tr><td>MU</td><td>美光科技</td><td class="up">+7.87%</td><td class="na">暂无</td><td class="up">+1%+</td><td class="mut">与苹果达成约 85 亿美元战略合作：自研 5G 基带专用 LPDDR5X（弗州马纳萨斯厂、1α 制程、2028 投产至 2030 年后），美光另投超 10 亿美元扩产（CNBC/智通 12-16）；大摩此前预计长约重谈后 HBM 价格或近翻倍</td></tr>
+<tr><td>TSM</td><td>台积电 ADR</td><td class="up">+5.04%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">半导体普涨（新浪美股微博）</td></tr>
+<tr><td>INTC</td><td>英特尔</td><td class="up">+4%+</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">芯片普涨（财联社）</td></tr>
+<tr><td>AVGO</td><td>博通</td><td class="up">+3.07%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">AI 芯片/定制芯片链修复（新浪美股微博）</td></tr>
+<tr><td>NVDA</td><td>英伟达</td><td class="up">+3.41%</td><td>约 123.3（推算）</td><td class="up">+1%+</td><td class="mut">止跌反弹（见第三节）</td></tr>
+<tr><td>CIEN</td><td>Ciena</td><td class="up">+13%+</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">光通信领涨（财联社）</td></tr>
+<tr><td>SNDK</td><td>闪迪</td><td class="up">+11.87%</td><td class="na">暂无</td><td class="up">+1%+</td><td class="mut">存储大反弹（微博综述；中新经纬盘后 +1%+）</td></tr>
+<tr><td>STX</td><td>希捷科技</td><td class="up">+11.14%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">存储大反弹（微博综述）</td></tr>
+<tr><td>WDC</td><td>西部数据</td><td class="up">+11.06%</td><td class="na">暂无</td><td class="na">暂无</td><td class="mut">存储大反弹（微博综述）</td></tr>
+<tr><td>JBL</td><td>捷普科技</td><td class="up">+15%+</td><td>274.76</td><td class="na">暂无</td><td class="mut">FY27Q1 超预期并上调指引（见第七节）</td></tr>
+</tbody></table></div>
+<p class="op"><span class="pill p-watch">观点</span><b>当日最强主线＝存储/光通信/服务器链</b>（苹果-美光长单＋捷普业绩＋出口预期改善三重催化）；最弱＝中概与部分大科技。英伟达止跌但涨幅（+3.41%）仍显著跑输费半（+5.99%），资金继续回避「高敞口＋治理折价」标的（依据：NVDA/JBL/存储链涨幅差）。</p>
+<p class="mut">来源：财联社 12-17 05:00、新浪美股微博 12-17 06:51 与 07:48、CNBC 12-17 07:20、中新经纬 12-17 08:50。</p>
+</div>
+
+<h2 id="s5">五、医疗健康股收盘与盘后异动</h2>
+<div class="card">
+<p class="mut">本期医疗板块整体表现、UNH/BIIB/ISRG/VRTX/ABBV/LLY/REGN/BMY 逐股收盘与盘后报价均<b class="na">暂未取到</b>；今日未检索到 FDA 批准 / PDUFA 决定、重大临床数据、BD 交易类新事件（辉瑞 FY2027 利润指引低于预期为美东 12-15 事件，上期已推送，本期不重复）。上期医疗板块驱动以个股事件为主，本期如有增量以「待更新」处理。</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅</th><th>收盘价</th><th>盘后涨跌幅</th><th>异动原因</th></tr></thead>
+<tbody>
+<tr><td colspan="6" class="na">暂无（医疗逐股数据本期未取得，不编造）</td></tr>
+</tbody></table></div>
+</div>
+
+<h2 id="s6">六、全市场涨跌幅较大与成交量活跃个股</h2>
+<div class="card">
+<p><span class="pill p-ah">盘后异动</span><b>捷普科技（JBL）+15%+ 报 274.76 美元</b>——FY27Q1 核心 EPS 4.96 美元（上年同期 2.85）、净营收 125.5 亿美元（上年同期 83.1 亿），双超预期，并上调 2027 财年核心 EPS 指引（原 17.55 美元基础上调）；AI 服务器代工景气直接受益（智通财经 12-16 22:38）。<span class="tag-new">新增</span></p>
+<p><span class="pill p-down">利空</span><b>名创优品 −8%+、爱奇艺盘中 −10%+（收盘定稿未取得）、理想 −4%、霸王茶姬 −3%</b>——中概普跌（东财「隔夜欧美」12-17 07:29；爱奇艺为盘中口径且催化未核实，见灰底块）。<span class="tag-new">新增</span></p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>代码</th><th>名称</th><th>成交量</th><th>收盘涨跌幅</th><th>盘后涨跌幅</th></tr></thead>
+<tbody>
+<tr><td colspan="5" class="na">成交量活跃个股全表暂未取到（本期缺口延续）</td></tr>
+</tbody></table></div>
+<p class="mut">最大涨幅集中于<b>存储/光通信/服务器代工</b>；最大跌幅集中于<b>中概消费与出行</b>（名创优品/爱奇艺/霸王茶姬口径为盘中或收盘转述，定稿部分未取得）。以上为基于公开信息的异动提示，不构成个股推荐。</p>
+</div>
+
+<h2 id="s7">七、盘后财报与公司新闻</h2>
+<div class="card">
+<p><span class="pill p-up">利多</span><b>捷普科技（JBL）FY27Q1 业绩</b>：截至 11-30 财季核心 EPS 4.96 美元（vs 上年 2.85）、净营收 125.5 亿美元（vs 上年 83.1 亿），双超机构预期；上调 FY2027 核心 EPS 指引（原 17.55 美元）。当日大涨逾 15%。<span class="b">来源：</span>智通财经/新浪 12-16 22:38（美东当日公布，盘中异动口径）。<span class="b">影响路径：</span>利多——AI 服务器与精密代工订单景气验证；<span class="b">涉及：</span>AI 硬件代工链、A股果链/服务器代工映射。<span class="tag-new">新增</span></p>
+<p><span class="pill p-up">利多</span><b>苹果-美光战略合作（约 85 亿美元）</b>：双方共同开发苹果自研 5G 基带专用 LPDDR5X 内存，美光弗吉尼亚州马纳萨斯工厂生产（1α 制程、美国本土首批），预计 2028 年投产、持续至 2030 年以后；美光另投资超 10 亿美元扩产、新增超 3100 个岗位；苹果称该交易为其将关税退款再投资于美国制造的一部分。<span class="b">来源：</span>CNBC 12-17 07:20 / 智通 12-16 23:19 / 凤凰财经 12-17 00:32（美东 12-16 盘中公布）。<span class="b">影响路径：</span>利多存储链——供给紧张背景下长单锁定；<span class="b">涉及：</span>存储、苹果链。<span class="tag-new">新增</span></p>
+<p><span class="pill p-var">变量</span><b>OpenAI 最快明年 2 月提交 IPO 申请</b>（报道级）：财闻早知道（腾讯新闻 12-17 08:38）转述；若落地将成为近年最大 IPO 之一，边际改善 AI 融资链叙事。<span class="b">影响路径：</span>中性偏多——为 AI 信用分层提供「退出通道」预期；<span class="b">涉及：</span>AI 基建/云/算力。<span class="tag-new">新增</span></p>
+<p><span class="pill p-neutral">中性</span><b>盘后快照（中新经纬 12-17 08:50）</b>：三大股指期货集体上涨（纳指期货 +0.24%）、英伟达盘后涨超 1%、存储与光通信盘后普涨（美光/闪迪/Coherent +1%+）、金银油齐涨。<span class="b">提示：</span>盘后流动性较低，波动可能放大。<span class="tag-new">新增</span></p>
+<p><span class="pill p-var">变量</span><b>出口管制背景板（延续）</b>：BIS 量子计算与半导体出口新规 12-15 生效（四类前沿物项全球逐案审查）；H200 对华出口 1 月起由「推定拒绝」改为「逐案审查」（附四道条件）；特朗普 12-15 宴会表态愿向中国出口更多芯片——「宴会一句话、公文一堆锁」，口头表态与管制现实的落差是后续波动来源（东财财富号 12-16 14:22，观点性转述）。<span class="tag-cont">延续提示</span></p>
+</div>
+
+<h2 id="s8">八、全天 5—8 条有价值信息</h2>
+<div class="card">
+<p><b>1｜特朗普称愿向中国出口更多芯片（新增）</b>——美东 12-15 宴会表态「美国愿向中国出口更多芯片、双方同意芯片领域合作」，12-16 深夜持续发酵并成为芯片股反弹催化之一。<span class="b">来源：</span>腾讯新闻/新浪 12-16 13:52、财闻早知道 12-17 08:38。<span class="b">值得关注：</span>需求担忧边际缓解，但口头承诺≠许可，英伟达转运与合规问题仍在国会与司法调查中；持续性待官方文件。<span class="b">涉及：</span>半导体、中概科技。<span class="tag-new">新增</span></p>
+<p><b>2｜美国数据组合「消费平＋生产弱」</b>——11 月零售销售环比持平、11 月工业产值 −0.1%（低于预期）、12 月 Markit 制造业 PMI 初值 52.2（预期 54）、12 月企业活动增速九个月最低；住宅建筑商信心追平 15 年最低。<span class="b">来源：</span>新浪 12-17 08:00、东财盘中观察 12-16 23:30。<span class="b">值得关注：</span>经济降温与鹰派加息并存，滞胀式定价压制久期资产。<span class="tag-new">新增</span></p>
+<p><b>3｜美联储鹰派延续＋高盛看 1 月再加息</b>——威廉姆斯 12-16 凌晨称「需进一步加息以遏制通胀」触发第二轮抛售（金融界 12-16 07:35）；鲍曼称降通胀仍是首要任务、警告就业市场比数据显示疲弱；高盛预计美联储 2027 年 1 月加息 25bp（同花顺 12-17 07:34）；微博口径 1 月加息概率约 82.7%（单源）。<span class="tag-new">新增</span></p>
+<p><b>4｜强美元＋弱金＋破位 BTC 的流动性收缩组合</b>——美元指数 106.617 创 21 个月新高（+0.85%）；现货金收 3,658.31（−1.22%，盘中 3,613.44 为两周低，COMEX 口径两源分歧见灰底）；BTC 击穿 4.4 万美元、年内累跌约 50%、加密市场自 2025-10 熊市以来市值蒸发约 1.3 万亿美元（网易 12-16 20:57）。<span class="tag-new">新增</span></p>
+<p><b>5｜欧元区 PMI 六个月低点＋欧央行行长更迭落地</b>——欧元区 12 月综合 PMI 初值 51.3（前值 51.9、预期 52.0），德法双弱；德科斯正式获任欧洲央行新任行长（新浪隔夜要闻 12-17 07:18）；<b>今晚欧央行与英央行公布利率决议、12-18 日央行</b>（央行或加息至 1.5%）。<span class="tag-new">新增</span></p>
+<p><b>6｜油价大涨</b>——布油 +4% 报 86.52、美油涨破 78 美元；驱动：伊朗称 4 艘油轮在霍尔木兹海峡爆炸起火＋美国原油库存意外变化＋欧盟燃油车禁售令松绑预期（百家号 12-17 07:40、同花顺 12-17 07:34；地缘细节与欧盟松绑口径待核，见灰底）。<span class="tag-new">新增</span></p>
+<p><b>7｜美债收益率上行约束估值</b>——美盘时段 10Y 4.855%（+1bp+）、30Y 5.275%（+3bp+，盘中 +6bp 至 5.29%）、2Y 4.656%（−3bp+）短端回落长端上行；「美债六年凛冬或迎曙光：5% 收益率重燃配置热情」（新浪隔夜要闻转述观点）。<span class="tag-new">新增</span></p>
+<p><b>8｜Anthropic 情绪修复（延续）</b>——12-16 盘前夜盘一度 +3.5%（Fable Next 新模型社媒热议＋IPO 禁售期结束卖压担忧缓解，新浪 12-16 13:52）；收盘定稿未取得。<span class="tag-cont">延续提示</span></p>
+<div class="tbc"><b>灰底待证实：</b>①AMD 涨幅口径（微博「+9%+」单源，财联社未列）；②爱奇艺 −10% 催化未核实；③伊朗「4 艘油轮霍尔木兹爆炸起火」细节与伤亡；④欧盟燃油车禁售令松绑作为油价驱动（抖音简报转述）；⑤「中美半导体合作」具体内容（韩股午后拉升的消息源，单一微博转述）；⑥现货金/COMEX 金收盘三口径并存（现货 3,658.31 −1.22%｜COMEX 3,676.50 −1.65% 网易｜期金 3,638.8 −2.7% 新浪），未定主口径；⑦Anthropic Fable Next 模型传闻；⑧OpenAI IPO 时点为报道级。</div>
+</div>
+
+<h2 id="s9">九、次日关注与风险提示</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>时间（北京）</th><th>事件</th><th>预期 / 前值</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>今日 15:00</td><td>商务部新闻发布会（外贸外资）</td><td>—</td><td class="mut">央广财经早报 12-17 07:43</td></tr>
+<tr><td>今晚</td><td>欧洲央行、英国央行利率决议</td><td>市场聚焦紧缩节奏（欧元区 PMI 六个月低点）</td><td class="mut">决议时点口径待核；德科斯已正式获任 ECB 新行长</td></tr>
+<tr><td>12-18</td><td>日本央行议息</td><td>市场预期或加息至 1.5%</td><td class="mut">日元套息反转风险，前期已跟踪</td></tr>
+<tr><td>12-18</td><td>贵州茅台超 320 亿元三季度分红发放</td><td>—</td><td class="mut">深圳商报 12-17</td></tr>
+<tr><td>12-17（待核）</td><td>卢特尼克（商务部长）国会问询</td><td>—</td><td class="mut">12-11 期排期口径，本期未获确认，标待核</td></tr>
+<tr><td>待更新</td><td>美股盘前/盘后财报日历</td><td class="na">暂无</td><td class="mut">权威名单未取得</td></tr>
+</tbody></table></div>
+<p>
+<span class="pill p-var">风险</span>今晚欧英央行决议若偏鹰，强美元再上台阶，成长股反弹或被打断<br>
+<span class="pill p-var">风险</span>日央行 12-18 加息至 1.5% 的日元套息反转<br>
+<span class="pill p-down">风险</span>BTC 击穿 4.4 万后的加密流动性传染（DATs/风投链）<br>
+<span class="pill p-watch">关注</span>霍尔木兹油轮事件与油价地缘溢价的持续性<br>
+<span class="pill p-funds">资金面</span>美债 30Y 站上 5.27%＋美元 21 个月新高，估值端约束未解
+</p>
+<p class="op"><span class="pill p-watch">观点</span><b>对次日美股的判断（3 条）：</b>①反弹能否延续取决于今晚欧央行——若按兵不动＋偏鸽表态，美元回落则 AI 硬件修复可续；若偏鹰则回吐概率大（依据：本期反弹与美元新高同日出现，属弱环境下的结构性修复）。②存储/光通信链有订单催化（苹果-美光、捷普指引），回调空间相对有底；英伟达等「高敞口＋治理折价」标的仍易跑输。③「股涨＋油大涨＋金崩＋币崩」组合意味着实际利率与通胀预期同时在动，若 12-18 日央行落地加息，全球流动性敏感资产波动将放大（事实＋观点，依据如上）。</p>
+</div>
+
+<div class="half" id="h2">下半场 · 亚太盘前（北京 09:00 锚点）</div>
+
+<h2 id="s10">十、今晨日韩盘中（北京 08:01—08:10 快照 / 当地 09:01—09:10，非收盘）</h2>
+<div class="card">
+<div class="kpis">
+<div class="kpi"><div class="k1">日经225（开盘）</div><div class="k2 up">58,525.82 +0.85%</div><div class="k3">另有「高开超 1%」口径；昨收 58,033.11</div></div>
+<div class="kpi"><div class="k1">KOSPI（开盘）</div><div class="k2 up">5,192.30 +3.03%</div><div class="k3">金十 08:01 口径 +2.72% 报 5,176.63</div></div>
+<div class="kpi"><div class="k1">KOSPI（08:10 快照）</div><div class="k2 up">约 +2.47%</div><div class="k3">自开盘 +3.03% 回落（21财经雷达）</div></div>
+<div class="kpi"><div class="k1">昨日收盘基数</div><div class="k2">日经 −0.28% / KOSPI +0.59%</div><div class="k3">KOSPI 盘中低 4,862.12 后守住 5,000</div></div>
+</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>指数/个股</th><th>最新（08:0x—08:10）</th><th>口径</th><th>驱动</th></tr></thead>
+<tbody>
+<tr><td>日经225</td><td class="up">开 +0.85% 报 58,525.82（一说高开超 1%）</td><td class="mut">盘中，非收盘</td><td class="mut">隔夜费半 +5.99%、存储股爆发</td></tr>
+<tr><td>东证指数（TOPIX）</td><td class="na">暂无</td><td class="mut">—</td><td class="mut">暂未取到</td></tr>
+<tr><td>KOSPI</td><td class="up">开 +3.03% 报 5,192.30 → 08:10 回落至约 +2.47%</td><td class="mut">盘中，非收盘</td><td class="mut">SK海力士 ADR 隔夜 +9.27% 映射＋稳市基金托底</td></tr>
+<tr><td>KOSDAQ</td><td class="na">暂无</td><td class="mut">—</td><td class="mut">暂未取到</td></tr>
+<tr><td>三星电子</td><td class="up">+4% 附近</td><td class="mut">盘中</td><td class="mut">存储/半导体映射（昨日收 +1.34%）</td></tr>
+<tr><td>SK海力士</td><td class="up">+6% 附近</td><td class="mut">盘中</td><td class="mut">隔夜 ADR +9.27%（单源精确值）</td></tr>
+<tr><td>爱德万测试</td><td class="up">+3%+</td><td class="mut">盘中</td><td class="mut">测试设备链映射</td></tr>
+<tr><td>日立</td><td class="up">+2%+</td><td class="mut">盘中</td><td class="mut">—</td></tr>
+</tbody></table></div>
+<p class="mut">昨日（12-16）收盘：日经 58,033.11 −0.28%（盘中一度跌近 1,400 点至 56,803.63）；KOSPI 5,039.69 +0.59%（盘中最低 4,862.12，守住 5,000；午后「中美半导体合作」消息拉升，三星 +1.34%、SK海力士 +1.82%——消息细节待核，见灰底）。来源：微博 12-17 06:56（单源，待核）、金十 08:01、每经 08:01、21财经雷达 08:10。</p>
+<p class="op"><span class="pill p-watch">观点</span><b>对 A股/港股开盘的映射：</b>日韩高开为 A股算力/存储链提供直接正向锚（隔夜费半 +5.99%＋SK海力士 ADR +9.27%），但 KOSPI 冲高回落提示追高动能有限；预计 A股算力链高开、分化承接（光模块/存储强于设备），港股科网修复但受制于恒指年内新低后的技术面与南向节奏（依据：昨日 A股超 3,900 只下跌的弱底盘＋外围仅结构性利好）。</p>
+</div>
+
+<h2 id="s11">十一、隔夜全球市场与对亚太的映射</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>资产</th><th>最新状态（北京 09:00 口径）</th><th>来源</th><th>对亚太开盘的映射</th></tr></thead>
+<tbody>
+<tr><td>欧股收盘（12-16）</td><td class="down">富时100 −1.02%、CAC40 −1.37%、DAX 跌（点位暂无）</td><td class="mut">央广财经早报 12-17 07:43</td><td class="mut">压制全球风偏，但美股尾盘反弹对冲</td></tr>
+<tr><td>10Y/30Y 美债</td><td>10Y 4.855%（+1bp+）、30Y 5.275%（+3bp+）</td><td class="mut">新浪 12-16 23:55（美盘时段）</td><td class="mut">长端上行压制成长股估值（中性偏空）</td></tr>
+<tr><td>美元指数</td><td class="up">106.617 +0.85%（21 个月高点）</td><td class="mut">腾讯财经 12-17 08:07</td><td class="mut">人民币与亚太汇率承压、外资风险偏好受抑</td></tr>
+<tr><td>现货黄金</td><td class="down">收 3,658.31 −1.22%（两周低）→ 今晨 3,660—3,671 微升</td><td class="mut">新浪 07:51 / 同花顺 07:34</td><td class="mut">A股/港股贵金属承压（昨日已走弱）</td></tr>
+<tr><td>原油</td><td class="up">布油 86.52 +4%、WTI 破 78（两源涨幅分歧）</td><td class="mut">百家号 07:40 / 同花顺 07:34</td><td class="mut">油气链利好、航空与炼化成本承压</td></tr>
+<tr><td>BTC</td><td class="down">击穿 4.4 万美元（今晨快照）；周三低 44,093</td><td class="mut">百家号 07:40 / 网易 12-16</td><td class="mut">加密链与风偏弱信号</td></tr>
+<tr><td>人民币</td><td>在岸夜盘 6.7130（−110 点）；中间价 6.7061（12-16）</td><td class="mut">腾讯财经 08:07；今日 09:15 中间价待发布</td><td class="mut">汇率压力需关注中间价信号</td></tr>
+</tbody></table></div>
+<p class="op"><span class="pill p-watch">观点</span><b>隔夜风险偏好变化一句话：</b>「股内切换、币外收缩」——美股内部资金从防御/融资链切回硬件订单链（风偏回暖），但美元新高、金价两周低、BTC 破位与油大涨（地缘溢价）表明全球流动性仍在收缩，亚太开盘属「结构性利好下的谨慎修复」（依据：金龙 −1.09% 与费半 +5.99% 的背离）。</p>
+</div>
+
+<h2 id="s12">十二、A股盘前重要提示</h2>
+<div class="card">
+<p><b>昨日收盘（12-16）基数：</b>上证 3,622.14 −0.15%、深成指 10,806.19 +0.32%、创业板指 2,359.21 +1.29%、科创50 平收 1,343.79、北证50 +0.39%、沪深300 3,995.20 +0.10%；全市场成交 14,108 亿元（放量 503 亿）、超 3,900 只个股下跌；能源金属（永杉锂业涨停）、自动化设备、CPO、元件、通信设备、电机、煤炭领涨，旅游酒店、影视院线、零售、燃气、乳业领跌；盘中中证500ETF/科创50ETF/中证1000ETF 显著放量（部分环比增 2—6 倍，护盘迹象观察口径）。<span class="mut">来源：东财 12-16 15:05、同花顺 15:30。</span></p>
+<p><b>今日宏观与政策日程：</b></p>
+<p>
+<span class="pill p-funds">资金面</span>央行 12-16 开展 535 亿隔夜逆回购（1.25%），净回笼 1,280 亿；前一日 5000 亿 6M 买断式＋4000 亿 14D「削峰填谷」；12 月资金面均衡偏松（百家号 12-17 01:29）；今日 OMO 结果待发布<br>
+<span class="pill p-watch">日程</span>今日 09:15 人民币中间价（待发布）；15:00 商务部发布会（外贸外资）<br>
+<span class="pill p-up">利好</span>上交所：全力维护市场稳定运行、加强 IPO/再融资/两融逆周期调节、推动中长期资金入市、引导回购增持、协同治理「小作文」（12-17 盘前汇总）<br>
+<span class="pill p-up">利好</span>卫健委印发「十五五」大型医用设备配置规划：全国新增配置 4,009 台（较「十四五」+10%）（12-16）<br>
+<span class="pill p-funds">资金面</span>社保基金扩大托管人范围（百家号 12-17 08:11）；贵州茅台超 320 亿三季度分红 12-18 发放；沪市 543 家中期分红超 7,400 亿<br>
+<span class="pill p-watch">关注</span>豆包日均 Tokens 调用量突破 400 万亿（火山引擎 FORCE 大会 12-16—18 窗口）；总理调研人造金刚石产业；国电电力拟 24.7 亿收购电力资产；力箭一号半月内两次海上发射成功；支付牌照年内注销 13 家（行业出清）
+</p>
+<p><b>今日重要事件：</b>限售股解禁 6 家合计 65.83 亿元，<b>沐曦股份 46.73 亿居首</b>（永达股份 14 亿+次之）；今日新股申购/上市信息暂未取得权威口径（待更新）；12-18 海南封关（延续）。</p>
+<p><b>外围映射：</b>隔夜费半 +5.99%、存储/光通信暴涨＋今晨日韩高开 → A股算力/存储/光模块链直接利好；美元 21 个月新高＋在岸夜盘 6.7130 → 汇率与北向承压；金价两周低 → 贵金属承压；美债长端上行 → 成长股估值约束。</p>
+<p class="op"><span class="pill p-watch">观点</span><b>A股开盘情绪判断：偏强·分化。</b>依据：外围芯片链三重利好（费半 +5.99%＋日韩高开＋苹果-美光长单）＋上交所稳市表态，直接利好算力/存储；但昨日超 3,900 家下跌、成交仅 1.41 万亿的弱底盘＋超 3,900 只下跌的广度并未修复，预计高开后结构分化——算力/存储/医疗设备强，消费/贵金属弱，关键验证为开盘半小时量能能否回补至 1.5 万亿上方与半导体涨停家数。</p>
+</div>
+
+<h2 id="s13">十三、港股盘前重要提示</h2>
+<div class="card">
+<p><b>昨日收盘（12-16）基数：</b>恒指 21,956.81 −0.77%（盘中低 21,714.37，<b>创年内新低</b>，自 1 月末 28,000 高点已连续调整近 11 个月）；恒生科技 3,556.93 −1.10%；国企指数 7,487.92 −0.63%；大市成交 1,675.11 亿；盘面：光通信（剑桥科技 +7.11%、中际旭创 H +5.90%）、创新药/CXO、煤炭强；地产、汽车弱；MINIMAX-W +5.70%（成交 61.64 亿居前）；腾讯 −0.87% 收 342.4；科拓股份一度涨超 25%。<span class="b">南向净买入 65.07 亿港元</span>（成交 649.47 亿；盈富基金 +17.01 亿、建行 +6.50 亿、MINIMAX-W +3.21 亿；阿里巴巴、中芯国际净卖出）。<span class="mut">来源：证券时报数据宝 12-16 17:44、金融界/智通 16:23、东财 18:20。东吴证券：短期承压震荡、反弹动能有限（观点）。</span></p>
+<p><b>今日港股日程：</b>今晚欧央行/英央行决议为外围最大变量；重点公司业绩公告暂未取得权威口径（待更新）；港交所延长交易时段研究（此前报道，延续跟踪）。</p>
+<p><b>隔夜中概映射：</b>金龙指数收跌 1.09%（新浪晨报 12-17 08:00，单源）；名创优品 −8%+、理想 −4%、小鹏 −3%+、腾讯音乐 −3%——互联网与造车新势力 ADR 继续压制恒科；但隔夜美股光通信/存储暴涨对港股硬件链（中际旭创 H、剑桥科技等）为直接利好，与 12-16 港股光通信强势方向一致。</p>
+<p><b>汇率与利率：</b>美元 21 个月新高＋在岸人民币 6.7130 → 港币联系汇率下港股无汇率对冲工具，风险偏好受抑；美债 30Y 上行对高久期成长（恒科）构成估值约束。</p>
+<p class="op"><span class="pill p-watch">观点</span><b>港股开盘情绪判断：中性偏弱·南向托底分化，恒指 22,000 收复与否为关键。</b>依据：ADR/夜期口径本期未取得（暂无），恒指年内新低后技术面偏空，但南向连续净买（12-16 +65.07 亿、盈富基金获大额申购）与美股硬件链利好提供支撑；恒科弹性看光通信/存储映射能否对冲互联网 ADR 压制；与 A股联动预期——A股强于港股，港股跟随但幅度打折。</p>
+</div>
+
+<h2 id="s14">十四、可能发生异动的个股提示（A股＋港股）</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>名称/板块</th><th>代码</th><th>市场</th><th>方向</th><th>依据与来源时间</th><th>值得关注点</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>沐曦股份</td><td>—（未核）</td><td>A股</td><td class="down">偏空</td><td class="mut">今日解禁 46.73 亿元居 6 家解禁之首（金融界/财联社 12-17 07:34）</td><td class="mut">解禁盘抛压与承接</td><td><span class="tag-new">新增</span></td></tr>
+<tr><td>光模块双雄（中际旭创/新易盛）</td><td>300308/300502</td><td>A股</td><td class="up">偏多·波动放大</td><td class="mut">隔夜 Ciena +13%+、存储光通信暴涨；港股中际旭创 H 昨 +5.90%（财联社 12-17、金融界 12-16）</td><td class="mut">高开后量能与兑现节奏</td><td><span class="tag-cont">延续提示</span></td></tr>
+<tr><td>存储链（兆易创新/江波龙/佰维存储等）</td><td>—</td><td>A股</td><td class="up">偏多</td><td class="mut">苹果-美光 85 亿长单＋SK海力士 ADR +9.27%＋日韩高开（CNBC 12-17、金十 12-17）</td><td class="mut">长单涨价逻辑对国产存储的映射</td><td><span class="tag-new">新增</span></td></tr>
+<tr><td>大型医用设备链（迈瑞医疗/联影医疗为代表）</td><td>300760/688271</td><td>A股</td><td class="up">偏多</td><td class="mut">「十五五」大型医用设备配置规划新增 4,009 台、+10%（卫健委 12-16）</td><td class="mut">板块级利好，关注设备招标节奏</td><td><span class="tag-new">新增</span></td></tr>
+<tr><td>特斯拉链/机器人（拓普集团/三花智控为代表）</td><td>—</td><td>A股</td><td class="up">偏多·波动放大</td><td class="mut">Optimus 明年 Q1 有望周产 1 万台（当前 12 月周产 2,000—2,500）（12-17 盘前资讯，单源转述）</td><td class="mut">周产爬坡验证与 T 链订单传闻</td><td><span class="tag-cont">延续提示</span></td></tr>
+<tr><td>贵金属股（A股黄金板块）</td><td>—</td><td>A股</td><td class="down">偏空·波动放大</td><td class="mut">现货金收 3,658.31 −1.22% 两周低＋美元 21 个月新高（新浪 12-17 07:51）</td><td class="mut">今晨金微升（3,660—3,671）能否企稳</td><td><span class="tag-cont">延续提示</span></td></tr>
+<tr><td>MINIMAX-W</td><td>—</td><td>港股</td><td>波动放大</td><td class="mut">昨日 +5.70%、成交 61.64 亿居前、南向 +3.21 亿（东财 12-16 18:20）</td><td class="mut">大模型板块动量反复（上期 −12%）</td><td><span class="tag-cont">延续提示</span></td></tr>
+<tr><td>盈富基金/恒科权重</td><td>2800.HK 等</td><td>港股</td><td class="up">偏多（资金面）</td><td class="mut">南向净买 65.07 亿、盈富基金 +17.01 亿（证券时报 12-16 17:44）</td><td class="mut">恒指 22,000 收复与 ETF 抄底延续性</td><td><span class="tag-cont">延续提示</span></td></tr>
+</tbody></table></div>
+<p class="mut">以上为基于公开信息的异动提示，不构成个股推荐；无明确依据的个股不列入。</p>
+</div>
+
+<h2 id="s15">十五、昨夜今晨 5—8 条有价值信息</h2>
+<div class="card">
+<p><b>1｜上交所稳市组合表态（利好·制度面）</b>——全力维护市场稳定运行，加强 IPO、再融资、融资融券逆周期调节，推动中长期资金入市，更大力度引导回购增持，协同治理「小作文」。<span class="b">来源：</span>12-17 盘前汇总（08:33）。<span class="b">影响路径：</span>利好券商与权重、稳定风偏；持续性取决于后续细则。<span class="b">涉及：</span>大金融、宽基权重。<span class="tag-new">新增</span></p>
+<p><b>2｜「十五五」大型医用设备配置规划（利好·板块）</b>——卫健委 12-16 印发：全国新增配置大型医用设备 4,009 台、较「十四五」增长 10%（甲类 118 台）。<span class="b">影响路径：</span>利好医疗设备与上游影像链；对港股 CXO/创新药亦有情绪带动。<span class="tag-new">新增</span></p>
+<p><b>3｜豆包日均 Tokens 调用量突破 400 万亿（利好·算力）</b>——叠加火山引擎 FORCE 大会（12-16—18）窗口，国产算力需求叙事强化。<span class="b">来源：</span>12-17 盘前资讯。<span class="tag-new">新增</span></p>
+<p><b>4｜社保基金扩大托管人范围（利好·长钱）</b>——百家号 12-17 08:11；与上交所「推动中长期资金入市」同向，长钱入市制度化延续（社保 40% 上限新规 2027-01-01 施行为背景）。<span class="tag-new">新增</span></p>
+<p><b>5｜总理调研人造金刚石产业（关注·产业）</b>——百家号 12-17 08:11；培育钻石/超硬材料与精密制造主题或受关注。<span class="tag-new">新增</span></p>
+<p><b>6｜恒指创年内新低后南向 65.07 亿净买（资金面·对冲）</b>——恒指盘中低 21,714.37、收 21,956.81；南向连续净买（盈富 +17.01 亿）。「暴利税担忧压制汇丰＋美联储鹰派＋AI 估值承压」为下跌归因（第一财经 12-16）。<span class="tag-new">新增</span></p>
+<p><b>7｜韩股午后「中美半导体合作」消息拉升（待核）</b>——微博 12-17 06:56 称 12-16 午后该消息推动三星 +1.34%、SK海力士 +1.82%；与特朗普芯片出口表态同源共振，细节未获权威确认（灰底）。<span class="tag-new">新增</span></p>
+<p><b>8｜力箭一号半月内两次海上发射成功（关注·商业航天）</b>——12-17 盘前资讯；商业航天主题延续催化（上期航天军工为强势板块）。<span class="tag-new">新增</span></p>
+<div class="tbc"><b>灰底待证实：</b>「中美半导体合作」具体内容；Optimus 周产指引细节（T 链转述）；支付牌照注销对具体上市公司影响；今日 A股/港股重点公司业绩名单未取得。</div>
+</div>
+
+<h2 id="s16">十六、今日开盘关注</h2>
+<div class="card">
+<p>
+<span class="pill p-up">利好</span><b>算力/存储链承接力度</b>——隔夜费半 +5.99%＋日韩高开 +2.5% 的直接映射，关注光模块/存储高开后是否有量（事实：外围催化明确；观点：兑现需量能配合）<br>
+<span class="pill p-funds">资金面</span><b>开盘半小时量能</b>——昨日 1.41 万亿＋超 3,900 只下跌，量能能否回 1.5 万亿上方决定反弹成色（观点）<br>
+<span class="pill p-down">利空</span><b>贵金属与美元压力</b>——金 3,658 两周低＋美元 106.6，黄金股/红利对冲逻辑生变（事实）<br>
+<span class="pill p-var">变量</span><b>沐曦解禁抛压</b>——46.73 亿解禁居首，关注承接（事实）<br>
+<span class="pill p-watch">关注</span><b>港股恒指 22,000 收复</b>——年内新低后首日修复力度，南向是否延续净买（观点）<br>
+<span class="pill p-var">变量</span><b>今晚欧英央行决议、明日日央行</b>——A股收盘后落地，决定全球风偏与美元方向；日央行若加息至 1.5%，套息反转冲击亚洲市场（事实＋观点）<br>
+<span class="pill p-funds">资金面</span><b>今日 09:15 中间价与央行 OMO</b>——汇率信号与跨年流动性投放节奏（待发布）
+</p>
+<p class="op"><span class="pill p-watch">观点</span><b>综合判断：</b>今日亚太为「外围强催化＋内部弱底盘」的分化修复日——基准情形 A股偏强高开、结构分化（算力/存储/医疗设备强，消费/贵金属弱），港股中性偏弱修复、恒指 22,000 得失与南向方向为确认信号；日韩冲高回落（KOSPI +3.03%→+2.47%）提示追高谨慎，若 A股半小时量能无法回补，反弹或演变为脉冲。主要风险：今晚欧英央行偏鹰、日央行明日加息、BTC 破位后的风偏传染。</p>
+</div>
+
+<footer>
+<p><b>数据来源：</b>腾讯自选股 / 英为财情 / 东方财富 / 国家统计局 / 巨潮资讯 / 智通财经 / 格隆汇 / 第一财经 / 财联社 / CNBC / 富途 / 金十 / 华尔街见闻 / RTTNews / Simply Wall St / 公司IR（本期实际取数以财联社、新浪美股、东方财富、智通财经、金十、同花顺、中新经纬、央广财经、证券时报等多源检索转述为主，逐条标注于正文）。</p>
+<p><b>数据说明：</b>空值规则——未取到的数据一律标注「暂无/暂未取到/待发布」，不编造；「待证实」信息仅入灰底块；美股收盘为美东 12-16 16:00 口径、盘后快照截至北京 09:00 且盘后波动可能放大；日韩为北京 08:01—08:10（当地 09:01—09:10）盘中快照、非收盘、非 09:00 整点；A股/港股为盘前提示，不含盘前涨跌幅；Crypto 标注快照时点；同一数据双源差异 &gt;1 个百分点已标注「两源分歧/单源待核」。</p>
+<p><b>免责声明：</b>本简报仅作市场信息整理与展示，不构成任何投资建议或证券咨询服务，投资有风险，决策需谨慎。再次提示：盘后报价截至北京 09:00、临近次日盘前可能变动；日韩为当地 10:00 前后盘中非收盘；A股与港股为盘前提示。</p>
+<p class="mut">AI生成 · 美股盘后与亚太盘前速览 · 2026-12-17（周四）</p>
+</footer>
+</body>
+</html>
