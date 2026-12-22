@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>港股热门榜个股板块分析_2026-12-22</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.65;padding:14px 12px 40px;}
+.wrap{max-width:1080px;margin:0 auto;}
+h1{font-size:22px;margin:8px 0 4px;}
+h2{font-size:18px;margin:26px 0 10px;padding-left:10px;border-left:4px solid #58a6ff;}
+h3{font-size:15px;margin:14px 0 8px;color:#c9d1d9;}
+.sub{color:var(--muted);font-size:13px;margin-bottom:6px;}
+.meta{color:var(--muted);font-size:12px;margin-bottom:10px;}
+.note-bar{background:var(--card2);border:1px solid var(--line);border-left:4px solid #d29922;border-radius:6px;padding:10px 12px;font-size:12.5px;color:var(--muted);margin:12px 0;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0;}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0;}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:12px 14px;}
+.kpi .k-name{font-size:12.5px;color:var(--muted);}
+.kpi .k-val{font-size:20px;font-weight:700;margin-top:4px;}
+.kpi .k-note{font-size:11px;color:var(--muted);margin-top:3px;}
+.up{color:var(--up);} .down{color:var(--down);}
+.tbl-wrap{overflow-x:auto;margin:10px 0;}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:680px;}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;font-size:12.5px;color:var(--muted);white-space:nowrap;}
+tbody td:first-child{position:sticky;left:0;background:var(--card);font-weight:600;}
+tbody tr:hover td{background:#21262d;}
+tbody tr:hover td:first-child{background:#21262d;}
+.num{white-space:nowrap;}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;margin:2px 4px 2px 0;white-space:nowrap;}
+.p-red{background:#3d1d1d;color:var(--up);border:1px solid #6e2a2a;}
+.p-green{background:#112b21;color:var(--down);border:1px solid #1e5c46;}
+.p-gray{background:#21262d;color:#a8b0ba;border:1px solid #3d444d;}
+.p-yellow{background:#33270e;color:#e3b341;border:1px solid #6b5420;}
+.p-blue{background:#12253d;color:#58a6ff;border:1px solid #1f4e7a;}
+.p-purple{background:#2a1d3d;color:#c297ff;border:1px solid #52326e;}
+.tag{display:inline-block;padding:1px 8px;border-radius:4px;font-size:11.5px;margin:1px 3px;background:#1f2733;color:#9fb2c8;border:1px solid #2c3947;}
+.tbc{background:#1a1f27;border-left:4px solid #6e7681;border-radius:4px;padding:9px 12px;font-size:12.5px;color:#9aa4af;margin:8px 0;}
+.na{color:var(--muted);font-style:italic;}
+.badge-new{display:inline-block;font-size:10px;color:#7ee787;border:1px solid #2ea043;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:middle;}
+.badge-cont{display:inline-block;font-size:10px;color:#8b949e;border:1px solid #3d444d;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:middle;}
+.src{color:var(--muted);font-size:11.5px;}
+ul.tight{padding-left:20px;font-size:13.5px;}
+ul.tight li{margin:6px 0;}
+.sum-item{margin:8px 0;font-size:14px;}
+.foot{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-size:12px;color:var(--muted);}
+.anchor-nav{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:12.5px;margin:12px 0;}
+.anchor-nav a{color:#58a6ff;text-decoration:none;margin-right:10px;white-space:nowrap;}
+.anchor-nav a:hover{text-decoration:underline;}
+b{color:#f0f6fc;}
+.pct-up{color:var(--up);font-weight:700;}
+.small{font-size:12px;color:var(--muted);}
+.viewnote{float:right;font-size:11px;color:var(--muted);margin-bottom:4px;}
+@media(max-width:600px){h1{font-size:19px;}body{padding:10px 8px 30px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>港股热门榜个股板块分析_2026-12-22</h1>
+<div class="sub">【图解复盘】港股热门榜上涨个股 · 板块与上涨原因分析（盘后版）</div>
+<div class="meta">数据时间：2026-12-22 16:00 收盘（盘后信息截至 16:30）｜来源：港股热门榜收盘数据 / 公开行情 + 全天公开资讯；颜色约定：涨=红，跌=绿。</div>
+<div class="note-bar">
+<b>数据说明：</b>① 行情为当日 16:00 收盘数据（收盘快照 16:08 抓取），非盘中快照；② 盘后信息截至北京时间 16:30，临近次日开盘可能变动；③ 涨红跌绿，涨跌幅两位小数；④ 未核实或取不到的数据标「暂无/待更新」，传闻只进灰底「待证实」块；⑤ 本文为公开信息整理与逻辑分析，<b>非投资建议</b>；⑥ 本篇为港股复盘，A 股今日正常交易（沪指 −0.58%），无休市特例提示。致富CHIEF「热门排行·港股」接口延续不可用，榜单改用腾讯行情收盘快照 + 东方财富/智通财经/人民财讯收评交叉校验（口径一致、无两源分歧）。
+</div>
+
+<div class="anchor-nav">
+<b>锚点导航：</b>
+<a href="#s0">60秒速览</a>
+<a href="#s1">一大盘背景</a>
+<a href="#s2">二榜单归类</a>
+<a href="#s3">三板块归堆</a>
+<a href="#s4">四板块驱动</a>
+<a href="#s5">五逐一点评</a>
+<a href="#s6">六最强拆解</a>
+<a href="#s7">七盘后增量</a>
+<a href="#s8">八风险提示</a>
+</div>
+
+<h2 id="s0">〇、60 秒速览</h2>
+<div class="card">
+<div class="sum-item"><span class="pill p-red">AI 分化</span>AI 应用极端分化：深演智能续涨 +38.89%，智谱 −13.91%、MINIMAX −8.48% 集体退潮。</div>
+<div class="sum-item"><span class="pill p-yellow">主线切换</span>涨幅榜转向防御：航运运价、餐饮消费、煤炭红利接棒领涨。</div>
+<div class="sum-item"><span class="pill p-red">机器人</span>物理 AI 逆势走强：一微科技 +27.13% 创上市新高，仙工智能回购公告 +8.59%。</div>
+<div class="sum-item"><span class="pill p-purple">变量</span>深演智能两日累计约 +179%，今日盘中 +71.8% 冲高回落，振幅巨大。</div>
+<div class="sum-item"><span class="pill p-blue">资金面</span>南向盘中（14:14）净买入超 40 亿港元，全日数据截至 16:30 未披露。</div>
+<div class="small" style="margin-top:8px;">当日最强主线：<b>航运 + 餐饮消费 + 红利防御（AI 主线内部极端分化）</b>｜上榜主线个股数量：<b>约 5/14（AI 链：深演、一微、仙工、国星、科拓）</b>｜最强个股：<b>深演智能 +38.89%</b>｜明日最大变量：<b>AI 硬件/大模型跌势会否扩散 + 周三晚美国 11 月 PCE</b>。</div>
+</div>
+
+<h2 id="s1">一、当日港股大盘背景（盘后版）</h2>
+<div class="card">
+<div class="viewnote">口径：收盘 16:00｜来源：东方财富 16:10 + 智通财经 16:22 收评，双源一致</div>
+<div class="kpis">
+<div class="kpi"><div class="k-name">恒生指数</div><div class="k-val up">22230.68（+0.07%）</div><div class="k-note">+15.88 点｜冲高回落、震荡整理</div></div>
+<div class="kpi"><div class="k-name">恒生科技指数</div><div class="k-val down">3545.74（−2.66%）</div><div class="k-note">−97.04 点｜AI 硬件杀跌拖累</div></div>
+<div class="kpi"><div class="k-name">恒生国企指数</div><div class="k-val down">7581.03（−0.30%）</div><div class="k-note">−22.47 点｜午盘 +0.04% 后午后转跌</div></div>
+<div class="kpi"><div class="k-name">主板成交额</div><div class="k-val">1698.75 亿港元</div><div class="k-note">较昨日（约 1796 亿，腾讯换算口径）略缩量</div></div>
+<div class="kpi"><div class="k-name">南向资金</div><div class="k-val up">盘中净买 &gt;40 亿</div><div class="k-note">14:14 人民财讯口径；全日数据待披露</div></div>
+</div>
+<p style="font-size:13.5px;">三大指数走势不一：恒指早盘高开后冲高回落、全天震荡整理微涨收红，恒生科技指数午后跳水大跌 2.66%（午间仅 −1.57%，午后跌幅扩大），呈现「<b>指数稳、结构剧烈分化</b>」格局。AI 硬件产业链（光通信、PCB、半导体）与昨日暴涨的 AI 大模型股集体重挫，航运、餐饮消费、煤炭红利等防御方向逆势上扬（来源：智通财经 16:22 收评）。背景利空：美国 10 年期国债收益率隔夜上行 3.7bp 至 5.016%、时隔两周再上 5%，CME FedWatch 显示 1 月加息 25bp 概率 85%（智通 16:22），对成长股估值形成压制。</p>
+<p class="small">背景补充：昨日（12-21）南向全日成交净买入 13.51 亿港元（港股通口径，媒体数据源 12-22 07:27 转述，待核）；今日盘中 14:14 净买入已超 40 亿港元（人民财讯 14:14）。</p>
+</div>
+
+<h2 id="s2">二、榜单个股 → 板块归类（一图看懂）</h2>
+<div class="card">
+<div class="viewnote">收盘 16:00 / 盘后信息截至 16:30｜口径：腾讯行情收盘快照（16:08）+ 智通/人民财讯收评交叉校验</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>排名</th><th>名称·代码</th><th>收盘价(港元)</th><th>当日涨幅</th><th>所属板块</th><th>上涨核心逻辑</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>深演智能 02723 <span class="badge-cont">延续</span></td><td class="num">58.00</td><td class="num pct-up">+38.89%</td><td>AI应用/营销智能体</td><td>昨日翻倍后情绪延续，源达信息研报看多；<b>无个股公告</b>，盘中高见 71.75 后回落</td></tr>
+<tr><td>2</td><td>一微科技 02065 <span class="badge-new">新增</span></td><td class="num">31.68</td><td class="num pct-up">+27.13%</td><td>机器人/物理AI</td><td>公开机器人配置文件简化处理方法专利 + OpenAI Voyager 催化，盘中创上市以来新高（东财 12:08）</td></tr>
+<tr><td>3</td><td>仙工智能 06106 <span class="badge-new">新增</span></td><td class="num">53.75</td><td class="num pct-up">+8.59%</td><td>机器人/物理AI</td><td>昨晚公告拟斥资不超 2 亿港元回购 H股（智通 16:22）+ 物理AI 板块情绪</td></tr>
+<tr><td>4</td><td>力量发展 01277 <span class="badge-new">新增</span></td><td class="num">1.78</td><td class="num pct-up">+8.54%</td><td>煤炭/红利</td><td>暴雪寒潮致动力煤价刷新年内新高；国盛证券 12-21 周报看好「海外3小煤」（布局南非）</td></tr>
+<tr><td>5</td><td>国星宇航 06935 <span class="badge-new">新增</span></td><td class="num">32.92</td><td class="num pct-up">+8.36%</td><td>太空AI/AI卫星</td><td>黄仁勋 12-21 年终信提 2027 年 DSX POD/Kyber Galaxy「AI工厂→太空计算」；盘中创新高（智通 16:22）</td></tr>
+<tr><td>6</td><td>科拓股份 02272 <span class="badge-cont">延续</span></td><td class="num">472.00</td><td class="num pct-up">+7.08%</td><td>AI智慧停车（妖股）</td><td>筹码博弈延续；盘中高见 503.5、低见 410.4 振幅大；<b>暂无新公告</b></td></tr>
+<tr><td>7</td><td>东鹏饮料 09980 <span class="badge-new">新增</span></td><td class="num">106.90</td><td class="num pct-up">+6.16%</td><td>新消费（饮料）</td><td>董事会批准 H股激励计划，花旗维持「买入」、目标价 151.6 港元（智通 16:22）</td></tr>
+<tr><td>8</td><td>深圳国际 00152 <span class="badge-new">新增</span></td><td class="num">4.32</td><td class="num pct-up">+5.49%</td><td>红利/物流</td><td>港股红利低波资金抱团（10:47 盘中速报列为红利领涨成份股）；暂无个股公告</td></tr>
+<tr><td>9</td><td>心动公司 02400 <span class="badge-cont">延续</span></td><td class="num">47.04</td><td class="num pct-up">+4.58%</td><td>AI游戏</td><td>新增催化：轻量互动游戏平台 TapTap Play 上线（AI 创作）；仙境传说 2 二测定档 12-23（智通 16:22）</td></tr>
+<tr><td>10</td><td>东方海外国际 00316 <span class="badge-new">新增</span></td><td class="num">148.50</td><td class="num pct-up">+4.14%</td><td>航运（蓝筹领涨）</td><td>马士基宣涨 1 月欧线至 5500 美元 + 周五 EC 主力 +3.45% + 摩根大通上调 2027 干散 EPS 32%</td></tr>
+<tr><td>11</td><td>海底捞 06862 <span class="badge-new">新增</span></td><td class="num">10.39</td><td class="num pct-up">+3.49%</td><td>餐饮</td><td>消费政策预期升温 + 国信证券看好连锁龙头翻台率与同店修复</td></tr>
+<tr><td>12</td><td>百威亚太 01876 <span class="badge-new">新增</span></td><td class="num">6.135</td><td class="num pct-up">+3.37%</td><td>消费/防御</td><td>消费板块情绪带动；<b>暂无个股专属催化</b></td></tr>
+<tr><td>13</td><td>华润电力 00836 <span class="badge-new">新增</span></td><td class="num">19.88</td><td class="num pct-up">+2.85%</td><td>电力/红利</td><td>高股息蓝筹上扬（智通 16:22）；红利资金抱团</td></tr>
+<tr><td>14</td><td>中远海控 01919 <span class="badge-new">新增</span></td><td class="num">17.94</td><td class="num pct-up">+2.69%</td><td>航运</td><td>集运/干散/油运运价共振上行</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">另列：<b>瑞博生物-B（06938）+5.12%</b>（公告拟至多 3 亿元回购+股权激励，见第七节）；绿茶集团 +3.87%、太平洋航运 +3.30%、波司登 +2.88%、工商银行 +2.34%、蜜雪集团 +1.95% 同向。<span class="na">同日「涨幅榜」前端出现百乐皇宫（02536）+56.16%，但全日成交仅约 227 万港元，属仙股异动、无参考意义，仅入灰底块，不计入榜单。</span></p>
+<p style="margin-top:10px;font-size:13.5px;"><b>一句话归纳：</b>这不是分散的个股行情，而是清晰的高低切换——<b>昨日 AI 应用/大模型主线大面积退潮</b>（智谱 −13.91%、MINIMAX −8.48%、明略 −8.27%、海致 −8.70%、亚信 −8.22%、迈富时 −5.25%、商米 −16.19%），仅深演智能独涨；<b>资金转向航运运价、餐饮消费、煤炭/电力红利三大防御方向</b>，机器人/物理 AI 凭个股催化（专利、回购）局部突围。涨幅榜前 14 中 AI 链仅 5 只、防御+消费+航运 9 只，主线已从「AI 独舞」切换为「防御轮动 + AI 链内部极端分化」。</p>
+</div>
+
+<h2 id="s3">三、板块归堆：4 大方向</h2>
+<div class="card">
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>方向</th><th>包含榜单个股</th><th>占比</th><th>强弱</th></tr></thead>
+<tbody>
+<tr><td>AI 应用/机器人/物理AI（内部极端分化）</td><td>深演智能、一微科技、仙工智能、国星宇航、科拓股份、心动公司</td><td>约 6/14</td><td><span class="pill p-red">局部强</span><span class="pill p-green">整体弱</span></td></tr>
+<tr><td>航运运价链</td><td>东方海外国际、中远海控（另有太平洋航运）</td><td>约 2.5/14</td><td><span class="pill p-red">强</span></td></tr>
+<tr><td>餐饮/新消费</td><td>海底捞、东鹏饮料、百威亚太、波司登（另有绿茶、蜜雪、沪上阿姨）</td><td>约 4/14</td><td><span class="pill p-yellow">中强</span></td></tr>
+<tr><td>红利/煤炭/电力防御</td><td>力量发展、深圳国际、华润电力、工商银行</td><td>约 4/14</td><td><span class="pill p-blue">中</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">说明：强弱为「观点」，依据当日涨幅、成交与消息密度；AI 链「局部强」指个股催化标的逆势上涨，「整体弱」指板块指数方向（大模型/硬件）集体大跌。黄金股随现货金失守 3600 美元延续调整（紫金黄金国际 −3.25%），未入上涨榜。</p>
+</div>
+
+<h2 id="s4">四、为什么会涨？——板块级驱动（当日真实催化）</h2>
+<div class="card">
+<div class="viewnote">收盘 16:00 / 盘后信息截至 16:30｜全天视角</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>驱动因素</th><th>具体内容</th><th>来源时点</th></tr></thead>
+<tbody>
+<tr><td>OpenAI Voyager / GPT-Ada（双刃剑）</td><td>OpenAI 12-21 正式推出前沿 AI 合作计划 OpenAI Voyager，并发布首款模型 GPT-Ada（覆盖芯片设计、机器人控制、动画游戏、科研）。一面：通用大模型加速机器人产业落地 → 机器人股逆势大涨（一微、仙工、兆威）；另一面：SemiAnalysis 测评称其自主编写的软件栈绕开英伟达大部分「软件护城河」→ 算力需求叙事受冲击 → AI 硬件（光通信/PCB/半导体）集体杀跌，恒科午后跳水。</td><td>OpenAI 12-21；智通财经 16:22 收评；盘前哨 09:13</td></tr>
+<tr><td>航运运价上行共振</td><td>上周五集运指数 EC 主力合约收涨 3.45%；马士基第 53 周欧基港开舱大柜报价升至 5000 美元（较上旬累计抬升约 1400 美元）并发布 1 月涨价函宣涨至 5500 美元，MSC、达飞、东方海外等跟进；摩根大通将干散货 2027 年 EPS 预测上调 32%、油轮上调 6%。</td><td>智通财经 16:22 收评（引 EC/船司/JPM）</td></tr>
+<tr><td>寒潮 + 动力煤年内新高</td><td>全国多地暴雪寒潮，动力煤价格大幅上涨刷新年内新高；国盛证券 12-21 周报：11 月原煤产量 −7.7%、进口量 −8.6%、火电发电量 +2.9%，供需存缺口，看好「海外3小煤」（力量发展布局南非、兖煤澳大利亚、中国秦发布局印尼）。</td><td>国盛证券 12-21 周报；东财 11:42；金融界 15:31</td></tr>
+<tr><td>消费政策预期 + 券商唱多餐饮</td><td>餐饮消费股随政策预期升温；国信证券：11 月餐饮社零低速增长，行业增量靠品牌份额与门店效率，建议关注供应链成本优势、单店模型可复制的连锁龙头（海底捞、小菜园有望受益翻台率与同店修复）。</td><td>智通财经 16:22 收评（引国信证券）</td></tr>
+<tr><td>出口管制升级博弈</td><td>商务部 12-22 就美国会审议通过《2026 年出口管制现代化法案》答记者问，称如美方一意孤行中方必将坚决反制 → 半导体链（中芯 −6.59%、华虹 −8.07%、壁仞 −11.73%、天数智芯 −10.77%）双端承压。</td><td>商务部 12-22；智通财经 16:22</td></tr>
+<tr><td>回购/激励类公司行为</td><td>仙工智能（昨晚公告拟 ≤2 亿港元回购 H股）；瑞博生物-B（公告拟 ≤3 亿元回购+激励）；东鹏饮料（H股激励计划，花旗称有助达成 2027 年利润目标、市场原期望偏低）。</td><td>公司公告 12-21/12-22；智通 16:22</td></tr>
+<tr><td>美债利率与金价压制</td><td>美国 10 年期国债收益率隔夜上行 3.7bp 至 5.016%，时隔两周再上 5%；现货金失守 3600 美元（16:2x 报 3592.82 美元）；CME FedWatch 定价 1 月加息 25bp 概率 85% → 成长股估值与黄金股双压制。</td><td>智通财经 16:22 收评</td></tr>
+<tr><td>隔夜外围映射</td><td>隔夜美股（12-21）：道指 +0.45%、标普 +0.66%（四连涨）、纳指 +0.52% 首破 25000 点；Anthropic 纳指 100 首日收 +4.24%（盘中曾 −12%）。</td><td>新浪盘前哨 12-22 09:13；微博盘前速览 08:16</td></tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:13.5px;"><b>全天盘面演变（观点）：</b>早盘 AI 硬件已领跌（午评：光通信/PCB/半导体跌幅居前，长飞、海光芯正跌超 8%），午间恒指尚 +0.22%；<b>午后 AI 大模型股持续跳水</b>（财联社 15:43：智谱、迅策均跌逾 14%，迅策盘中曾涨近 9% 后反转），拖累恒生科技从 −1.57% 扩大至收盘 −2.66%；恒指靠航运/红利/餐饮护盘收红——「高开冲高回落、午后 AI 跳水、防御护盘」是全天主线。</p>
+<div class="tbc"><b>待证实：</b>AI 大模型股午后跳水的直接触发因素，除高位获利回吐与 AI 硬件杀跌传导外，另有媒体提及 DeepSeek 于近日首次向网页/App 端普通用户提供付费服务（12-22 财经早餐转述），或加剧行业商业化竞争担忧——该消息与个股跌幅的因果关联未能核实，仅供参考。</div>
+</div>
+
+<h2 id="s5">五、每只股票「为什么涨」逐一点评</h2>
+<div class="card">
+<ul class="tight">
+<li><b>深演智能（02723）+38.89% 收 58.00</b> <span class="badge-cont">延续分析｜新增</span>：<b>新增：昨日 +100.58% 后情绪续涨</b>，但开盘一度跌超 14%（9:47 报 35.84），随后暴力拉升、盘中最高 71.75（约 +71.8%）、尾盘回落收 +38.89%，全日成交 14.18 亿港元；催化为源达信息研报看多（订单端高增长信号）+ 昨日 FORCE 大会/Anthropic 映射情绪余温，<b>仍无个股公告</b>。</li>
+<li><b>一微科技（02065）+27.13% 收 31.68</b> <span class="badge-new">新增</span>：公司公开一项「基于机器人配置文件的简化处理方法」专利，叠加 OpenAI Voyager 强调机器人控制能力，物理 AI 情绪发酵；盘中创上市以来新高。公司主营智能移动机器人解决方案（惯导/单模态/多模态机器人解决方案，东财 12:08）。<span class="src">上市时间等基本信息暂无/待核实。</span></li>
+<li><b>仙工智能（06106）+8.59% 收 53.75</b> <span class="badge-new">新增</span>：<b>个股专属催化</b>——昨晚公告拟斥资不超 2 亿港元回购 H股，叠加物理 AI 板块情绪（智通 16:22）。</li>
+<li><b>力量发展（01277）+8.54% 收 1.78</b> <span class="badge-new">新增</span>：寒潮暴雪致动力煤价刷新年内新高，国盛证券 12-21 周报将其列为「海外3小煤」（布局南非）首选之一；南向近 5 日累计净增持 645.4 万股（证券之星 12-19）。</li>
+<li><b>国星宇航（06935）+8.36% 收 32.92</b> <span class="badge-new">新增</span>：黄仁勋 12-21 年终信提及 2027 年 DSX POD 与 Kyber Galaxy、「从 AI 工厂走向太空计算」；公司为港股「太空AI第一股」，截至 10 月 20 日持有 114 颗待交付 AI 卫星订单、合约总值 34.75 亿元（智通 16:22）；盘中创新高。</li>
+<li><b>科拓股份（02272）+7.08% 收 472.00</b> <span class="badge-cont">延续分析</span>：妖股筹码博弈延续，盘中高见 503.5、低见 410.4；<b>暂无个股专属催化/新公告</b>，仅写新增信息：成交 3.10 亿港元、振幅仍大。</li>
+<li><b>东鹏饮料（09980）+6.16% 收 106.90</b> <span class="badge-new">新增</span>：<b>个股专属催化</b>——董事会批准针对核心员工及管理团队的 H股激励计划，花旗认为有助激励管理层达成 2027 年预测利润目标且市场原期望偏低，维持「买入」、目标价 151.6 港元（智通 16:22）。评级≠立刻上涨。</li>
+<li><b>深圳国际（00152）+5.49% 收 4.32</b> <span class="badge-new">新增</span>：港股红利低波资金抱团（红利低波 ETF 成份股领涨之一，10:47 盘中速报）；<b>暂无个股专属催化</b>。</li>
+<li><b>心动公司（02400）+4.58% 收 47.04</b> <span class="badge-cont">延续分析｜新增</span>：12-14 曾拆解（AI 游戏+版号）；<b>新增：TapTap Play 轻量互动游戏平台上线（AI 不到一周创作平台与首批数百款游戏）</b>，《仙境传说 RO：守护永恒的爱2》二测定档 12-23（智通 16:22）。</li>
+<li><b>东方海外国际（00316）+4.14% 收 148.50</b> <span class="badge-new">新增</span>：板块 beta 为主——马士基宣涨 + EC 上涨 + JPM 上调，公司自身同步宣涨欧线运价；领涨蓝筹。</li>
+<li><b>海底捞（06862）+3.49% 收 10.39</b> <span class="badge-new">新增</span>：消费政策预期升温 + 国信证券看好连锁龙头翻台率与同店修复；<b>暂无个股专属公告催化</b>。</li>
+<li><b>百威亚太（01876）+3.37% 收 6.135</b> <span class="badge-new">新增</span>：消费板块情绪带动；<b>暂无个股专属催化</b>。</li>
+<li><b>华润电力（00836）+2.85% 收 19.88</b> <span class="badge-new">新增</span>：高股息蓝筹上扬、红利资金抱团；<b>暂无个股专属催化</b>。</li>
+<li><b>中远海控（01919）+2.69% 收 17.94</b> <span class="badge-new">新增</span>：集运/干散/油运齐涨的板块 beta（马士基宣涨 + JPM 上调）。</li>
+<li><b>瑞博生物-B（06938）+5.12% 收 48.48</b> <span class="badge-cont">延续分析｜新增</span>：12-16 曾拆解（拜耳 siRNA 合作）；<b>新增：公告拟进一步动用至多 2 亿元内部资金回购 H股、另至多 1 亿元用于股份激励，合计至多 3 亿元</b>（公司公告，智通 16:22）。</li>
+</ul>
+<p class="small">对照面（同主线对照，非上涨榜）：智谱 −13.91%（成交约 74 亿居全市场首位）、迅策 −14%+（盘中曾 +9% 后反转）、MINIMAX −8.48%、明略 −8.27%、海致 −8.70%、亚信 −8.22%、迈富时 −5.25%、商米科技 −16.19%；AI 硬件：芯碁微装 −13.55%、中际旭创 −12.95%、长飞 −12.75%、剑桥科技 −12.11%、天数智芯 −10.77%、壁仞 −11.73%、中芯 −6.59%、华虹 −8.07%、快手 −5.09%。</p>
+</div>
+
+<h2 id="s6">六、重点拆解：深演智能（02723）——当日最强个股</h2>
+<div class="card">
+<p class="small"><span class="badge-cont">延续分析</span>（12-21 已拆解公司基本面，本节只补充新增信息；「评级≠立刻上涨」）</p>
+<h3>1. 它是什么公司</h3>
+<p style="font-size:13.5px;">深演智能（02723.HK），前身品友互动（iPinYou）2009 年创立，2026 年上半年在港上市，被称为「港股 AI 智能体第一股」；主营 AI 决策与营销智能体（AlphaDesk / AlphaData / DeepAgent），服务头部品牌客户（此前记录：468+310 家客户）。<span class="na">上市至今股价、股东结构等详情以当日披露为准，部分字段暂无/待更新。</span></p>
+<h3>2. 上涨的直接催化剂（新增）</h3>
+<p style="font-size:13.5px;">逻辑链：OpenAI/Anthropic 等海外 AI 巨头动作（Anthropic 12-21 纳入纳指 100）→ 港股 AI 应用情绪发酵（12-17 FORCE 大会 DeepAgent 演讲预热）→ 源达信息研报看多（「头部客户验证、跨场景智能体复用提升单客价值，订单端已看到高增长信号」，智通 16:22 转述）→ 资金接力。<b>消息时间线：昨 +100.58% 翻倍 → 今晨开盘一度 −14.18%（9:47 报 35.84）→ 盘中最高 71.75（约 +71.8%）→ 尾盘回落收 58.00（+38.89%），全日振幅约 52%（35.10–71.75），成交 14.18 亿港元。</b>全日无公司公告，属纯情绪+研报驱动（事实：无公告；归因：观点）。</p>
+<h3>3. 上涨的「助攻」因素</h3>
+<p style="font-size:13.5px;">次新股属性 + 小流通盘筹码结构（昨日记录：流通盘小）；AI 应用主线此前连续发酵的惯性资金；两日累计约 +179% 的赚钱效应吸引短线资金；恒指微涨提供了相对稳定的 beta 环境。</p>
+<h3>4. 必须提示的风险（客观）</h3>
+<ul class="tight">
+<li><b>估值与基本面脱节：</b>按 12-21 记录的腾讯口径 PE TTM 约 3760 倍推算，58.00 港元对应约 5200 倍（推算值，观点）；两日近 1.8 倍涨幅无公告/业绩支撑。</li>
+<li><b>日内巨震已现筹码松动：</b>今日低开 14%→盘中 +71.8%→收 +38.89%，尾盘明显回落，追高资金亏损面大；次新+妖股高波动特征显著。</li>
+<li><b>单一研报不可外推：</b>源达信息为第三方研报，订单「高增长信号」未经公司公告证实（评级≠立刻上涨）。</li>
+<li><b>圣诞前流动性收缩：</b>12-24 半日市、25–26 休市，高换手妖股在流动性收缩期回撤风险放大。</li>
+</ul>
+</div>
+
+<h2 id="s7">七、盘后增量信息（截至 16:30）</h2>
+<div class="card">
+<ul class="tight">
+<li><b>商务部就美《2026 年出口管制现代化法案》答记者问</b>（商务部 12-22）：称如美方一意孤行，中方必将坚决反制 → 对次日半导体链（中芯/华虹/壁仞等）情绪影响偏空，需关注美方落地节奏与中方反制清单。</li>
+<li><b>现货黄金失守 3600 美元</b>（智通 16:22，现货金 16:2x 报 3592.82 美元）+ 美债 10Y 站上 5%：黄金股与港股成长股估值明日继续承压。</li>
+<li><b>美国 11 月 PCE 物价指数与三季度 GDP 终值</b>将于周三（美东时间）公布，CME FedWatch 定价 1 月加息 25bp 概率 85% → 周三晚为本周港股最大宏观变量。</li>
+<li><b>南向资金全日数据截至 16:30 未披露</b>：<span class="na">暂无/待更新</span>（盘中 14:14 净买入已超 40 亿港元，人民财讯）。</li>
+<li><b>招商证券观点（16:22 收评转述）</b>：港股出现震荡筑底迹象，随着内外流动性逐步走向宽松、IPO 放缓、解禁实际卖出小于表观数字，港股有望触底回升——机构中期偏多、短期仍受情绪主导（观点，评级≠立刻上涨）。</li>
+</ul>
+</div>
+
+<h2 id="s8">八、风险提示（当日榜单需注意的 3 点）</h2>
+<div class="card">
+<div class="sum-item"><span class="pill p-purple">变量 1</span>AI 应用高位股剧烈波动：深演两日约 +179%、PE 推算超 5000 倍、尾盘回落，智谱/MINIMAX 等昨日热门股今日集体重挫——高位筹码博弈风险显著（观点）。</div>
+<div class="sum-item"><span class="pill p-green">利空 2</span>主线退潮扩散风险：AI 硬件（光通信/PCB/半导体）与黄金股已连续杀跌，若出口管制博弈升级或美 PCE 超预期，防御性上涨方向也可能被大盘情绪拖累补跌（观点）。</div>
+<div class="sum-item"><span class="pill p-yellow">关注 3</span>圣诞前流动性 + 仙股噪音：12-24 半日市、25–26 休市，存量资金博弈放大波动；百乐皇宫 +56.16% 全日成交仅约 227 万港元，涨幅无参考意义，切勿误读为板块信号。</div>
+<div class="tbc"><b>待证实：</b>DeepSeek 付费模式与 AI 大模型股午后跳水的因果关联（见第四节灰底）；深演智能「订单端高增长信号」来自第三方研报转述，未经公司公告核实。</div>
+</div>
+
+<div class="foot">
+<p><b>数据来源：</b>致富CHIEF热门榜（今日接口不可用，延续替代方案）/ 腾讯行情收盘快照 / 东方财富 / 智通财经（16:22 收评）/ 人民财讯 / 财联社 / 证券时报网 / 每经 / 国盛证券·国信证券·花旗·摩根大通·招商证券（转述注明）/ 公司公告（仙工智能、瑞博生物、东鹏饮料），详见正文来源标注。</p>
+<p style="margin-top:6px;"><b>数据说明：</b>行情为当日 16:00 收盘数据（16:08 快照），非盘中快照；盘后信息截至北京时间 16:30；取不到的数据标「暂无/待更新」；未核实传闻只进灰底「待证实」块；同一数据双源比对，本日指数与榜单核心数据双源一致、无「两源分歧」项；memory.md 去重基线正常读取（近 6 期记录：12-14 至 12-21）。</p>
+<p style="margin-top:6px;"><b>免责声明：</b>本文为公开信息整理与逻辑分析，非投资建议；个股价格与涨幅以收盘数据及公开报道为准，未核实处注明「暂无」；引用机构评级仅作信息转述并注明「评级≠立刻上涨」；股票有风险，投资需谨慎。</p>
+<p style="margin-top:6px;"><b>再次提示：</b>行情为收盘数据，非盘中快照；盘后信息截至 16:30，临近次日开盘可能变动。本篇为港股复盘，A 股今日正常交易、无休市特例。</p>
+<p class="src" style="margin-top:6px;">AI 生成 · 港股热门榜个股板块分析（盘后版）定时任务 · 2026-12-22 16:30 触发</p>
+</div>
+
+</div>
+</body>
+</html>
