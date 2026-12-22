@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>盘中纪要 · 2026-12-22（周二）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65;padding:14px 10px 30px;}
+.wrap{max-width:1080px;margin:0 auto;}
+h1{font-size:21px;margin-bottom:6px;letter-spacing:.5px;}
+.meta{color:var(--muted);font-size:12px;line-height:1.8;}
+.notice{background:var(--card2);border:1px solid var(--line);border-left:3px solid #d29922;border-radius:8px;padding:9px 12px;margin:12px 0 18px;font-size:12px;color:var(--muted);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 14px 12px;margin-bottom:16px;}
+h2{font-size:16px;margin-bottom:10px;border-bottom:1px solid var(--line);padding-bottom:8px;}
+h3{font-size:14px;margin:12px 0 8px;color:#d8dee6;}
+.snap{float:right;font-size:11px;color:var(--muted);font-weight:normal;margin-top:2px;}
+.kpi-group{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;}
+.kpi{flex:1 1 120px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:118px;}
+.kpi .name{font-size:11px;color:var(--muted);}
+.kpi .val{font-size:17px;font-weight:700;margin:2px 0;}
+.kpi .chg{font-size:12px;font-weight:600;}
+.kpi .cap{font-size:10px;color:var(--muted);}
+.up{color:var(--up);} .down{color:var(--down);} .flat{color:var(--muted);}
+.tbl-wrap{overflow-x:auto;margin:8px 0 6px;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:12.5px;}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;color:var(--muted);font-weight:600;padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;}
+tbody td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top;}
+tbody td:first-child{position:sticky;left:0;background:var(--card);font-weight:600;white-space:nowrap;}
+tbody tr:hover td{background:rgba(255,255,255,.02);}
+tbody tr:hover td:first-child{background:var(--card2);}
+.na{color:var(--muted);font-style:italic;}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:11px;font-weight:600;margin-right:4px;white-space:nowrap;}
+.p-up{background:rgba(255,92,92,.16);color:var(--up);border:1px solid rgba(255,92,92,.4);}
+.p-down{background:rgba(38,194,129,.14);color:var(--down);border:1px solid rgba(38,194,129,.4);}
+.p-flat{background:rgba(139,148,158,.15);color:var(--muted);border:1px solid rgba(139,148,158,.4);}
+.p-watch{background:rgba(210,153,34,.14);color:#d29922;border:1px solid rgba(210,153,34,.4);}
+.p-fund{background:rgba(63,132,226,.16);color:#6cb2ff;border:1px solid rgba(63,132,226,.4);}
+.p-var{background:rgba(163,113,247,.15);color:#b58cff;border:1px solid rgba(163,113,247,.4);}
+.mkt{display:inline-block;padding:0 7px;border-radius:4px;font-size:10.5px;border:1px solid var(--line);color:var(--muted);margin-right:4px;background:var(--card2);white-space:nowrap;}
+.tbc{background:rgba(110,118,129,.12);border-left:3px solid #6e7681;border-radius:0 6px 6px 0;padding:8px 10px;font-size:12px;color:var(--muted);margin:8px 0;}
+.tag-new{display:inline-block;font-size:10px;color:#26c281;border:1px solid rgba(38,194,129,.5);border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:1px;}
+.tag-cont{display:inline-block;font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:1px;}
+.views{background:var(--card2);border-left:3px solid #6cb2ff;border-radius:0 6px 6px 0;padding:8px 10px;font-size:12.5px;margin-top:8px;}
+.news-item{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:12.5px;}
+.news-item .src{color:var(--muted);font-size:11px;margin-top:4px;}
+.anchor{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:12px;margin-bottom:16px;}
+.anchor a{color:#6cb2ff;text-decoration:none;margin-right:10px;white-space:nowrap;}
+a{text-decoration:none;}
+.quick{font-size:13px;}
+.quick li{margin:6px 0 6px 18px;}
+.summary-line{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);}
+footer{border-top:1px solid var(--line);margin-top:18px;padding-top:12px;font-size:11.5px;color:var(--muted);line-height:1.9;}
+b,strong{color:#f0f4f9;}
+.up b,.down b{color:inherit;}
+@media(max-width:600px){body{font-size:13px;}h1{font-size:18px;}table{min-width:560px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div style="margin-bottom:4px;"><span class="mkt">A股</span><span class="mkt">港股</span><span class="mkt">日经</span><span class="mkt">韩国</span></div>
+<h1>盘中纪要 · 2026-12-22（周二）</h1>
+<div class="meta">北京 2026-12-22 12:15 · A股：开市 · 港股：开市 · 日本：开市 · 韩国：开市<br>
+口径：A股 11:30 上午收盘 / 港股 12:00 上午收盘 / 日经上午收盘（约北京时间 10:30）/ 韩国 12:15 盘中 / 新闻公告截至 12:15</div>
+<div class="notice">本纪要内容截至北京时间 12:15。A股与港股为上午收盘数据，日经为上午收盘，韩国为 12:15 盘中数据（非收盘，最新可得盘中快照口径见第 3 节标注）；涨红跌绿，两位小数；所有观点均标注「观点」，不构成投资建议。</div>
+
+<div class="card quick">
+<h2>60 秒速览</h2>
+<ul>
+<li><span class="pill p-down">利空</span><b>A股冲高回落</b>：沪指 −0.47%，半日缩量至约 8700 亿</li>
+<li><span class="pill p-down">利空</span><b>科技杀跌</b>：科创50 −1.83%，主力半日净流出约 363 亿（单源）</li>
+<li><span class="pill p-watch">关注</span><b>高位股分化</b>：网安二六三 1 分钟闪蹦跌停，太极股份逆势 4 连板<span class="tag-cont">延续异动</span></li>
+<li><span class="pill p-var">变量</span><b>美芯片法案两院通过</b>：已送特朗普签署，半导体链双端承压<span class="tag-new">新增</span></li>
+<li><span class="pill p-flat">中性</span><b>港股分化</b>：恒指 +0.22%、恒科 −1.57%，红利资产护盘</li>
+</ul>
+<div class="summary-line">A股上午：<b class="down">弱</b> ｜ 港股上午：<b>分化</b>（指数平、科技弱、红利强）｜ 午后最大变量：<b>科技/高位股能否止跌 + 韩股存储链午后走势（13:00 后）</b></div>
+</div>
+
+<div class="anchor"><b>锚点导航：</b><a href="#s1">1 A股上午</a><a href="#s2">2 港股上午</a><a href="#s3">3 日韩上午</a><a href="#s4">4 异动个股</a><a href="#s5">5 上午信息</a><a href="#s6">6 午后关注</a></div>
+
+<div class="card" id="s1">
+<h2>1）A股上午复盘<span class="snap">A股 11:30 上午收盘</span></h2>
+<div class="kpi-group">
+<div class="kpi"><div class="name">上证指数</div><div class="val">3607.21</div><div class="chg down">−0.47%</div><div class="cap">上午收盘</div></div>
+<div class="kpi"><div class="name">深证成指</div><div class="val">10702.73</div><div class="chg down">−1.20%</div><div class="cap">上午收盘</div></div>
+<div class="kpi"><div class="name">创业板指</div><div class="val">2320.79</div><div class="chg down">−1.88%</div><div class="cap">上午收盘</div></div>
+<div class="kpi"><div class="name">科创50</div><div class="val">1305.61</div><div class="chg down">−1.83%</div><div class="cap">上午收盘</div></div>
+<div class="kpi"><div class="name">北证50</div><div class="val na">暂无</div><div class="chg down">−2.06%</div><div class="cap">上午收盘（点位未取到）</div></div>
+<div class="kpi"><div class="name">沪深300</div><div class="val">3968.23</div><div class="chg down">−0.48%</div><div class="cap">上午收盘</div></div>
+<div class="kpi"><div class="name">中证1000</div><div class="val">6159.88</div><div class="chg down">−1.58%</div><div class="cap">上午收盘</div></div>
+</div>
+<p style="font-size:12px;color:var(--muted);margin-bottom:6px;">三大指数集体低开后短暂翻红再翻绿，低走至午盘（中国经营报 11:38）；上证盘中低点 3604.30、勉强守住 3600 上方（腾讯行情 12:05 快照）。</p>
+<h3>市场情绪表</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>指标</th><th>数据</th><th>口径与来源</th></tr></thead>
+<tbody>
+<tr><td>半日成交额</td><td><b>8740.57 亿元</b>（另一源 8680 亿，两源差约 60 亿，差异小于 1%）</td><td>较昨日同期（8998.69 亿）<b>缩量约 258—319 亿</b>；中国经营报 11:38 / 微博午评 11:38，两源标注</td></tr>
+<tr><td>上涨 / 下跌家数</td><td>上涨约 1000 余 / 下跌 4200 余</td><td>微博午评 11:38、中国经营报 11:38 相互印证；10:47 盘中速报快照曾为涨 1589 / 跌 3601；11:30 精确家数暂未取到</td></tr>
+<tr><td>涨停 / 跌停</td><td>涨停 <b>24 只</b>（不含 ST；全口径另一源 27 只）；跌停约 <b>25 只</b>（单源待核，财联社未披露跌停数）</td><td>财联社午间涨停分析 11:52 / 21财经 11:52 / 微博 11:38，口径差异已标注</td></tr>
+<tr><td>连板高度</td><td><b>4 板</b>（粤宏远A、太极股份、海能达）；连板股共 11 只</td><td>财联社 11:52</td></tr>
+<tr><td>封板率 / 炸板</td><td>封板率 <b>50%</b>，封板未遂 24 股（炸板率约 50%）</td><td>财联社 11:52（不含 ST、退市股）</td></tr>
+<tr><td>主力资金</td><td>半日净流出约 <b>363.31 亿元</b>，散户净流入约 363.33 亿（单源）</td><td>百家号午盘收评 11:31，单源待核</td></tr>
+</tbody>
+</table></div>
+<h3>板块与风格</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>板块方向</th><th>表现</th><th>代表个股 / 事件</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>休闲食品 / 饮料乳品 / 调味发酵品 / 食品加工</td><td class="up">涨幅居前</td><td>—（21财经午评板块口径）</td><td>呼应商务部「消费扩容提质、优化以旧换新」（12-22 晨间资讯），消费防御+政策双属性</td></tr>
+<tr><td>机器人执行器 / 减速器 / 动力电池回收</td><td class="up">早盘 +3.13% / +2.42% / +1.68%</td><td>粤宏远A 4连板（人形机器人+精密传动，微博 11:14）</td><td>机器人主线延续<span class="tag-cont">延续异动</span>，为上午少数强方向</td></tr>
+<tr><td>冶钢原料（钢铁上游）</td><td class="up">涨幅居前</td><td>—（21财经午评 11:52）</td><td>顺周期补涨</td></tr>
+<tr><td>网络安全 / 量子科技</td><td>剧烈分化</td><td>二六三开盘 1 分钟跌停；太极股份 4 连板、海能达 4 连板（涨停后开板）、三六零涨超 4%；拓尔思等跌超 5%</td><td>高位退潮+低位晋级并存，昨日主线今天兑现压力集中释放</td></tr>
+<tr><td>半导体芯片 / 算力硬件 / 光通信</td><td class="down">跌幅居前</td><td>佰维存储获科创50ETF华夏举牌（盘前）但板块仍弱</td><td>美芯片法案落地 + 韩股存储链回调 + 隔夜费半 −0.67% 三重压制</td></tr>
+<tr><td>影视传媒</td><td class="down">跌幅居前</td><td>—（中国经营报 11:38）</td><td>昨日领涨方向退潮</td></tr>
+<tr><td>房地产</td><td class="down">集体下跌</td><td>金科股份连续第 7 日跌停（昨晚严重异常波动公告）、福星股份/荣盛发展跌停、首开股份跌超 8%</td><td>格隆汇 12:00；昨日 4 连板的具身智能概念股首开股份高位破位</td></tr>
+</tbody>
+</table></div>
+<p style="font-size:12.5px;margin-top:6px;">资金特征：昨日放量普涨（1.36 万亿）后今日显著缩量回调，风格由「软件+医疗+影视」进攻切回「消费防御+机器人」，高低切换加速、封板率降至 50%，赚钱效应明显收缩。</p>
+<div class="views"><b>观点</b>｜A股上午整体偏弱：指数与个股双弱、缩量、封板率腰斩，主因隔夜美芯片法案两院通过落地引发科技链集中兑现，叠加昨日普涨后的获利回吐；3600 关口与昨日上跳缺口为午后第一观察位，若高位股退潮继续扩散需防亏钱效应传染。（依据：缩量+净流出+封板率 50%+4200 余家下跌）</div>
+</div>
+
+<div class="card" id="s2">
+<h2>2）港股上午复盘<span class="snap">港股 12:00 上午收盘（腾讯行情 11:59:59 快照）</span></h2>
+<div class="kpi-group">
+<div class="kpi"><div class="name">恒生指数</div><div class="val">22262.57</div><div class="chg up">+0.22%</div><div class="cap">上午收盘（+47.77 点）</div></div>
+<div class="kpi"><div class="name">恒生科技指数</div><div class="val">3585.66</div><div class="chg down">−1.57%</div><div class="cap">上午收盘（−57.12 点）</div></div>
+<div class="kpi"><div class="name">恒生国企指数</div><div class="val">7600.40</div><div class="chg down">−0.04%</div><div class="cap">上午收盘（−3.10 点）</div></div>
+</div>
+<p style="font-size:12px;color:var(--muted);margin-bottom:6px;">恒指低开 0.08%（22196.64）后回升转涨，盘中高 22342.33；恒生科技全天弱势（财联社/每经 12:01—12:07 午评 + 腾讯行情快照）。</p>
+<h3>市场情绪表</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>指标</th><th>数据</th><th>口径与来源</th></tr></thead>
+<tbody>
+<tr><td>半日成交额</td><td class="na">暂未取到</td><td>午间半日口径尚未披露</td></tr>
+<tr><td>南向资金（半日）</td><td class="na">暂未取到</td><td>半日净买入数据午间未披露；12-21 全天净买入 13.51 亿港元（沪 +14.79、深 −1.28），近 5 日趋势：12-15 +102.77 → 12-16 +65.07 → 12-17 +22.35 → 12-21 +13.51 亿，逐日递减（微博·港股通 07:27）</td></tr>
+<tr><td>涨跌家数 / 广度</td><td class="na">暂未取到</td><td>午间口径未披露</td></tr>
+<tr><td>AH 溢价</td><td class="na">暂未取到</td><td>午间未披露</td></tr>
+<tr><td>结构性亮点</td><td>港股红利资产集体走强</td><td>恒生港股通红利低波动指数涨近 1%，深圳国际、华润电力、中国外运、中远海控领涨，港股红利低波 ETF 招商放量拉升（腾讯网·盘中速报 10:47）</td></tr>
+</tbody>
+</table></div>
+<h3>板块与个股</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>方向</th><th>表现</th><th>代表个股</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>光通信 / PCB / 半导体</td><td class="down">跌幅居前</td><td>天数智芯(HK9903) 跌逾 9%、长飞光纤光缆(HK6869) 跌超 8%、海光芯正(HK1191) 跌超 8%、建滔积层板跌超 6%、华虹宏力(HK1347)/兆易创新(HK3986) 跌近 6%、中芯国际(HK0981) 跌逾 4%</td><td>人民财讯 12:07（同花顺转）；叠加富时罗素季调（长飞被剔出富时中国50、兆易被剔出富时中国A50，12-21 生效）</td></tr>
+<tr><td>红利低波 / 高股息</td><td class="up">领涨</td><td>深圳国际、华润电力、中国外运、中远海控</td><td>指数股息率 6.33%，节前防御资金抱团（腾讯网 10:47）</td></tr>
+<tr><td>科技个别亮点</td><td class="up">逆势大涨</td><td>国星宇航(HK6935) 涨超 13%、东鹏饮料走强</td><td>人民财讯 12:07；国星宇航驱动暂未核实（原因待证实，见灰底块）</td></tr>
+</tbody>
+</table></div>
+<div class="tbc">港股国星宇航（HK6935）上午涨超 13%：盘面异动属实（人民财讯 12:07），但截至 12:15 未检索到明确催化，原因待证实/待更新，仅作盘面提示、不作定性。</div>
+<p style="font-size:12.5px;margin-top:6px;">联动观察：港股「指数平、结构弱」与 A 股科技杀跌同向——光通信/半导体两端共振下跌（富时调仓为港股特有放大器）；红利防御与 A 股消费防御形成亚太盘中共同的避险取向；美债 10Y 重上 5%（隔夜）、圣诞假期临近流动性趋淡亦压制科技估值端。（来源：微博财经早报 08:54 等）</p>
+<div class="views"><b>观点</b>｜港股上午结构防御特征明显：恒指靠红利与高股息撑住，恒科 −1.57% 与 A 股科创50 −1.83% 共振，指向亚太科技/半导体风险偏好整体回落；南向净买入连续 4 周递减、护盘力度边际减弱。对午后：港股科技弱势大概率继续压制 A 股算力/半导体情绪，红利风格在两端市场同步占优。（依据：恒科与科创50跌幅接近、富时调仓抛压、南向递减）</div>
+</div>
+
+<div class="card" id="s3">
+<h2>3）日韩股市上午走势<span class="snap">日本上午收盘（约北京时间 10:30）/ 韩国 12:15 盘中</span></h2>
+<h3>日本（日本上午收盘，约北京时间 10:30）</h3>
+<div class="kpi-group">
+<div class="kpi"><div class="name">日经225</div><div class="val">61489.32</div><div class="chg up">+0.10%</div><div class="cap">日本上午收盘</div></div>
+<div class="kpi"><div class="name">东证指数（TOPIX）</div><div class="val">3932.89</div><div class="chg up">+0.60%</div><div class="cap">日本上午收盘</div></div>
+</div>
+<p style="font-size:12.5px;">主要驱动：<b>①</b> 隔夜美股四连涨（道指 +0.45%、标普 +0.66%、纳指 +0.52%，微博财经早报 08:54）托底情绪；<b>②</b> 但芯片链开盘跳水——东京电子跌超 3%、爱德万测试跌超 2%、铠侠 −0.54%、软银短线 −0.09%（21财经雷达 08:27），半导体拖累下日经仅小涨守住 6.1 万上方；<b>③</b> 汇率：美元兑日元纽约尾盘小幅走弱（具体点位 12:15 前未取到，标注暂无）。</p>
+<h3>韩国（<b style="color:#d29922;">截至 12:15 盘中数据，非上午收盘</b>）</h3>
+<div class="kpi-group">
+<div class="kpi"><div class="name">KOSPI</div><div class="val na">点位暂无</div><div class="chg down">−1.64%</div><div class="cap">盘中快照：北京 10:47（12:15 整点快照暂未取到）</div></div>
+<div class="kpi"><div class="name">KOSDAQ</div><div class="val na">暂无</div><div class="chg na">暂无</div><div class="cap">12:15 前未取到</div></div>
+</div>
+<p style="font-size:12.5px;"><b>盘中路径</b>：低开 0.54% 报 5261.63（财联社 08:02）→ 09:13 跌幅扩大至 2% 报 5184.02（财联社/每经 09:11—09:13）→ 10:47 收窄至 −1.64%（腾讯网·盘中速报 10:47）。<b>注</b>：韩国市场北京时间 11:00—12:00 午间休市后恢复交易，12:15 整点快照暂未取到，以上为最新可得盘中快照口径，严禁视为收盘。<b>驱动</b>：昨日 KOSPI +2.72%（5290.34）大涨后的获利回吐 + 存储链领跌——SK海力士 −4%、三星电子 −3%（格隆汇 09:11）；隔夜美光/费半走弱共振；<b>韩国股市稳定基金已启动</b>（金融监督院院长李灿镇周一发布会，财联社 12-21 报道、东方财富 09:09 转引）。</p>
+<div class="views"><b>观点</b>｜日强韩弱分化：日本靠美股四连涨+出口蓝筹撑住，韩国存储链深度回调。映射到午后 A股/港股：半导体设备、存储、算力硬件情绪仍受压制（韩国为亚太存储定价锚），但日经守住正收益说明系统性抛压有限，风险偏好回落更多是结构性而非全局性。（依据：日韩指数一涨一跌、韩股跌幅集中于 SK海力士/三星）</div>
+</div>
+
+<div class="card" id="s4">
+<h2>4）异动个股关注（A股 + 港股）<span class="snap">截至 12:15</span></h2>
+<div class="tbl-wrap"><table>
+<thead><tr><th>名称 / 代码</th><th>市场</th><th>上午价格</th><th>涨跌幅</th><th>成交·换手·振幅</th><th>异动表现</th><th>异动原因与来源时间</th><th>值得关注点</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>二六三<br><span class="na">002467</span></td><td>A股</td><td>7.41 元</td><td class="down">跌停（−10%）</td><td>开盘 1 分钟封死，封单约 103.6 万手，成交额超 10 亿元，市值约 103 亿</td><td>开盘闪蹦·跌停</td><td>12-21 晚发布股票交易异常波动风险提示公告（自查主营业务无变化）；12 月累计涨超 90% 后高位兑现（21财经/腾讯 09:51—10:32）</td><td>网安高位人气股风向标，封单量级显示退潮烈度</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>太极股份<br><span class="na">002368</span></td><td>A股</td><td class="na">暂无</td><td class="up">涨停（4连板）</td><td>封单近 29 万手（另一源超 22 万手）</td><td>涨停·连板晋级</td><td>网安/数据要素主线延续；德银 12 月《2027 全球金融市场调查》：网络安全威胁成明年最大风险（东方财富 10:05）</td><td>公司已发风险提示：不存在应披露未披露事项，涨幅显著偏离大盘</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>粤宏远A<br><span class="na">000573</span></td><td>A股</td><td class="na">暂无</td><td class="up">涨停（4天4板）</td><td class="na">暂无</td><td>涨停·连板</td><td>人形机器人+精密传动，今日 9:25 秒板（微博涨停盘点 11:14）</td><td>机器人主线连板高度标杆</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>凯撒旅业<br><span class="na">000796</span></td><td>A股</td><td class="na">暂无</td><td class="up">涨停（3连板）</td><td class="na">暂无</td><td>涨停·连板</td><td>海南本地股延续活跃（财联社午间涨停分析 11:52）</td><td>海南自贸主题持续性观察样本</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>海能达<br><span class="na">002583</span></td><td>A股</td><td class="na">暂无</td><td class="up">开盘涨停后开板（约4连板未封住）</td><td class="na">暂无</td><td>炸板·大幅波动</td><td>网安/量子概念盘中活跃股，开盘涨停后开板（东方财富/微博 09:30—10:05）</td><td>开板回封与否代表主题内部分歧度</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>首开股份<br><span class="na">600376</span></td><td>A股</td><td class="na">暂无</td><td class="down">跌超 8%</td><td class="na">暂无</td><td>高位破位·跳水</td><td>房地产板块集体下跌，金科股份连续第 7 日跌停、福星/荣盛跌停（格隆汇 12:00）</td><td>昨日具身智能 4 连板人气股，今日高位反杀，情绪切换信号</td><td><span class="tag-cont">延续异动</span></td></tr>
+<tr><td>长飞光纤光缆<br><span class="na">06869.HK</span></td><td>港股</td><td>84.15 港元（10:47）</td><td class="down">跌超 8%（10:47 为 −5.87%，此后扩大）</td><td>10:47 成交额约 7.05 亿港元</td><td>放量下跌</td><td>富时罗素四季度调整 12-21 开市起生效：被剔出富时中国50指数（同花顺 10:52）+ 光通信板块整体回调（人民财讯 12:07）</td><td>调仓被动卖压 + 板块贝塔双杀，注意后续企稳位</td><td><span class="tag-new">新增</span></td></tr>
+<tr><td>国星宇航<br><span class="na">06935.HK</span></td><td>港股</td><td class="na">暂无</td><td class="up">涨超 13%</td><td class="na">暂无</td><td>逆势大涨</td><td>截至 12:15 未检索到明确催化（人民财讯 12:07 仅列异动）</td><td>港股科技普跌中的独立上涨，真实性待验证</td><td>原因待证实</td></tr>
+</tbody>
+</table></div>
+<div class="tbc">兆易创新港股（03986.HK）盘中跌超 5%（富时中国A50 调出、12-21 生效，同花顺 11:24），与 A 股半导体回调共振，因与长飞逻辑重合未单列。以上为基于公开信息的异动提示，不构成个股推荐。</div>
+<p class="na" style="font-size:11.5px;">以上为基于公开信息的异动提示，不构成个股推荐。</p>
+</div>
+
+<div class="card" id="s5">
+<h2>5）今日上午有价值信息（过去 12 小时至 12:15）</h2>
+
+<div class="news-item">
+<b>① 美国《2026年出口管制现代化法案》（S.6088）两院全部通过，送交特朗普签署</b><span class="tag-new">新增</span><br>
+北京时间 12-22 清晨 5:33，美众议院以 331 票赞成、0 票反对通过该 98 页一揽子法案（参议院 12-20 已一致通过、众院未作修改），拟将高端 AI 芯片对华禁售性能门槛写入法律，并把境外云端算力访问、浸没式光刻机及半导体设备销售与售后纳入管制，要求防转运核验、施压盟友限制设备销售；已送交特朗普，白宫尚未回应是否签署（腾讯网 10:53 / 百家号 08:02 / 卫星社 07:06）。<br>
+<b>值得关注：</b>出口管制从行政裁量走向立法化，两党票数足以推翻否决，长期约束升级；今天 A股/港股光通信、半导体设备、算力硬件领跌即第一反应。中方层面，外交部 12-21 表示将采取「坚决措施」维护企业权益（腾讯网 05:12），关注午后是否出台对等反制预告。<br>
+<span class="pill p-var">变量</span><span class="pill p-down">利空</span>涉及：半导体设备/光刻机链、AI算力、光通信、存储
+</div>
+
+<div class="news-item">
+<b>② 网安/量子高位股剧烈分化：二六三闪蹦跌停 vs 太极股份 4 连板</b><span class="tag-cont">延续异动</span><br>
+二六三开盘 1 分钟封死跌停（12-21 晚异动风险提示公告，12 月累计涨超 90%）；拓尔思、旋极信息、山石网科、奇安信、盛邦安全跌超 5%；太极股份 4 连板、海能达 4 连板（开板）、三六零涨超 4%、吉大正元/天威视讯 2 连板（21财经 09:51 / 微博 09:30 / 东方财富 10:05）。催化延续：德意志银行 12 月调查称网络安全威胁已成 2027 年全球金融市场最大风险。<br>
+<b>值得关注：</b>昨日网安全线涨停潮后主线内部生死切换，分化方向决定午后科技情绪；昨日已推送「网安涨停潮」，今天只写边际变化（退潮+龙头晋级）。<br>
+<span class="pill p-watch">关注</span>涉及：网络安全、量子科技、数据要素
+</div>
+
+<div class="news-item">
+<b>③ 富时罗素季度调整 12-21 生效，A50「纳八剔八」与富时中国50 调仓落地首日显威</b><span class="tag-new">新增</span><br>
+富时中国50：剔除新华保险、长飞光纤光缆（港股），纳入立讯精密 H、中际旭创 H；富时中国A50：兆易创新等 8 只调出、江苏银行等 8 只纳入，12-21 开市起生效（同花顺 10:52 / 11:24）。<br>
+<b>值得关注：</b>被动资金调仓卖压是今日长飞 −8%、兆易港股 −5% 的重要放大器，属一次性但短期压制调出标的；调入标的（立讯精密H、中际旭创H、江苏银行）或有承接。<br>
+<span class="pill p-fund">资金面</span>涉及：指数成分股、光通信、半导体存储、银行
+</div>
+
+<div class="news-item">
+<b>④ 发改委：郑栅洁 12-21 主持召开民营企业座谈会</b><span class="tag-new">新增</span><br>
+与粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠等企业座谈（盘前必读，百家号 08:11）。<br>
+<b>值得关注：</b>延续「民营经济+扩大内需」政策线（12-21 已推送韩文秀/商务部表态，本次为发改委具体动作的边际增量），对民企密集型制造与 AI 应用主题偏暖。<br>
+<span class="pill p-up">利好</span>涉及：民企制造、AI 应用、消费
+</div>
+
+<div class="news-item">
+<b>⑤ 商务部：推动消费扩容提质、优化消费品以旧换新</b><span class="tag-new">新增</span><br>
+12-22 晨间资讯披露（国富·财+ 09:00 / 腾讯网转）；同口径另有发改委等多部门：到 2028 年沿海港口多式联运港区铁路进港率达 78%。<br>
+<b>值得关注：</b>与今日 A 股休闲食品、饮料乳品、调味发酵品领涨直接呼应，消费政策预期在圣诞/元旦节点前再强化；港口多式联运目标对航运港口链偏暖。<br>
+<span class="pill p-up">利好</span>涉及：食品饮料、商贸零售、航运港口
+</div>
+
+<div class="news-item">
+<b>⑥ 环球晶圆：2027 年产能已全数售罄、已调涨 2027 年售价</b><span class="tag-new">新增</span><br>
+世界第三大晶圆制造商环球晶圆董事长徐秀兰 12-22 表示，市场需求强于预期，12/8/6 英寸产能全部售罄，先进逻辑制程与内存需求最旺，因原材料与电价上涨已调升 2027 年售价（腾讯网·操盘必读 06:59）。<br>
+<b>值得关注：</b>半导体硅片/材料景气长周期信号，与今日存储链短线回调形成中期/短期背离，午后半导体材料分支或相对抗跌。<br>
+<span class="pill p-watch">关注</span>涉及：半导体硅片/材料、存储
+</div>
+
+<div class="news-item">
+<b>⑦ 佰维存储获科创50ETF（华夏）举牌</b><span class="tag-new">新增</span><br>
+盘前必读披露（百家号 08:11）：科创50ETF 华夏对佰维存储持股触及举牌线。<br>
+<b>值得关注：</b>ETF 被动规模扩张带来的个股被动买入通道被市场关注，存储模组个股资金面边际利好；但今日存储链整体随韩股回调，资金面利好与板块贝塔对冲。<br>
+<span class="pill p-fund">资金面</span>涉及：存储模组、ETF 产业链
+</div>
+
+<div class="news-item">
+<b>⑧ 韩国股市稳定基金已启动；早间盘面：现货金破 3620 美元、白银站上 42 美元、布油逼近 89、比特币跌破 45000 美元</b><span class="tag-cont">延续异动</span><br>
+韩国金融监督院院长李灿镇 12-21 发布会确认稳定基金启动（财联社 12-21、东方财富 09:09 转引）；早间大宗快照见 21财经雷达 07:20。<br>
+<b>值得关注：</b>韩股干预信号意味着其回调深度或受限，是午后亚太风险偏好的稳定器变量；贵金属隔夜强势与 A 股贵金属昨日背离走势是否延续（获利了结 or 补涨）值得盘中验证。<br>
+<span class="pill p-var">变量</span>涉及：韩股、贵金属、原油、加密资产
+</div>
+
+</div>
+
+<div class="card" id="s6">
+<h2>6）午后关注</h2>
+<div class="news-item">
+<span class="pill p-var">变量</span> <b>科技/高位股止跌情况（13:00 后）</b>——<b>观点</b>：主力半日净流出 363 亿、封板率降至 50%、4200 余家下跌，若二六三封单松动、恒科午后企稳，科技情绪或有修复性反抽；反之需防高位股退潮向机器人、海南等强势主题传染。（依据：上午封板率与炸板结构）<br>
+<span class="pill p-watch">关注</span> <b>上证 3600 关口 + 昨日缺口承接</b>——<b>事实</b>：上证盘中低点 3604.30；<b>观点</b>：缩量回调下指数风险有限，关键看午后量能能否止缩，若半日缩量转为全天显著缩量则反弹弹性也受限。<br>
+<span class="pill p-flat">中性</span> <b>海外日历与日韩午后</b>——<b>事实</b>：美国 11 月 PCE 物价指数周三（12-23）21:30 公布，为年末美联储叙事最后试金石（微博财经早报 08:54）；韩国午后（北京 13:00 起）KOSPI 能否守住 −2% 以内、稳定基金护盘效果为亚太风向标；圣诞假期临近（港股 12-24 前后或有半日市安排，以港交所公告为准）外围流动性趋淡，午后追涨/杀跌宜留意节前效应。
+</div>
+</div>
+
+<footer>
+<p><b>数据来源：</b>东方财富 / 腾讯自选股（qt.gtimg.cn 行情快照 12:05、11:59:59）/ 财联社 / 人民财讯（同花顺转）/ 每经 / 21财经 / 智通财经 / 格隆汇 / 中国经营报 / 微博财经早报与涨停盘点 / 腾讯网·盘中速报，详见正文来源标注。公告类以公司披露为准，本纪要涉及公告均为媒体转述口径。</p>
+<p><b>数据说明：</b>取不到的数据一律标「暂无/暂未取到」，未编造；无法核实的传闻只进灰底「待证实」块；同一数据双源差异已逐条标注（跌停数、涨跌家数、半日成交额存在两源口径差）；A股为 11:30 上午收盘、港股为 12:00 上午收盘、日经为上午收盘（约北京 10:30）、韩国为 12:15 盘中数据（最新快照为北京 10:47，非收盘）；涨红跌绿；事实与观点分开，观点均已标注并给依据。</p>
+<p><b>免责声明：</b>本纪要仅作市场信息整理与展示，不构成任何投资建议或证券咨询服务。投资有风险，决策需谨慎。以上为信息整理，不构成投资建议。</p>
+<p><b>再次提示：</b>A股与港股为上午收盘数据，日经为上午收盘，韩国为 12:15 盘中数据非收盘；午间消息敏感，传闻已标注。</p>
+</footer>
+
+</div>
+</body>
+</html>
