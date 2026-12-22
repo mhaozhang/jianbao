@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股热门榜个股板块分析_2026-12-22（盘后版）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.7;font-size:15px;padding:16px 12px 40px;}
+.wrap{max-width:1080px;margin:0 auto;}
+h1{font-size:22px;margin:6px 0 4px;}
+h2{font-size:18px;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:#f0f6fc;}
+h3{font-size:15px;margin:14px 0 6px;color:#d2e3f7;}
+.sub{color:var(--muted);font-size:13px;margin-bottom:6px;}
+.dateline{font-size:12.5px;color:var(--muted);margin-bottom:8px;}
+.notice{background:var(--card2);border-left:3px solid #d29922;padding:10px 12px;font-size:12.5px;color:var(--muted);border-radius:4px;margin:10px 0 16px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:12px 0;}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0;}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;}
+.kpi .name{font-size:12px;color:var(--muted);}
+.kpi .val{font-size:19px;font-weight:700;margin-top:2px;}
+.kpi .note{font-size:11px;color:var(--muted);margin-top:2px;}
+.up{color:var(--up);} .down{color:var(--down);} .mut{color:var(--muted);}
+.tbl-wrap{overflow-x:auto;margin:10px 0;}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px;}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;}
+tbody td:first-child{position:sticky;left:0;background:var(--card);}
+tbody tr:hover td{background:#22283a;}
+tbody tr:hover td:first-child{background:#22283a;}
+.snap{font-size:11.5px;color:var(--muted);text-align:right;margin-top:2px;}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:11.5px;font-weight:600;margin:1px 3px 1px 0;white-space:nowrap;}
+.p-li{background:#3d1d1d;color:#ff7b7b;border:1px solid #ff5c5c;}
+.p-e{background:#12332a;color:#3adfa8;border:1px solid #26c281;}
+.p-n{background:#24292f;color:#adbac7;border:1px solid #444c56;}
+.p-w{background:#332a12;color:#e2b93b;border:1px solid #d29922;}
+.p-f{background:#122635;color:#58b7ff;border:1px solid #388bfd;}
+.p-v{background:#2a1d3a;color:#c79bff;border:1px solid #a371f7;}
+.p-zt{background:#3d2a10;color:#ffa657;border:1px solid #f0883e;}
+.t-p{background:#132a3d;color:#7ee7ff;border:1px solid #2995c9;}
+.tag{display:inline-block;padding:0 7px;border-radius:3px;font-size:11px;color:#cdd9e5;background:#21262d;border:1px solid #30363d;margin:1px 2px;white-space:nowrap;}
+.tbc{background:#1a1f28;border-left:3px solid #6e7681;padding:8px 12px;font-size:13px;color:var(--muted);border-radius:4px;margin:8px 0;}
+.na{font-style:italic;color:var(--muted);}
+.badge-new{display:inline-block;font-size:10px;color:#3adfa8;border:1px solid #26c281;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:middle;}
+.badge-cont{display:inline-block;font-size:10px;color:#8b949e;border:1px solid #444c56;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:middle;}
+.quick li{margin:7px 0 7px 18px;}
+.anchor{font-size:12.5px;background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:10px 0;}
+.anchor a{color:#58b7ff;text-decoration:none;margin-right:10px;white-space:nowrap;}
+.summary{font-size:13px;color:var(--muted);}
+.risk li{margin:6px 0 6px 20px;}
+footer{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted);}
+footer p{margin:5px 0;}
+b,strong{color:#f0f6fc;}
+@media (max-width:640px){body{font-size:14px;} h1{font-size:19px;} .kpi .val{font-size:16px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>A股热门榜个股板块分析_2026-12-22</h1>
+<div class="sub">【图解复盘】A股热门榜上涨个股 · 题材板块与上涨原因分析（盘后版）</div>
+<div class="dateline">数据时间：2026-12-22 15:00 收盘（盘后信息截至 16:45）｜来源：涨停榜/人气榜/龙虎榜 + 全天公开资讯；颜色约定：<span class="up">涨=红</span>，<span class="down">跌=绿</span>；涨停板制度说明：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%。</div>
+<div class="notice">📌 数据说明提示条：本页行情均为 <b>当日 15:00 收盘数据</b>，非盘中快照；盘后信息与龙虎榜截至 <b>16:45</b>。涨停与高涨幅不等于推荐，涨红跌绿；本文为公开信息整理，<b>非投资建议</b>。今日为正常全日交易，无半日市。</div>
+
+<div class="anchor">锚点导航：<a href="#s0">60秒速览</a><a href="#s1">一大盘背景</a><a href="#s2">二榜单归类</a><a href="#s3">三题材归堆</a><a href="#s4">四题材驱动</a><a href="#s5">五逐一点评</a><a href="#s6">六最强拆解</a><a href="#s7">七盘后增量</a><a href="#s8">八风险提示</a></div>
+
+<h2 id="s0">〇、60 秒速览</h2>
+<div class="card">
+<ul class="quick">
+<li><span class="pill p-e">利空</span>美众院 331:0 全票通过 AI 芯片出口管制法案送签，算力硬件链重挫</li>
+<li><span class="pill p-e">利空</span>短线退潮：涨停 31 家、晋级率仅 22%，跌停增至 23 家</li>
+<li><span class="pill p-w">关注</span>机器人唯一板块联动主线：粤宏远A 一字晋级 4 连板</li>
+<li><span class="pill p-w">关注</span>防御走强：银行、白酒、稀土逆市，午后宽基 ETF 放量护盘</li>
+<li><span class="pill p-v">变量</span>英伟达盘前跌近 5%，隔夜美股科技链为次日最大变量</li>
+</ul>
+<p style="margin-top:8px"><b>当日最强题材</b>：机器人/具身智能（唯一有板块联动方向）｜<b>最高连板</b>：粤宏远A（4 天 4 板，一字）｜<b>上榜主线个股数量</b>：约 9/15 ｜<b>次日最大变量</b>：美芯片管制法案签署进展 + 英伟达盘前 −5% 引导的隔夜美股科技走势；粤宏远A 冲 5 板成败。</p>
+</div>
+
+<h2 id="s1">一、当日 A股大盘背景</h2>
+<div class="card">
+<div class="kpis">
+<div class="kpi"><div class="name">上证指数</div><div class="val down">3603.06</div><div class="note down">−0.58% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">深证成指</div><div class="val down">10621.37</div><div class="note down">−1.95% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">创业板指</div><div class="val down">2284.84</div><div class="note down">−3.40% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">科创50</div><div class="val down">1280.35</div><div class="note down">−3.73% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">北证50</div><div class="val down">804.67</div><div class="note down">−3.01% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">沪深300</div><div class="val down">3956.55</div><div class="note down">−0.78% ｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">中证1000</div><div class="val na">暂无/待更新</div><div class="note">收盘值未取到</div></div>
+</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>指标</th><th>数据</th><th>口径/备注</th></tr></thead>
+<tbody>
+<tr><td>全市场成交额</td><td class="down">约 1.43 万亿元（14340 亿），较上一交易日<b>放量约 741 亿</b></td><td>财联社 15:20；放量下跌，恐慌性抛压与护盘并存</td></tr>
+<tr><td>上涨/下跌家数</td><td class="down">上涨 1081 / 下跌 4404</td><td>金投网 15:26 收盘口径</td></tr>
+<tr><td>涨停家数</td><td><span class="up">31 家</span>（财联社，不含 ST）；<span class="up">36 家</span>（含 ST 口径，两源分歧已标注）</td><td>昨日 86→今日 31，锐减逾六成</td></tr>
+<tr><td>跌停家数</td><td class="down">23 家</td><td>东财财富号 16:32；高位股批量跌停</td></tr>
+<tr><td>连板高度 / 连板数</td><td>最高 4 连板（粤宏远A）；连板股 11 只，三连板及以上仅 2 只</td><td>财联社/东财；晋级率仅 22.22%</td></tr>
+<tr><td>炸板率 / 封板率</td><td>炸板率 47.5%（东财财富号）｜封板率 53%、28 股封板未遂（财联社）</td><td>两源口径差异，已如实分列</td></tr>
+<tr><td>昨日涨停溢价</td><td class="down">−0.43%</td><td>东财财富号 16:32，接力收益转负</td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：收盘 15:00 / 盘后信息与龙虎榜截至 16:45</div>
+<p><span class="pill p-n">观点</span>一句话总结：今日是<b>"杀成长、抱防御"</b>的普跌退潮日——芯片管制法案送签直接打击算力硬件与半导体，创业板/科创50 双双跌超 3%，而银行、白酒、稀土逆市走强，午后宽基 ETF 显著放量显示护盘资金进场（依据：财联社 15:20"午后宽基ETF又显著放量"、板块涨跌居前数据）。指数险守 3600 点，短线情绪从昨日的网安全面高潮急转退潮。</p>
+</div>
+
+<h2 id="s2">二、榜单个股 → 题材板块归类（一图看懂）</h2>
+<div class="card">
+<p class="summary">榜单口径：以财联社/东方财富涨停榜为主（收盘涨停 31 只不含 ST），辅以人气榜（东财热榜）与龙虎榜；取 15 只代表性个股。涨幅均为收盘涨幅。</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>排名</th><th>名称·代码</th><th>收盘价(元)</th><th>当日涨幅</th><th>连板天数</th><th>所属题材·板块</th><th>上涨核心逻辑</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>粤宏远A·000573</td><td>6.14</td><td class="up">+10.04%</td><td><span class="pill p-zt">涨停</span>4天4板<span class="badge-cont">延续</span></td><td><span class="tag">机器人</span><span class="tag">精密传动</span></td><td>跨界收购金旺达100%股权（精密传动部件）完成工商变更，机器人主线最高标，一字板封单逾58万手</td></tr>
+<tr><td>2</td><td>凯撒旅业·000796</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>3天3板<span class="badge-cont">延续</span></td><td><span class="tag">海南自贸</span><span class="tag">大消费</span></td><td>封关一周年+免签新政延续催化，9:32 早盘涨停放量晋级，海南+元旦出行双属性</td></tr>
+<tr><td>3</td><td>太极股份·002368</td><td><span class="na">暂无</span></td><td class="up">盘初涨停后炸板</td><td>竞价 4 板未封<span class="badge-cont">延续</span></td><td><span class="tag">网络安全</span><span class="tag">数据要素</span></td><td>9:25 竞价涨停冲 4 连板，午后"开栅"放量分歧炸板——网安退潮信号股（收盘涨停未守住）</td></tr>
+<tr><td>4</td><td>海能达·002583</td><td>11.63 附近</td><td class="up">盘初涨停后炸板</td><td>竞价 3 板未封<span class="badge-cont">延续</span></td><td><span class="tag">网络安全</span><span class="tag">专网通信</span></td><td>竞价涨停冲 4 板失败，全天炸板放量、主力净流出约 3.94 亿，龙虎榜多空剧斗</td></tr>
+<tr><td>5</td><td>新疆火炬·603080</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">机器人</span><span class="tag">燃气主业+转型预期</span></td><td>趋势抱团式 2 连板加速，机器人题材内的趋势标的（东财连板分析口径）</td></tr>
+<tr><td>6</td><td>来伊份·603777</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">大消费</span><span class="tag">食品</span></td><td>食品饮料防御逆市活跃，直线拉升涨停晋级 2 板</td></tr>
+<tr><td>7</td><td>广田集团·002482</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">增持公告</span><span class="tag">地产链</span></td><td>深投控拟增持+控股股东增持的个股专属公告催化，9:25 一字</td></tr>
+<tr><td>8</td><td>中交发展·000736</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">地产/物业</span></td><td>地产超跌反弹连板，央企背景物业+地产业务</td></tr>
+<tr><td>9</td><td>红太阳·000525</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">化工</span><span class="tag">草甘膦/医药</span></td><td>草甘膦板块涨幅居前带动，11:11 涨停晋级 2 板（盘中题材标注医药/化工两源有差异）</td></tr>
+<tr><td>10</td><td>七一二·603712</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">军工</span><span class="tag">专网通信</span></td><td>军工板块内独立连板，13:02 封板晋级，技术面"逼近年线"</td></tr>
+<tr><td>11</td><td>力鼎光电·605280</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">机器人</span><span class="tag">机器人视觉</span></td><td>机器人视觉+无人机光学，9:25 一字晋级 2 板，机器人主线扩散标的</td></tr>
+<tr><td>12</td><td>元创股份·001325</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td><span class="pill p-zt">涨停</span>2天2板<span class="badge-new">新增</span></td><td><span class="tag">低位补涨</span></td><td>14:33 尾盘涨停晋级 2 板，题材归属两源未明确，暂按低位补涨观察</td></tr>
+<tr><td>13</td><td>荣联科技·002642</td><td>12.93</td><td class="up">+10.04%</td><td>3天2板<span class="badge-cont">延续</span></td><td><span class="tag">AI算力</span><span class="tag">华为链</span></td><td>国资股东山东经达增持+算力服务+大额订单，华为算力概念午后反弹的带动股，成交 30.64 亿</td></tr>
+<tr><td>14</td><td>海汽集团·603069</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td>3天2板反包<span class="badge-cont">延续</span></td><td><span class="tag">海南自贸</span></td><td>海南板块回暖，涨停反包走出 3 天 2 板</td></tr>
+<tr><td>15</td><td>兆威机电·003021</td><td><span class="na">暂无</span></td><td class="up">涨停</td><td>首板<span class="badge-cont">延续</span></td><td><span class="tag">机器人</span><span class="tag">减速器</span></td><td>机器人+消费电子，全天成交 20.12 亿换手 8.97%，龙虎榜机构净买约 1.17 亿（16:23 东财）</td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：收盘 15:00 / 盘后信息与龙虎榜截至 16:45（部分收盘价为盘中公开报道口径，标"暂无"处待更新）</div>
+<p><span class="pill p-n">一句话归纳</span>这不是分散的个股行情，而是<b>"机器人单极 + 防御补涨 + 高位退潮"</b>三段式：机器人约 9 只联动涨停/触板（粤宏远A、新疆火炬、力鼎光电、铭利达、远东传动、圣龙股份、奇精机械、广东鸿图、至信股份、兆威机电），是唯一有板块效应的方向；来伊份/安记食品/良品铺子/凯撒旅业、中交发展/蒙娜丽莎、红太阳/大庆华科、七一二分属大消费、地产、化工、军工的<b>防御与低位补涨</b>；广田集团、荣联科技是<b>个股独立公告逻辑</b>。而昨日的网安/PQC 高位股（二六三、国光电器、西安饮食、浙大网新、格尔软件等）批量跌停，是今日榜单的"反面"。</p>
+</div>
+
+<h2 id="s3">三、题材归堆</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>方向</th><th>包含榜单个股</th><th>涨停家数</th><th>板块表现</th><th>强弱</th></tr></thead>
+<tbody>
+<tr><td><b>机器人/具身智能</b></td><td>粤宏远A（4板）、新疆火炬（2板）、力鼎光电（2板）、兆威机电、铭利达、远东传动、圣龙股份、奇精机械、广东鸿图、至信股份</td><td>约 7—9 只</td><td>减速器板块涨幅居前；东财财富号称其为"盘面上唯一仍有一定板块联动的方向"</td><td><span class="pill p-li">强</span></td></tr>
+<tr><td><b>大消费/食品（防御）</b></td><td>来伊份（2板）、安记食品、日辰股份、良品铺子、凯撒旅业（3板）</td><td>约 4—5 只</td><td>食品加工制造板块涨幅居前；东财点评"板块整体强度有限"</td><td><span class="pill p-w">中</span></td></tr>
+<tr><td><b>海南自贸港</b></td><td>凯撒旅业（3板）、海汽集团（3天2板）、海峡股份/海南海药盘中冲高</td><td>2—3 只</td><td>海南自贸区板块涨幅居前；板块容量小、持续性待观察</td><td><span class="pill p-w">中</span></td></tr>
+<tr><td><b>地产链/物业</b></td><td>中交发展（2板）、蒙娜丽莎（首板）、广田集团（2板）</td><td>约 3 只</td><td>东财定性"更接近超跌反弹"</td><td><span class="pill p-w">中</span></td></tr>
+<tr><td><b>化工/军工/稀土</b></td><td>红太阳（2板）、大庆华科（首板）、七一二（2板）；白酒/稀土逆市走强（指数层面）</td><td>约 3 只</td><td>草甘膦、白酒、稀土板块涨幅居前</td><td><span class="pill p-w">中</span></td></tr>
+<tr><td><b>退潮线：网安/PQC、算力硬件、量子科技</b></td><td>二六三（跌停）、国光电器（尾盘跌停）、西安饮食、浙大网新、格尔软件（跌停）；太极股份/海能达炸板；常山北明深水翻红</td><td class="down">跌停 23 家中的主力</td><td>华为昇腾、网络安全、量子科技、通信设备、软件开发、元件跌幅居前</td><td><span class="pill p-e">利空/退潮</span></td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：收盘 15:00 / 板块涨跌居前口径来自财联社、东财 12-22 盘后报道</div>
+</div>
+
+<h2 id="s4">四、为什么会涨？——题材级驱动（当日真实催化）</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>驱动因素</th><th>具体内容</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>美国芯片出口管制立法（核心利空）</td><td>美东 12-21，美国众议院 331 票赞成、0 票反对全票通过 AI 芯片出口管制一揽子法案（《出口管制现代化法案》），送交总统签署；参议院此前已一致通过。Blackwell 级对华出口不得获批，H200 可申请许可但须国会 15 天审查、对华出货量不得超过面向美国客户的一半，并推动盟友限制设备出口</td><td>路透（财闻转述）12-22 08:18—08:55；财联社/新浪 05:34</td></tr>
+<tr><td>英伟达盘前大跌</td><td>美芯片管制落地+下游算力租赁合规审查+分析机构下调预期"三重利空"，英伟达盘前大跌近 5% 报 134.5 美元；美股周一（12-21）三大指数整体收涨但芯片股逆势走弱</td><td>同花顺 12-22 15:41；美股收盘报道 12-22 06:13</td></tr>
+<tr><td>AI 硬件高位拥挤度出清</td><td>创业板指、科创50 午后跌幅扩大至 3% 以上，资金转向红利防御（银行、白酒、稀土逆市走强）；A股全天成交 1.43 万亿放量 741 亿，放量下跌显示筹码剧烈换手</td><td>东财收盘观察 16:20；财联社 15:20</td></tr>
+<tr><td>题材证伪式澄清（网安退潮导火索）</td><td>二六三 12-21 晚异动公告澄清：无网络安全在手订单、未开展量子科技与抗量子密码业务——直接击穿 PQC/量子炒作情绪核心标的，今日网安、量子科技板块集体回调，二六三高位跌停、太极/海能达炸板</td><td>公司公告（巨潮）12-21 晚；媒体 12-22 早间转述</td></tr>
+<tr><td>机器人主线惯性 + 政策余温</td><td>12-18 九部门《人形机器人标准体系指南（2026 版）》与近期世界模型催化仍在发酵期，粤宏远A 一字晋级 4 板带动板块内趋势标的（新疆火炬）与低位扩散标的（力鼎光电、圣龙股份秒板等）补涨</td><td>东财财富号 16:32；湖南人复盘 16:20</td></tr>
+<tr><td>公司公告独立催化</td><td>广田集团：深投控拟增持+控股股东增持；粤宏远A：金旺达收购完成工商变更；荣联科技：国资股东山东经达持股比例升至 16%+算力服务大额订单（盘中报道口径）</td><td>公司公告/新浪芝麻异动 12-22 09:49、13:20</td></tr>
+<tr><td>资金面：护盘与防御</td><td>午后宽基 ETF 又显著放量（护盘资金）；收盘成交 1.43 万亿放量 741 亿；龙虎榜机构净买兆威机电约 1.17 亿、海能达净买约 1.36 亿但深股通净卖 1.14 亿（多空剧斗）</td><td>财联社 15:20；东财龙虎榜 16:23、16:37</td></tr>
+<tr><td>盘中与收盘差异（须写明）</td><td>全天节奏：早盘三大指数低开冲高翻红→随后震荡走低→午后创业板/科创跌幅扩大超 3%→上证 50 尾盘回升、宽基 ETF 放量护盘；情绪端午间 24 只涨停→收盘 31 只，但太极股份（竞价 4 板）、海能达（竞价 3 板）午后双双炸板，国光电器尾盘跌停，呈"高开低走+尾盘分化"形态</td><td>新浪 16:00 小时报；财联社午间/收盘涨停分析</td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：盘后信息截至 16:45</div>
+</div>
+
+<h2 id="s5">五、每只股票"为什么涨"逐一点评</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>个股</th><th>连板/表现</th><th>逐一点评（上涨逻辑）</th></tr></thead>
+<tbody>
+<tr><td>粤宏远A</td><td>4天4板<span class="badge-cont">延续</span></td><td>个股专属催化（金旺达收购完成工商变更）+机器人主线最高标资金抱团，一字板巨量封单 58 万手；延续分析，新增催化为"收购流程全部完成"。<span class="pill p-f">盘后</span>龙虎榜口径暂未见其上榜细节报道。</td></tr>
+<tr><td>凯撒旅业</td><td>3天3板<span class="badge-cont">延续</span></td><td>延续海南自贸港主线（封关一周年+免签新政），叠加元旦出行消费防御属性，9:32 早盘快速封板晋级 3 板；无新增个股公告催化，随板块情绪。</td></tr>
+<tr><td>太极股份</td><td>竞价 4 板炸板<span class="badge-cont">延续</span></td><td>延续网安主线高标，但二六三澄清公告引发题材证伪担忧，竞价涨停后午后放量分歧炸板（"四板开栅"），属高位股补跌风险验证，收盘未封板。</td></tr>
+<tr><td>海能达</td><td>竞价 3 板炸板<span class="badge-cont">延续</span></td><td>延续网安/专网通信高标，竞价涨停冲 4 板失败、全天炸板放量，主力净流出约 3.94 亿居两市前列；龙虎榜净买 1.36 亿但深股通净卖 1.14 亿，多空剧斗。<span class="pill p-f">盘后</span>龙虎榜已公布（东财 16:37）。</td></tr>
+<tr><td>新疆火炬</td><td>2天2板<span class="badge-new">新增</span></td><td>机器人题材内的趋势抱团标的加速 2 连板（东财口径），燃气主业+题材弹性的趋势打法；暂无个股专属催化公告，随板块情绪。</td></tr>
+<tr><td>来伊份</td><td>2天2板<span class="badge-new">新增</span></td><td>食品饮料防御线龙头，指数普跌日资金避险抱团，直线拉升涨停；无个股专属催化，属防御 beta。</td></tr>
+<tr><td>广田集团</td><td>2天2板<span class="badge-new">新增</span></td><td>个股专属公告催化（深投控拟增持+控股股东增持），9:25 一字板；增持是硬利好但幅度与节奏待细则，属独立逻辑。</td></tr>
+<tr><td>中交发展</td><td>2天2板<span class="badge-new">新增</span></td><td>地产超跌反弹+央企背景，连板更接近超跌修复；无个股专属催化，随板块情绪。</td></tr>
+<tr><td>红太阳</td><td>2天2板<span class="badge-new">新增</span></td><td>草甘膦涨价/化工板块涨幅居前带动（盘中题材标注医药/化工两源有差异），11:11 涨停；暂无个股专属公告，随板块情绪。</td></tr>
+<tr><td>七一二</td><td>2天2板<span class="badge-new">新增</span></td><td>军工专网通信独立连板，13:02 封板，技术面逼近年线；无明确公告催化，属独立资金行为+军工防御属性。</td></tr>
+<tr><td>力鼎光电</td><td>2天2板<span class="badge-new">新增</span></td><td>机器人视觉+无人机光学，机器人主线的低位扩散补涨标的，9:25 一字；随题材情绪，无个股专属公告。</td></tr>
+<tr><td>元创股份</td><td>2天2板<span class="badge-new">新增</span></td><td>尾盘 14:33 涨停晋级 2 板，题材归属两源未明确，暂按低位补涨观察；无个股专属催化公开报道。</td></tr>
+<tr><td>荣联科技</td><td>3天2板<span class="badge-cont">延续</span></td><td>延续算力服务逻辑，新增催化为国资股东山东经达增持（持股比例升至 16%）+大额订单报道；华为算力概念午后反弹的带动股。盘中有"直线拉升涨停"报道。</td></tr>
+<tr><td>海汽集团</td><td>3天2板反包<span class="badge-cont">延续</span></td><td>延续海南主线，昨日断板后今日涨停反包，10:44 封板；无新增个股催化，随板块情绪修复。</td></tr>
+<tr><td>兆威机电</td><td>首板涨停<span class="badge-cont">延续</span></td><td>延续机器人/减速器核心零部件逻辑，全天成交 20.12 亿换手 8.97%；<span class="pill p-f">盘后</span>龙虎榜显示 1 家机构净买 1.17 亿、3 家机构净卖 7427 万，机构小幅净买（东财 16:23），另深股通买卖基本持平。</td></tr>
+<tr><td>附：跌停/退潮面</td><td class="down">—</td><td>国光电器 10 天 6 板终结尾盘跌停；二六三高位跌停；西安饮食、浙大网新、格尔软件跌停；常山北明跌停后深水翻红；三六零高开分歧收跌——均为高位股退潮与题材证伪的兑现。</td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：收盘 15:00 / 盘后信息截至 16:45</div>
+<div class="tbc">待证实：元创股份的具体涨停题材归属、红太阳"医药 vs 化工"题材口径，两源报道不一致，未获一手公告核验，仅列入观察，不作为事实性结论。</div>
+</div>
+
+<h2 id="s6">六、重点拆解：当日最强个股——粤宏远A（000573，4 天 4 板）</h2>
+<div class="card">
+<h3>1. 它是什么公司</h3>
+<p>粤宏远A（000573）为东莞老牌地产上市公司，主业房地产开发与销售（东莞区域为主），市值仅约 <b>39.19 亿元</b>、流通市值 38.84 亿元，属小盘低价股（收盘 6.14 元）。公司近年跨界高端制造：<b>收购深圳市金旺达机电有限公司 100% 股权</b>，切入精密传动部件领域（机器人/高端装备传动组件方向），构成"地产+精密传动"双标签。近期基本面无传统主业层面的重大变化，核心变化即本次跨界收购。（来源：新浪芝麻异动 12-22 09:49；中证网/证券时报"涨停直击"12-22 10:47—10:57）</p>
+<h3>2. 上涨的直接催化剂</h3>
+<p>逻辑链：<b>九部门《人形机器人标准体系指南（2026 版）》（12-18 政策）→ 机器人板块政策/产业催化发酵 → 市场资金寻找"机器人零部件"低位标的 → 粤宏远A 因收购金旺达（精密传动）具备"跨界机器人"标签 → 主线资金集中抱团最高标</b>。</p>
+<ul>
+<li><b>收购落地节奏</b>：12-18 晚公司发布股票交易异常波动公告，披露金旺达 100% 股权收购已完成分期付款安排中对应的股权变更流程、工商变更完成——收购从"预案"推进到"落地"，是连续涨停期内最实的增量信息。</li>
+<li><b>连板时间线</b>：12-17 首板 → 12-18 二连板 → 12-21 三连板 → 12-22 一字晋级 4 板（9:25 集合竞价封死）。11 月 23 日以来累计涨幅超 <span class="up">80%</span>。</li>
+<li><b>当日封板情况</b>：一字板，截至早盘封单逾 <b>58 万手</b>（10:57 中证网报道口径），全天成交额极小（发稿时仅 2417.84 万元，新浪 09:49 口径），筹码高度锁定。</li>
+</ul>
+<h3>3. 上涨的"助攻"因素</h3>
+<ul>
+<li>机器人是当日<b>唯一仍有板块联动效应的方向</b>（东财财富号 16:32 定性），主线资金在退潮日向最高标集中；</li>
+<li>小盘低价+流通盘小（市值不足 40 亿），封板所需资金量小，一字板造成"排队买不到"的惜售效应；</li>
+<li>地产板块同日低位反弹（中交发展 2 板、蒙娜丽莎首板）形成主业侧情绪共振；</li>
+<li>龙虎榜游资/机构席位明细：截至 16:45 未见权威媒体的粤宏远A 龙虎榜席位报道，<span class="na">暂无/待更新</span>。</li>
+</ul>
+<h3>4. 必须提示的风险（客观）</h3>
+<ul>
+<li><b>高位连板风险</b>：4 板一字+60 万手级封单，一旦断板、排队撤单极易引发踩踏；东财财富号已提示"若粤宏远A 断板，其他高位股可能跟随补跌"。</li>
+<li><b>逻辑与业绩脱节</b>：金旺达并表贡献尚无业绩数据佐证，跨界并购从完成变更到产生收入存在时滞；公司 12-18 异动公告属"自证式"披露，监管关注度高。</li>
+<li><b>11-23 以来 +80%</b> 的累计涨幅对应地产主业的估值锚已被题材溢价显著抬升；情绪退潮期（今日晋级率仅 22.22%）中位连板股溢价转负（昨日涨停股今日平均 −0.43%）。</li>
+<li>当前涨停家数 31、跌停 23 的退潮结构下，明日冲 5 板属"逆势高标"，炸板概率上升（<span class="pill p-n">观点</span>，依据：今日太极股份、海能达竞价涨停均告炸板，高位接力资金大幅退坡）。</li>
+<li>引用任何评级/研报均须注明"评级≠立刻上涨"。<span class="na">暂无/待更新：截至 16:45 未见针对粤宏远A 的券商研报更新。</span></li>
+</ul>
+</div>
+
+<h2 id="s7">七、盘后增量信息（收盘后至 16:45）</h2>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr><th>事件</th><th>内容</th><th>来源·时间</th><th>对次日影响（1 句）</th></tr></thead>
+<tbody>
+<tr><td>龙虎榜：兆威机电</td><td>涨停上榜，1 家机构专用席位净买 1.17 亿、3 家机构净卖 7427 万，机构整体小幅净买；深股通买卖基本持平（1.48 亿/1.49 亿）</td><td>东财财富号 16:23</td><td>机构认可机器人零部件逻辑，为板块留下"机构票"锚点</td></tr>
+<tr><td>龙虎榜：海能达</td><td>因日振幅达 15% 上榜，前五买入 3.11 亿、前五卖出 1.74 亿、净买约 1.36 亿；深股通买卖双榜第一（买 8388 万/卖 1.14 亿），对倒+剧烈换手</td><td>东财财富号 16:37</td><td>高位股多空剧斗，明日分歧延续概率大</td></tr>
+<tr><td>美股盘前异动</td><td>英伟达盘前大跌近 5% 报 134.5 美元（芯片管制落地+算力租赁合规审查+机构下调预期"三重利空"）</td><td>同花顺 15:41 / 百家号 16:35</td><td>隔夜美股科技链承压，压制次日 A股算力/半导体情绪</td></tr>
+<tr><td>美商务部拟限制远程访问美国数据中心 AI 算力</td><td>美商务部拟阻止中国公司远程访问位于美国数据中心的 AI 计算能力，外交部驳斥</td><td>财联社（东财热点推荐）12-22</td><td>科技博弈再升级，国产算力自主可控叙事继续强化</td></tr>
+<tr><td>面值退市临界警示</td><td>金科股份连续 19 个交易日收盘价低于 1 元，第十一次终止上市风险提示：若下一交易日再低于 1 元将触发交易类强制退市（不进退市整理期）；美邦服饰 3 日偏离 −22.38% 发异动公告（12-18 收 0.93 元首次跌破 1 元）</td><td>公司公告/媒体 12-22 16:01、12-21 晚</td><td>低价股/壳面值退市压力扩散，警惕同类低价题材股流动性踩踏</td></tr>
+<tr><td>半导体产业消息</td><td>环球晶圆董事长徐秀兰：2027 年各尺寸晶圆产能已全数售罄、已调涨 2027 年售价</td><td>媒体报道 12-22 早间</td><td>半导体材料涨价逻辑对冲今日板块大跌，属中线变量</td></tr>
+</tbody>
+</table></div>
+<div class="snap">取数快照：盘后信息截至 16:45</div>
+<p class="summary">另：创新药首发定价机制落地、香港证监会三份通函收紧网络安全为东财热点专题条目（16:45 前可见），前者利好医药情绪、后者对港股网安标的构成监管变量；雪球等社区对"高低切换"讨论仅为社区观点，非事实。</p>
+</div>
+
+<h2 id="s8">八、风险提示（当日榜单需注意的 3 点）</h2>
+<div class="card">
+<ul class="risk">
+<li><span class="pill p-e">利空</span><b>高标断板与炸板风险</b>：晋级率仅 22.22%、昨日涨停股今日平均收益 −0.43%，今日已现太极股份、海能达竞价涨停炸板、国光电器尾盘跌停的连锁兑现；粤宏远A 明日冲 5 板一旦失败，高位股可能集体补跌，T+1 制度下追高存在隔日隔夜双重风险。</li>
+<li><span class="pill p-v">变量</span><b>隔夜外部变量压制科技链</b>：美芯片管制法案已送签、英伟达盘前 −5%，若隔夜美股科技股收跌，次日 A股算力硬件、半导体、通信设备或再受压制，"国产替代利好"与"全球链利空"的双面解读将加大波动（观点，依据见第四部分）。</li>
+<li><span class="pill p-n">中性</span><b>题材证伪与低价股流动性风险</b>：二六三"无网安订单、未开展量子业务"的澄清式公告是本轮 PQC/量子炒作的证伪信号，后续题材股公告对账风险高；同时金科股份面值退市一触即发、美邦服饰 0.93 元濒临面值线，低价股板块谨防流动性踩踏；涨停与高涨幅不等于推荐，特别提示 T+1 制度下追高存在隔日风险。</li>
+</ul>
+</div>
+
+<footer>
+<p><b>数据来源</b>：东方财富（涨停分析、财富号情绪复盘、龙虎榜、收盘观察）/ 财联社 / 新浪财经（芝麻异动、小时报）/ 中证网·证券时报（涨停直击）/ 金投网 / 同花顺（英伟达盘前）/ 金十·华尔街见闻·第一财经（盘后综合资讯）/ 巨潮资讯（公司公告核验）/ 雪球等社区内容仅作情绪观察（社区观点，非事实），详见正文来源标注。</p>
+<p><b>数据说明</b>：空值统一写"暂无/待更新"，不编造；无法核实的传闻只进灰底"待证实"块；龙虎榜截至 16:45 已公布部分（兆威机电、海能达），其余个股如未公布不列示；行情均为当日 15:00 收盘数据；涨停板制度：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%；涨停 31 家（财联社不含 ST）与 36 家（含 ST 口径）为两源口径差异，已如实分列。</p>
+<p><b>免责声明</b>：本文为公开信息整理与逻辑分析，非投资建议；涨停与高涨幅不等于推荐，追高需谨慎；个股价格与涨幅以收盘数据及公开报道为准，未核实处注明"暂无"；股票有风险，投资需谨慎。</p>
+<p><b>再次提示</b>：行情为 15:00 收盘数据，非盘中快照；盘后信息与龙虎榜截至 16:45，临近次日开盘可能变动。</p>
+<p>memory.md 状态：已正常读取（2026-12-14 至 2026-12-21 六期基线），本次摘要已于生成后写回。</p>
+</footer>
+</div>
+</body>
+</html>
