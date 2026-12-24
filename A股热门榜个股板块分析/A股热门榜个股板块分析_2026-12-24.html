@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股热门榜个股板块分析_2026-12-24（盘后版）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;font-size:14px;line-height:1.6;padding:14px;max-width:1080px;margin:0 auto;}
+a{color:#58a6ff;text-decoration:none;}
+h1{font-size:20px;margin:6px 0 4px;}
+h2{font-size:17px;margin:22px 0 10px;padding-left:10px;border-left:4px solid #d29922;}
+h3{font-size:15px;margin:14px 0 8px;color:#e3b341;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0;}
+.sub{color:var(--muted);font-size:13px;}
+.dateline{color:var(--muted);font-size:12px;margin-bottom:8px;}
+.notice{background:#1c1f26;border:1px solid #444c56;border-left:4px solid #d29922;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#c9d1d9;margin:10px 0;}
+.notice b{color:#e3b341;}
+.kpi-wrap{display:flex;flex-wrap:wrap;gap:10px;}
+.kpi{flex:1 1 120px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:118px;}
+.kpi .name{font-size:12px;color:var(--muted);}
+.kpi .val{font-size:18px;font-weight:700;margin:2px 0;}
+.kpi .chg{font-size:12.5px;font-weight:700;}
+.kpi .note{font-size:11px;color:var(--muted);}
+.up{color:var(--up);}
+.down{color:var(--down);}
+.flat{color:var(--muted);}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;margin:2px 3px;white-space:nowrap;}
+.p-bull{background:#3d1d1d;color:#ff6b6b;border:1px solid #ff5c5c;}
+.p-bear{background:#12261e;color:#26c281;border:1px solid #26c281;}
+.p-neutral{background:#24292f;color:#c9d1d9;border:1px solid #6e7681;}
+.p-watch{background:#332a12;color:#e3b341;border:1px solid #d29922;}
+.p-fund{background:#132741;color:#58a6ff;border:1px solid #58a6ff;}
+.p-var{background:#2b1d3d;color:#bc8cff;border:1px solid #bc8cff;}
+.p-limit{background:#3a2410;color:#f0883e;border:1px solid #f0883e;}
+.tag{display:inline-block;padding:1px 8px;border-radius:6px;font-size:11.5px;background:#21262d;color:#8dd3ff;border:1px solid #38506a;margin:1px 2px;}
+.tbl-wrap{overflow-x:auto;margin:10px 0;}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:640px;}
+th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;font-weight:700;white-space:nowrap;}
+tbody td:first-child{position:sticky;left:0;background:var(--card);z-index:2;}
+tbody tr:hover{background:#1a212b;}
+tbody tr:hover td:first-child{background:#1a212b;}
+.tbc{background:#1a1d23;border-left:4px solid #6e7681;border-radius:6px;padding:9px 12px;font-size:12.5px;color:#9aa4b0;margin:8px 0;}
+.na{color:#6e7681;font-style:italic;}
+.newmark{font-size:10.5px;background:#12261e;color:#26c281;border-radius:4px;padding:1px 5px;margin-left:4px;vertical-align:middle;}
+.contmark{font-size:10.5px;background:#24292f;color:#8b949e;border-radius:4px;padding:1px 5px;margin-left:4px;vertical-align:middle;}
+.sum-line{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px;margin-top:10px;}
+.concl{margin:6px 0;}
+.footer{color:#6e7681;font-size:11.5px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px;}
+.anchor{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:12.5px;margin:12px 0;}
+.anchor a{margin:0 6px;white-space:nowrap;}
+.src{color:#6e7681;font-size:11.5px;}
+b{color:#f0f6fc;}
+ul{padding-left:20px;}
+li{margin:4px 0;}
+.two-col{display:flex;flex-wrap:wrap;gap:10px;}
+.two-col .card{flex:1 1 300px;margin:0;}
+@media(max-width:600px){h1{font-size:18px;}.kpi{min-width:104px;}}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>A股热门榜个股板块分析_2026-12-24</h1>
+<div class="sub">【图解复盘】A股热门榜上涨个股 · 题材板块与上涨原因分析（盘后版）</div>
+<div class="dateline">数据时间：2026-12-24 15:00 收盘（盘后信息截至 16:45）｜来源：涨停榜/人气榜/龙虎榜 + 全天公开资讯；颜色约定：<span class="up">涨=红</span>，<span class="down">跌=绿</span>；涨停板制度说明：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%。</div>
+<div class="notice"><b>数据说明：</b>①行情为当日 15:00 收盘数据（今日为全日市，非半日市；港股今日平安夜半日市，不影响 A股口径），非盘中快照；②盘后信息与龙虎榜截至当日 16:45；③涨停与高涨幅不等于推荐；④涨红跌绿；⑤本文为公开信息整理与逻辑分析，非投资建议。</div>
+<div class="tbc">时间源核验：系统时间与北京时间均为 2026-12-24（周四）16:45，口径一致，未发现偏差。今日 A股正常开市（全日交易）。</div>
+</div>
+
+<div class="card">
+<h2>60 秒速览</h2>
+<div class="concl"><span class="pill p-limit">机器人</span>机器人 27 只涨停最强主线，减速器/零部件全线爆发</div>
+<div class="concl"><span class="pill p-bull">高标切换</span>广东鸿图 3 连板成最高连板，粤宏远A 尾盘炸板止步</div>
+<div class="concl"><span class="pill p-fund">资金面</span>成交 1.20 万亿创 2025年6月以来新低，缩量但题材热度不减</div>
+<div class="concl"><span class="pill p-var">量子科技</span>PQC/量子线扩容：东信和平 3 板、恒宝股份一字 3 板</div>
+<div class="concl"><span class="pill p-bear">消费退潮</span>九阳股份 52 亿成交跌停、白酒领跌，防御端资金撤出</div>
+<div class="sum-line"><b>当日最强题材：人形机器人（27 只涨停）</b> ｜ <b>最高连板：广东鸿图（3 连板；ST 线 *ST春兴 5 连板；累计高度铁流股份 8天4板）</b> ｜ <b>上榜主线个股数量：约 10/15</b> ｜ <b>次日最大变量：极致缩量下机器人主线能否承接，以及隔夜美股半日市（今晚 13:00 ET 提前收盘）情绪传导</b></div>
+</div>
+
+<div class="anchor"><b>锚点导航：</b><a href="#s1">一 大盘背景</a><a href="#s2">二 榜单归类</a><a href="#s3">三 题材归堆</a><a href="#s4">四 题材驱动</a><a href="#s5">五 逐一点评</a><a href="#s6">六 最强拆解</a><a href="#s7">七 盘后增量</a><a href="#s8">八 风险提示</a></div>
+
+<h2 id="s1">一、当日 A股大盘背景</h2>
+<div class="card">
+<div class="kpi-wrap">
+<div class="kpi"><div class="name">上证指数</div><div class="val">3583.72</div><div class="chg up">+0.14%</div><div class="note">成交 5404 亿｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">深证成指</div><div class="val">10478.06</div><div class="chg up">+0.39%</div><div class="note">成交 6579 亿｜收盘 15:00</div></div>
+<div class="kpi"><div class="name">创业板指</div><div class="val">2238.04</div><div class="chg up">+0.48%</div><div class="note">收盘 15:00</div></div>
+<div class="kpi"><div class="name">科创50</div><div class="val">1263.06</div><div class="chg up">+1.35%</div><div class="note">收盘 15:00（最强指数）</div></div>
+<div class="kpi"><div class="name">北证50</div><div class="val"><span class="na">点位暂无</span></div><div class="chg up">+1.83%</div><div class="note">东财 15:36 口径</div></div>
+<div class="kpi"><div class="name">沪深300</div><div class="val">3929.50</div><div class="chg flat">+0.00%</div><div class="note">收盘 15:00</div></div>
+<div class="kpi"><div class="name">中证1000</div><div class="val">6064.37</div><div class="chg up">+1.17%</div><div class="note">收盘 15:00（小盘占优）</div></div>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>指标</th><th>数据</th><th>口径/来源</th></tr></thead>
+<tbody>
+<tr><td>全市场成交额</td><td><b>11982.7 亿元</b>，较上日<b>缩量约 1127 亿</b></td><td class="src">收盘 15:00｜金融界 16:02；另见微博复盘 16:36 缩量 1132 亿口径，差异属统计口径</td></tr>
+<tr><td>量能里程碑</td><td>刷新 2026-11-19 的 13049.44 亿年内地量纪录，创 <b>2025-06-18 以来新低</b></td><td class="src">金融界 16:02</td></tr>
+<tr><td>上涨/下跌家数</td><td><span class="up">上涨 2943</span> / <span class="down">下跌 2383</span>（另有媒体"超 2900 上涨"表述一致）</td><td class="src">收盘 15:00｜东财财富号 15:36</td></tr>
+<tr><td>涨停/跌停家数</td><td><span class="up">涨停 62（财联社不含ST）/ 65（金融界）/ 66（含ST口径）</span>，<span class="down">跌停 30—31</span>，三源口径差异已标注</td><td class="src">收盘 15:00｜财联社（东财 15:15）、金融界 16:01、东财财富号 15:36</td></tr>
+<tr><td>连板高度/炸板率</td><td><b>连板 8 只</b>（收盘口径）、<b>炸板 23 股、封板率 73%</b>（不含ST、退市股）</td><td class="src">财联社（东财 15:15）</td></tr>
+<tr><td>主力资金/两融</td><td>主力资金净流出约 9.98 亿（社区复盘口径）；融资余额 21780.45 亿（T-1，减 88.12 亿）</td><td class="src">微博复盘 16:36（社区观点，参考）｜交易所 T-1 数据</td></tr>
+<tr><td>成交额前五</td><td>中际旭创 108.43 亿、新易盛 95.60 亿、寒武纪 72.87 亿、常山北明 63.68 亿、绿的谐波 55.52 亿</td><td class="src">收盘 15:00｜东财财富号 15:36</td></tr>
+</tbody>
+</table>
+</div>
+<p><span class="pill p-watch">观点</span> 连跌两天后指数止跌收红但<b>量能极致萎缩</b>，属于"缩量修复 + 结构分化"：小盘成长（中证1000 +1.17%、科创50 +1.35%）明显强于权重（沪深300 平盘），资金集中涌入机器人与量子科技两条 AI 应用线，防御消费与部分人气高标被抽血。依据：涨跌家数改善但成交创半年新低、涨跌停比约 2:1 偏中性略暖、主线高度股换人（观点，依据东财财富号 15:36 与收盘接口数据）。</p>
+</div>
+
+<h2 id="s2">二、榜单个股 → 题材板块归类（一图看懂）</h2>
+<div class="card">
+<p class="sub">榜单口径：涨停榜/涨幅榜为主（前 15 只代表性个股，收盘价与涨跌幅经腾讯行情接口逐一核验），辅以人气榜与龙虎榜。<b>取数快照：收盘 15:00 / 盘后信息与龙虎榜截至 16:45。</b></p>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>排名</th><th>名称·代码</th><th>收盘价(元)</th><th>当日涨幅</th><th>连板天数</th><th>所属题材·板块</th><th>上涨核心逻辑</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>广东鸿图</b> 002101</td><td>9.69</td><td class="up"><b>+9.99%</b> <span class="pill p-limit">涨停</span></td><td><b>3 连板</b><span class="contmark">延续</span></td><td>机器人/汽车零部件·一体化压铸</td><td>镁合金项目获客户定点（预计 2027Q1 投产）+关节模组/低空飞行器业务突破，板块内最高连板、09:31 封板</td></tr>
+<tr><td>2</td><td><b>铁流股份</b> 603926</td><td>31.12</td><td class="up"><b>+10.00%</b> <span class="pill p-limit">涨停</span></td><td><b>8天4板</b><span class="newmark">新增</span></td><td>机器人（汽车零部件·离合器/轴承）</td><td>机器人零部件概念+汽车零部件板块 12 股涨停潮，市场累计高度最高标</td></tr>
+<tr><td>3</td><td><b>恒工精密</b> 301261</td><td>88.20</td><td class="up"><b>+20.00%</b> <span class="pill p-limit">涨停20cm</span></td><td>首板<span class="newmark">新增</span></td><td>机器人（精密零部件/减速器材料）</td><td>机器人概念 20cm 涨停先锋，主线情绪标杆之一</td></tr>
+<tr><td>4</td><td><b>双环传动</b> 002472</td><td>56.90</td><td class="up"><b>+9.99%</b> <span class="pill p-limit">涨停</span></td><td>首板<span class="newmark">新增</span></td><td>机器人·齿轮/减速器</td><td>谐波减速器涨价预期+龙头与梯队共振；<b>龙虎榜</b>因日涨幅偏离值达 7% 上榜</td></tr>
+<tr><td>5</td><td><b>东信和平</b> 002017</td><td>20.88</td><td class="up"><b>+10.01%</b> <span class="pill p-limit">涨停</span></td><td>5天3板<span class="contmark">延续</span></td><td>量子科技/数字货币</td><td>量子科技+PQC 残余线晋级 3 板，换手 18.66% 放量分歧中回封</td></tr>
+<tr><td>6</td><td><b>恒宝股份</b> 002104</td><td>12.21</td><td class="up"><b>+10.00%</b> <span class="pill p-limit">涨停</span></td><td>4天3板一字<span class="contmark">延续</span></td><td>量子科技/PQC·互联网金融</td><td>一字封死（成交仅 1.57 亿、换手 2.12%），PQC 主线缩容后存活高标</td></tr>
+<tr><td>7</td><td><b>爱丽家居</b> 603221</td><td>17.06</td><td class="up"><b>+9.99%</b> <span class="pill p-limit">涨停</span></td><td>4天3板一字<span class="contmark">延续</span></td><td>芯片半导体（东财财富号归堆）</td><td>一字封死（成交仅 8266 万），归堆口径与基础主业存在差异，标注待核实</td></tr>
+<tr><td>8</td><td><b>德豪润达</b> 002005</td><td>2.40</td><td class="up"><b>+10.09%</b> <span class="pill p-limit">涨停</span></td><td>5天3板<span class="contmark">延续</span></td><td>算力/AI（财富号归堆）+低价股</td><td>低价算力映射炒作延续晋级，情绪投机属性强</td></tr>
+<tr><td>9</td><td><b>东方海洋</b> 002086</td><td>7.61</td><td class="up"><b>+9.97%</b> <span class="pill p-limit">涨停</span></td><td>2 连板<span class="contmark">延续</span></td><td>大消费·水产/海洋经济</td><td>人气榜第 1，重整摘帽基本面改善预期+水产涨价，消费退潮中的残存高标，换手 43%、成交 50.4 亿</td></tr>
+<tr><td>10</td><td><b>合富中国</b> 603122</td><td>12.06</td><td class="up"><b>+10.04%</b> <span class="pill p-limit">涨停</span></td><td>2 连板<span class="newmark">新增</span></td><td>医药商业</td><td>医药线龙头（财富号归堆），低位补涨</td></tr>
+<tr><td>11</td><td><b>宇环数控</b> 002903</td><td>21.36</td><td class="up"><b>+9.99%</b> <span class="pill p-limit">涨停</span></td><td>4天2板<span class="contmark">延续</span></td><td>机器人/通用设备（磨床）</td><td>通用设备 11 股涨停潮扩散</td></tr>
+<tr><td>12</td><td><b>中重科技</b> 603135</td><td>10.38</td><td class="up"><b>+9.96%</b> <span class="pill p-limit">涨停</span></td><td>4天2板<span class="contmark">延续</span></td><td>机器人/专用设备</td><td>专用设备概念活跃</td></tr>
+<tr><td>13</td><td><b>天融信</b> 002212</td><td>7.70</td><td class="up"><b>+10.00%</b> <span class="pill p-limit">涨停</span></td><td>4天2板（一字）<span class="contmark">延续</span></td><td>网络安全</td><td>网安+PQC 线回归，一字封死；连板天数另有"7天3板"表述（两源分歧，以金融界 4天2板为主口径）</td></tr>
+<tr><td>14</td><td><b>信雅达</b> 600571</td><td>12.69</td><td class="up"><b>+9.97%</b> <span class="pill p-limit">涨停</span></td><td>首板<span class="newmark">新增</span></td><td>量子科技/金融IT</td><td>量子科技归堆 4 只涨停之一</td></tr>
+<tr><td>15</td><td><b>正川股份</b> 603976</td><td>21.20</td><td class="up"><b>+10.02%</b> <span class="pill p-limit">涨停</span></td><td>首板一字<span class="newmark">新增</span></td><td>医药·药用玻璃</td><td>股份回购获银行专项贷款支持（最高 9 亿口径，新浪 10:24）+业绩大增预期</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub">补充核验行：<span class="up">澳洋健康 002172 +10.10%（换手 23.18%）</span>、<span class="up">金帝股份 603270 +9.99%</span>、<span class="up">宇信科技 300674 +15.52%</span>（未涨停）、<span class="up">中际旭创 300308 +0.47%（成交 108.43 亿居两市第一，盘中创年内新低后回升）</span>；<span class="up">粤宏远A 000573 +9.04%</span>（尾盘炸板止步 5 连板）；<span class="down">九阳股份 002242 −9.99% 跌停（成交 52.2 亿）</span>、<span class="down">常山北明 000158 −5.05%</span>（高开 20.24 冲高回落）、<span class="up">英洛华 000795 +5.25%</span>（冲高 10.98 炸板回落）。</p>
+<div class="tbc"><b>待证实/口径分歧：</b>①海洋王 002725：财联社（东财 15:15）与金融界 16:02 均称"军工股海洋王 6 天 4 板"，但行情接口显示今日收 8.50 元 <span class="down">−0.23%</span>、最高 8.69 元未触及涨停，收盘口径未封板，表述存疑；②爱丽家居被东财财富号归入"芯片半导体龙头"，与其主营（家居）差异较大，归堆依据待核实；③天融信连板天数两源分歧（4天2板 vs 7天3板）。</p>
+</div>
+<div class="card"><p><b>一句话归纳：</b>这不是分散的个股行情，而是一条清晰主线——<b>人形机器人/汽车零部件</b>（约 10/15 只上榜个股属于机器人及零部件、通用设备、专用设备归堆，27 只涨停为两市最多）；次线为<b>量子科技/PQC/网安</b>（4—6 只涨停）与<b>医药低位补涨</b>；独立逻辑个股为正川股份（回购+业绩）、东方海洋（重整改善+人气）。消费退潮线（九阳跌停、白酒领跌）是当天最重要的负向结构。</p></div>
+
+<h2 id="s3">三、题材归堆</h2>
+<div class="card">
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>方向</th><th>强弱</th><th>榜单个股</th><th>涨停家数</th><th>板块表现</th></tr></thead>
+<tbody>
+<tr><td><b>机器人/具身智能（含零部件）</b></td><td><span class="pill p-bull">强</span></td><td>广东鸿图（3板龙头）、铁流股份（8天4板）、恒工精密/斯菱智驱（20cm）、双环传动、文灿股份、科森科技、香山股份、秦川机床、宇环数控、柯力传感、征和工业、国茂股份、北特科技、凯迪股份、杰克科技、翔楼新材、华翔股份、首开股份、宁波东力、联域股份、中化装备、东睦股份（3D打印）等</td><td><b>27 只</b>（两市最多）</td><td>午间主力净流入 77.20 亿居首（金融界 11:49）；板块指数盘中 +3.33%、469 只成分股 406 只飘红（14:30 盘中口径）；细分：空心杯电机 +10.05%、执行器 +7.75%、减速器 +4.86%（盘中）</td></tr>
+<tr><td><b>量子科技/PQC/网络安全</b></td><td><span class="pill p-bull">强</span></td><td>东信和平（5天3板）、恒宝股份（4天3板一字）、楚天龙、信雅达、天融信（一字2板）、宇信科技 +15.52%</td><td>约 4—6 只</td><td>PQC 缩容后核心存活，通信设备概念强势（楚天龙、东信和平、恒宝股份同涨停）</td></tr>
+<tr><td><b>医药（低位补涨）</b></td><td><span class="pill p-watch">中</span></td><td>合富中国（2板龙头）、澳洋健康、天圣制药、百花医药、南模生物、正川股份（一字）</td><td>约 5—6 只</td><td>医疗服务板块亦活跃（东财 15:36）；低价医药补涨为主</td></tr>
+<tr><td><b>算力/AI 硬件（修复）</b></td><td><span class="pill p-watch">中</span></td><td>中际旭创（成交第一、盘中创年内新低后回升）、德豪润达、香山股份、启明信息、剑桥科技（公告催化）</td><td>约 3 只</td><td>特朗普倾向否决芯片法案 + 中际旭创电话会"未看到砍单"，情绪修复但量能不足</td></tr>
+<tr><td><b>芯片半导体</b></td><td><span class="pill p-neutral">弱</span></td><td>爱丽家居、高新发展（财富号归堆口径）</td><td>2 只</td><td>归堆依据部分待核实</td></tr>
+<tr><td><b>大消费（退潮）</b></td><td><span class="pill p-bear">退潮</span></td><td>东方海洋（2板残存）vs 九阳股份跌停、皇台酒业 −8%、国光连锁/西安饮食/国芳集团回落</td><td>1 只</td><td>酒店餐饮、白酒、乳业、预制菜领跌；海南自贸区再度调整</td></tr>
+<tr><td><b>ST/退市风险线</b></td><td><span class="pill p-var">分化</span></td><td>*ST春兴（5 连板延续）vs *ST航图（首次同时低于 1 元与 3 亿元、交易类退市预警）、*ST发展连续 11 日跌停</td><td>—</td><td>面值退市压力仍在扩散（金科股份、美邦服饰等前期已提示）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub">注：板块指数/细分赛道涨幅为盘中口径（14:30 媒体播报），非收盘数据，已标注；收盘板块指数暂未取得，标<span class="na">暂无</span>。</p>
+</div>
+
+<h2 id="s4">四、为什么会涨？——题材级驱动（当日真实催化）</h2>
+<div class="card">
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>驱动因素</th><th>具体内容</th><th>来源时点</th></tr></thead>
+<tbody>
+<tr><td><b>机器人·机构定价</b></td><td>摩根士丹利报告提出 2027 年是"AI 获得身体"元年，预测 2050 年全球人形机器人销量可达 14 亿台、硬件市场规模至 25 万亿美元，电池/稀土磁材/减速器/电机/轴承等核心零部件需求受益</td><td>12-24 盘中媒体转引（微博 12:05 等），转引口径</td></tr>
+<tr><td><b>机器人·产业事件</b></td><td>宇树科技 G1-D 落地汽配工厂（12-23 消息）；12-24 宇树科技盘中一度涨超 11%、市值重回 3000 亿元；机器人 ETF（159551）标的指数盘中大涨 5%</td><td>东方财富 11:15、百家号 11:15（盘中口径）</td></tr>
+<tr><td><b>机器人·涨价预期</b></td><td>供应链反馈<b>谐波减速器涨价</b>（"涨价第一枪"），本轮行情定价锚落在谐波减速器环节；绿的谐波盘中 +13.76%</td><td>金融界/百家号 14:30—14:33（盘中口径，供应链反馈未获上市公司确认）</td></tr>
+<tr><td><b>机器人·政策持续发酵</b></td><td>工信部等九部门《国家人形机器人产业标准体系建设指南（2026 版）》（12-18 发布）叠加 OpenAI 12-21 推出 Voyager 计划（GPT-Ada 真机评测），政策+模型双催化持续</td><td>东方财富 11:15（引用既有事件）</td></tr>
+<tr><td><b>宏观·芯片管制缓和预期</b></td><td>特朗普被问及是否签署《2026 年出口管制现代化法案》时表示若成法可能损害美国芯片产业、导致相关股票大跌（12-22—23 表态）；12-23 外交部回应"仍在考虑是否否决"。隔夜外围普涨，科技风险偏好回暖</td><td>东方财富 12-23 15:47、微博 12-23 14:39、微博复盘 16:36</td></tr>
+<tr><td><b>宏观·中美经贸</b></td><td>中美就吉隆坡经贸磋商联合安排延期达成共识（东财热榜条目，细则待核实）</td><td>东方财富热榜 12-24</td></tr>
+<tr><td><b>个股·公告</b></td><td>剑桥科技 12-23 晚公告：拟将 17.69 亿港元 H 股未使用募资变更为 800G/1.6T 光模块扩产；成都先导与辉瑞达成合作（单个项目潜在付款超 2.5 亿美元）——提振算力与创新药情绪</td><td>新浪快讯汇总 12-24 08:00（12-23 晚间公告）</td></tr>
+<tr><td><b>资金面</b></td><td>午间题材主力资金：人形机器人净流入 77.20 亿居首、机器人概念 59.27 亿、减速器 30.90 亿、汽车电子 25 亿+；但全日主力资金净流出约 9.98 亿（社区口径），尾盘宽基 ETF 爆量（护盘迹象）</td><td>金融界 11:49（盘中）、微博复盘 16:36（社区观点）、东财热榜 16:xx</td></tr>
+<tr><td><b>盘面节奏</b></td><td>全天视角：早盘 09:55 止跌企稳→上午窄幅震荡（沪指低点 3568.09、高点 3586.27 均在上午）→午后一度冲高回落（14:00 上证 3576.93 −0.05%）→尾盘沪指走高、科创 50 拉升收涨 1.35%；粤宏远A 尾盘炸板、九阳股份午后封死跌停为尾盘最大负向信号</td><td>腾讯行情接口收盘、微博 14:00 与 16:36、金融界 16:02</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>待证实：</b>①"英伟达、SpaceX 明年拟狂买 2500 亿美元芯片"为东财热榜标题表述，细节未独立核实；②谐波减速器涨价为供应链反馈与媒体归因，未经上市公司公告确认；③中美吉隆坡磋商延期的具体内容待官方通稿核实。</div>
+</div>
+
+<h2 id="s5">五、每只股票"为什么涨"逐一点评</h2>
+<div class="card">
+<ul>
+<li><b>广东鸿图（3 连板，延续）</b><span class="newmark">新增：晋级3板</span>——机器人主线高标：镁合金定点+关节模组/低空业务突破（详见第六节拆解）。<b>盘后：</b>龙虎榜披露进行中。</li>
+<li><b>铁流股份（8天4板）</b><span class="newmark">新增</span>——离合器/轴承主业映射机器人零部件，汽车零部件 12 股涨停潮中的累计高度最高标；无独立公告催化披露，属主线 beta + 高标身份资金抱团。</li>
+<li><b>恒工精密（20cm 涨停）</b><span class="newmark">新增</span>——精密结构件/减速器材料标的，机器人 20cm 先锋，随主线放量（换手 8.39%）。暂无个股专属公告催化，随题材情绪。</li>
+<li><b>双环传动</b><span class="newmark">新增</span>——国内齿轮/减速器龙头，谐波减速器涨价预期直接受益+主线 beta；<b>盘后：</b>因日涨幅偏离值达 7% 上榜龙虎榜（收 56.90 元，成交 27.72 亿、换手 6.53%），席位明细以交易所披露为准。</li>
+<li><b>东信和平（5天3板，延续）</b><span class="newmark">新增：晋级3板</span>——量子科技+数字货币双属性，PQC 缩容后的存活高标，换手 18.66% 放量中回封，分歧转一致。</li>
+<li><b>恒宝股份（4天3板一字，延续）</b><span class="newmark">新增：晋级3板</span>——PQC/互联网金融，一字封死、成交仅 1.57 亿，筹码高度锁定；一致性过强，开板日波动风险大。</li>
+<li><b>爱丽家居（4天3板一字，延续）</b><span class="newmark">新增：晋级3板</span>——东财财富号归堆"芯片半导体"，归堆依据待核实；一字板成交仅 8266 万，纯情绪/资金抱团标的，无个股专属公告催化披露。</li>
+<li><b>德豪润达（5天3板，延续）</b><span class="newmark">新增：晋级3板</span>——低价+算力映射投机（财富号归堆），基本面与题材关联度弱，纯情绪票。</li>
+<li><b>东方海洋（2 连板，延续）</b>——人气榜第 1：破产重整摘帽后的基本面改善预期+水产/海洋经济，消费退潮日里靠人气与资金抱团续命，成交 50.4 亿、换手 43%，分歧巨大。</li>
+<li><b>合富中国（2 连板）</b><span class="newmark">新增</span>——医药商业低位补涨，医药归堆龙头（财富号口径），无个股专属催化披露，随板块情绪。</li>
+<li><b>宇环数控（4天2板，延续）/中重科技（4天2板，延续）</b><span class="newmark">新增：晋级2板</span>——通用设备/专用设备涨停潮扩散（11 股+3 股封板），机器人主线向设备端外溢。</li>
+<li><b>天融信（4天2板一字，延续）</b><span class="newmark">新增：晋级2板</span>——网安+PQC 回归，一字封死；连板天数两源分歧已标注。</li>
+<li><b>信雅达</b><span class="newmark">新增</span>——量子科技归堆首板，金融 IT 老牌标的，随量子线情绪；无个股专属公告披露。</li>
+<li><b>正川股份</b><span class="newmark">新增</span>——独立逻辑：股份回购获银行专项贷款支持+业绩大增预期+药用玻璃包装（新浪芝麻异动 10:24），一字封死，非题材跟风。</li>
+<li><b>澳洋健康/金帝股份</b><span class="newmark">新增</span>——澳洋健康：低价医疗健康+高换手（23.18%）情绪票；金帝股份：轴承保持架/风电部件映射机器人，通用设备涨停潮一员。</li>
+<li><b>宇信科技 +15.52%（延续）</b>——PQC 银行 IT（12-21 已披露 PQC 完成银行试点），量子线扩散的 20cm 修复，未涨停。</li>
+<li><b>中际旭创 +0.47%（延续）</b>——算力硬件修复代表：盘中创年内新低后回升，成交 108.43 亿居两市第一；公司紧急电话会表示"未看到砍单情况，行业仍具备持续发展空间"（东财热榜 16:xx 转述）。</li>
+<li><b>粤宏远A +9.04% 炸板（延续）</b><span class="newmark">新增：尾盘炸板止步5连板</span>——前主线总龙头：盘中反复封板/炸板再封（午间一度 6 连板、7.43 元封单超 10 万手），<b>尾盘炸板收 7.36 元 +9.04% 未回封</b>，止步 5 连板；异动公告与"机器人相关收入占比不足 1%"提示已在 12-23 兑现为高位分歧。高位标杆让位广东鸿图，是当日最重要的情绪切换信号。</li>
+<li><b>九阳股份 −9.99% 跌停（延续人气股）</b><span class="newmark">新增：跌停</span>——机器人/小家电人气风向标午后封死跌停、成交 52.2 亿，消费+人气双杀，情绪端重要负向信号。</li>
+<li><b>常山北明 −5.05%（延续人气股）</b><span class="newmark">新增：杀跌</span>——算力租赁人气高标高开 20.24 冲高回落大跌，成交 63.68 亿，人气榜前列标的被资金抛弃。</li>
+<li><b>英洛华 +5.25%（延续）</b>——稀土永磁+机器人属性，冲高 10.98 炸板未封，昨日 2 板后未能晋级，主线分歧信号之一。</li>
+</ul>
+<p class="src">人气榜口径：金融界 08:47 盘前十热股=东方海洋、九阳股份、英洛华、太极股份、东信和平、嘉美包装、海能达、二六三、恒宝股份、常山北明（盘前口径）；微博 13:37 盘中热度前列=东方海洋、常山北明、东信和平、荣联科技、二六三、太极股份、华胜天成、九阳股份等。嘉美包装延续 2 连板（京东注资追觅催化，12-23 首板），今日收盘数据未单独核验，标<span class="na">暂无</span>。</p>
+</div>
+
+<h2 id="s6">六、重点拆解：当日最强个股——广东鸿图 002101（机器人主线龙头 · 非 ST 最高连板）</h2>
+<div class="card">
+<h3>1. 它是什么公司</h3>
+<p><b>广东鸿图科技股份有限公司</b>（002101，深主板），国内汽车精密压铸零部件龙头之一，主业为铝合金精密压铸件（含一体化压铸），并向<b>镁合金压铸</b>拓展；产品覆盖传统车企与新能源车企的的动力总成、结构件等。今日收盘 9.69 元 <span class="up">+9.99%</span>，总市值约 64.23 亿、流通市值约 64.17 亿，成交 3.70 亿、换手 5.82%（腾讯行情接口收盘核验）。近期基本面变化：镁合金项目已获客户定点、预计 2027 年一季度正式投产；关节模组、低空飞行器相关业务取得阶段性突破（新浪财经芝麻 AI 异动分析 09:53，转述口径）。</p>
+<h3>2. 上涨的直接催化剂</h3>
+<p>逻辑链：<b>人形机器人整机放量（宇树 G1-D 落地工厂、大摩"AI 获得身体"元年）→ 零部件需求扩张（减速器、关节模组、壳体结构件）→ 压铸/镁合金企业卡位新品类</b>。发酵时间线：12-22 首板 → 12-23 晋级 2 板（本任务 12-23 纪要已收录"新增"）→ 12-24 早盘 09:31 即封板、放量晋级 <b>3 连板</b>，全天未开板（收盘价与封板状态经行情接口核验），成为机器人板块内最高连板与两市最高连板（新浪 16:10："两市当前连板高度标杆"）。当日归堆表述："机器人关节模组壳体 + 低空经济"（东财财富号 16:27）。</p>
+<h3>3. 上涨的"助攻"因素</h3>
+<p>①主线共振：机器人 27 只涨停、板块最强，龙头身份自带资金聚焦；②前高标粤宏远A 尾盘炸板止步后，3 连板低位接棒的"高度标杆"角色；③市值 64 亿、流通适中，便于资金推动；④换手 5.82% 放量但未失控，筹码结构尚健康。<b>龙虎榜席位明细截至 16:45 未见完整披露，标</b><span class="na">龙虎榜待公布</span>。</p>
+<h3>4. 必须提示的风险（客观）</h3>
+<ul>
+<li>3 连板处于高位分歧敏感区，机器人板块"一日一换"轮动属性强（上周海南→核聚变→光刻机→机器人），若明日题材退潮，高标首当其冲；</li>
+<li>机器人相关业务（关节模组壳体等）<b>收入占比公司未披露，当前业绩贡献存疑</b>（待证实），估值与业绩短期不匹配；类比粤宏远A（机器人收入占比不足 1%）的映射炒作前车之鉴；</li>
+<li>镁合金定点投产要到 2027 年一季度，兑现周期长，中间存在订单/进度不确定性；</li>
+<li>连板异动可能触发交易所关注/停牌核查（粤宏远A、首开股份均有先例）；</li>
+<li>引用任何机构观点须注意：<b>评级≠立刻上涨</b>。T+1 制度下，涨停追高存在隔日低开补跌风险。</li>
+</ul>
+</div>
+
+<h2 id="s7">七、盘后增量信息（15:00 — 16:45）</h2>
+<div class="card">
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>事件</th><th>内容</th><th>来源/时间</th><th>对次日影响（观点）</th></tr></thead>
+<tbody>
+<tr><td><b>龙虎榜开始披露</b></td><td>交易所 16:21 起陆续公布：双环传动因日涨幅偏离值达 7% 上榜（收 56.90 元 +9.99%、换手 6.53%、成交 27.72 亿）；其余席位明细与净买入排行截至 16:45 未完整披露</td><td>同花顺 16:21、东财 Choice 16:27</td><td>机器人主线获龙虎榜确认，关注游资/机构席位结构再判断承接力</td></tr>
+<tr><td><b>*ST航图退市预警</b></td><td>12-23 收盘 0.80 元、总市值 2.49 亿，首次同时低于 1 元与 3 亿元，披露股票及可转债可能被终止上市的首次风险提示公告（公告编号 2026-102），属交易类强制退市风险</td><td>百家号 15:08 引公司公告</td><td>面值退市链条延续，ST 与低价股博弈风险再升级</td></tr>
+<tr><td><b>中际旭创电话会</b></td><td>股价创年内新低后公司紧急电话会：未看到砍单情况，行业仍具备持续发展空间</td><td>东财热榜 16:xx（转述）</td><td>算力硬件情绪修复信号，但今日仅 +0.47%，验证仍需时间</td></tr>
+<tr><td><b>宽基 ETF 尾盘爆量</b></td><td>地量之下宽基 ETF 尾盘爆量力度罕见（东财热榜第 8 条目）</td><td>东方财富热榜 16:xx</td><td>资金护盘迹象，托底指数但难解题材缩量</td></tr>
+<tr><td><b>次日日程</b></td><td>12-25（周五）：A 股正常交易；港股圣诞休市；美股今晚（当地 12-24）13:00 ET 提前收盘、12-25 全天休市。沪深北交易所已公布 2027 年部分节假日休市安排。12-23 晚间公告重点：剑桥科技光模块募资变更、成都先导-辉瑞合作</td><td>交易所安排、新浪 08:00、本任务盘前信息</td><td>圣诞假期外围流动性下降，次日 A 股方向更多由内部资金决定；今晚美股半日市波动或放大</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub">另：新浪 08:00 快讯汇总（12-23 晚间公告口径）含剑桥科技拟注册发行不超 20 亿中期票据；今日 16:45 前新披露的重大晚间公告暂未见系统性汇总，标<span class="na">暂无/待更新</span>。</p>
+</div>
+
+<h2 id="s8">八、风险提示（当日榜单需注意）</h2>
+<div class="card">
+<div class="concl"><span class="pill p-bear">缩量透支</span> 成交 1.20 万亿创 2025年6月以来新低，27 只机器人涨停的扩散持续性存疑，明日分化概率大——量能不回升则题材一日游风险高。</div>
+<div class="concl"><span class="pill p-var">高标切换</span> 粤宏远A 尾盘炸板止步 5 连板、英洛华炸板、九阳股份 52 亿成交跌停、常山北明 −5%，高位人气票与前期主线票正在批量兑现，追高隔日风险显著。</div>
+<div class="concl"><span class="pill p-watch">逻辑与业绩脱节</span> 机器人零部件映射炒作普遍缺乏当期业绩支撑（广东鸿图关节模组占比未披露、铁流股份无独立公告），叠加 *ST 航图类退市预警扩散，纯映射标的波动剧烈；评级与研报观点≠立刻上涨。</div>
+<div class="tbc">特别提示：涨停与高涨幅不等于推荐；T+1 制度下追高存在隔日风险；圣诞假期外围（美股今晚半日市、12-25 休市；港股 12-25 休市）流动性下降，隔夜变量增多。</div>
+</div>
+
+<div class="footer">
+<p><b>数据来源：</b>东方财富（收盘复盘/涨停分析/龙虎榜/Choice）、腾讯行情接口（收盘价与涨跌幅逐股核验）、财联社（东财转载 15:15 涨停分析）、金融界（16:01 涨跌停分析、11:49 题材资金、08:47 人气榜）、新浪财经（芝麻 AI 异动、快讯汇总）、同花顺（16:21 龙虎榜）、中国经营报/百家号媒体转述；同花顺问财仅用于圈定范围；雪球未引用。详见正文来源标注。</p>
+<p><b>数据说明：</b>空值统一写"暂无/待更新"；无法核实的传闻只进灰底"待证实"块；龙虎榜截至 16:45 未完整披露处标"龙虎榜待公布"；行情为 2026-12-24 15:00 收盘数据（今日全日市），非盘中快照；盘中口径数据（板块细分涨幅、宇树盘中涨幅等）均已单独标注；涨停板制度：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%。涨停家数三源口径（62/65/66）与跌停（30/31）差异已标注。</p>
+<p><b>免责声明：</b>本文为公开信息整理与逻辑分析，非投资建议；涨停与高涨幅不等于推荐，追高需谨慎；个股价格与涨幅以收盘数据及公开报道为准，未核实处注明"暂无"；股票有风险，投资需谨慎。</p>
+<p><b>再次提示：</b>行情为 15:00 收盘数据，非盘中快照；盘后信息与龙虎榜截至 16:45，临近次日开盘可能变动。</p>
+<p class="src">去重基线：memory.md（D:\Data\TeleAgent的工作空间\A股热门榜个股板块分析\memory.md）读取正常，覆盖 2026-12-14 至 12-23 共 8 个交易日记录；本文延续/新增标记均以此为基线。</p>
+<p class="src">AI 生成 · 2026-12-24 16:45 盘后版</p>
+</div>
+
+</body>
+</html>
