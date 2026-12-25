@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股热门榜个股板块分析_2026-12-25（盘后版）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{box-sizing:border-box}
+body{margin:0;padding:14px;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7;-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:22px;line-height:1.4;margin:4px 0 6px}
+h2{font-size:18px;margin:26px 0 10px;padding-left:10px;border-left:4px solid #58a6ff}
+h3{font-size:15px;margin:16px 0 8px;color:#c9d1d9}
+.sub{color:var(--muted);font-size:13.5px;margin-bottom:8px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.6px;color:var(--muted);line-height:1.65}
+.meta b{color:var(--txt);font-weight:600}
+.tip{background:#1b2431;border:1px solid #2d3b4d;border-left:4px solid #58a6ff;border-radius:8px;padding:9px 12px;font-size:12.6px;color:#a9b6c4;margin:10px 0 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:9px;margin:10px 0}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.kpi .n{font-size:12.4px;color:var(--muted)}
+.kpi .v{font-size:19px;font-weight:700;margin:1px 0}
+.kpi .c{font-size:13px;font-weight:600}
+.kpi .t{font-size:10.8px;color:#6e7681;margin-top:2px}
+.red{color:var(--up)}.green{color:var(--down)}.muted{color:var(--muted)}
+.pill{display:inline-block;font-size:11.6px;line-height:1.5;padding:1px 7px;border-radius:20px;border:1px solid;white-space:nowrap;vertical-align:1px;margin-right:4px}
+.p-good{color:#ff5c5c;border-color:#7d2b2b;background:#2a1414}
+.p-bad{color:#26c281;border-color:#1d5e45;background:#10281f}
+.p-neu{color:#a9b6c4;border-color:#3a424d;background:#1b2028}
+.p-watch{color:#e3b341;border-color:#5c4a1c;background:#2a2410}
+.p-fund{color:#58a6ff;border-color:#264a75;background:#101d2c}
+.p-var{color:#bc8cff;border-color:#4a3168;background:#20152e}
+.p-zt{color:#ff9a3c;border-color:#6b3d10;background:#2a1a0c}
+.p-tag{color:#8ecdf7;border-color:#2c4a5e;background:#0f2029;border-radius:6px}
+.badge{font-size:10.5px;padding:0 4px;border-radius:4px;margin-left:4px;vertical-align:2px}
+.b-new{background:#12301f;color:#3fb950;border:1px solid #1d5e35}
+.b-cont{background:#242a33;color:#8b949e;border:1px solid #3a424d}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0 4px}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:620px}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;text-align:left;font-weight:600;color:#c9d1d9;padding:8px 9px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:12.4px}
+tbody td{padding:8px 9px;border-bottom:1px solid #232830;vertical-align:top}
+tbody tr:nth-child(even) td{background:#12161d}
+tbody td:first-child{position:sticky;left:0;background:var(--card);z-index:2;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even) td:first-child{background:#12161d}
+.cap{font-size:11.4px;color:#6e7681;text-align:right;margin:0 0 2px}
+.num{font-variant-numeric:tabular-nums}
+.tbc{background:#1a1e24;border-left:4px solid #6e7681;border-radius:6px;padding:9px 12px;font-size:12.8px;color:#a9b6c4;margin:8px 0}
+.tbc b{color:#c9d1d9}
+.na{font-style:italic;color:#6e7681}
+ul{margin:6px 0 6px 0;padding-left:20px}
+li{margin:3px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.nav a{font-size:12.2px;color:#8ecdf7;text-decoration:none;border:1px solid #2c4a5e;background:#0f2029;padding:3px 9px;border-radius:20px}
+.nav a:hover{background:#16303d}
+.foot{font-size:11.8px;color:#6e7681;line-height:1.75;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.foot b{color:#8b949e}
+.q{font-size:12.4px;color:#8b949e;border-left:2px solid #30363d;padding-left:8px;margin:6px 0}
+.sum{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.sum .pill{flex:0 0 auto;margin-top:3px}
+.strong{font-weight:700}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.6px;color:var(--muted);border-bottom:1px dashed #232830;padding:6px 0}
+.row:last-child{border-bottom:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>A股热门榜个股板块分析_2026-12-25</h1>
+<div class="sub">【图解复盘】A股热门榜上涨个股 · 题材板块与上涨原因分析（盘后版）</div>
+
+<div class="meta">
+<b>数据时间：</b>2026-12-25 15:00 收盘（盘后信息截至 16:45）｜<b>来源：</b>涨停榜 / 人气榜 / 龙虎榜 + 全天公开资讯<br>
+<b>颜色约定：</b><span class="red">涨=红</span>、<span class="green">跌=绿</span>｜<b>涨停板制度：</b>主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%<br>
+<b>交易日说明：</b>今日 2026-12-25（周五）为 A股<b>正常交易日</b>，非半日市；12-26、12-27 为周末休市，<b>下一交易日为 12-28（周一）</b>，所有“次日”表述均指 12-28。
+</div>
+
+<div class="tip">
+<b>数据说明：</b>行情为当日 15:00 收盘数据，非盘中快照；盘后信息与龙虎榜截至 16:45（龙虎榜 17:30 后仍在陆续披露，本时点仅有恒宝股份已公布）；涨停与高涨幅不等于推荐；涨红跌绿；本文非投资建议。
+</div>
+
+<h2 id="s">60 秒速览</h2>
+<div class="card">
+<div class="sum"><span class="pill p-bad">利空</span><span>沪指 −0.72% 破 3580，1.23 万亿放量破位</span></div>
+<div class="sum"><span class="pill p-good">利好</span><span>稀土反制线逆势，盛和、华宏双封涨停</span></div>
+<div class="sum"><span class="pill p-neu">中性</span><span>涨停 29 / 跌停 90，连板仅 7 只，亏钱效应放大</span></div>
+<div class="sum"><span class="pill p-watch">关注</span><span>量子安全成科技独苗，天融信 8 天 4 板</span></div>
+<div class="sum"><span class="pill p-var">变量</span><span>特朗普将签芯片法案，外交部表态反制</span></div>
+<div style="margin-top:10px;padding-top:9px;border-top:1px dashed #30363d;font-size:13px;color:#c9d1d9">
+<b>当日最强题材：</b>稀土永磁 + 抗量子密码/AI 安全｜<b>最高连板：</b>广东鸿图（4 连板）｜<b>上榜主线个股数量：</b>10/15｜<b>次日最大变量：</b>外交部“坚决反制”表态能否落到稀土/出口管制细则（12-28 开盘）
+</div>
+</div>
+
+<div class="nav">
+<a href="#s">速览</a><a href="#sec1">一 大盘背景</a><a href="#sec2">二 榜单归类</a><a href="#sec3">三 题材归堆</a><a href="#sec4">四 题材驱动</a><a href="#sec5">五 逐一点评</a><a href="#sec6">六 最强拆解</a><a href="#sec7">七 盘后增量</a><a href="#sec8">八 风险提示</a>
+</div>
+
+<h2 id="sec1">一、当日 A股大盘背景</h2>
+<div class="cap">收盘 15:00 口径 ｜ 来源：新浪行情接口（指数收盘价）、新华财经/财联社收评 ｜ 快照 16:45</div>
+<div class="kpis">
+  <div class="kpi"><div class="n">上证指数</div><div class="v green num">3557.74</div><div class="c green">−0.72%</div><div class="t">成交 5563.9 亿｜收盘 15:00</div></div>
+  <div class="kpi"><div class="n">深证成指</div><div class="v green num">10310.05</div><div class="c green">−1.60%</div><div class="t">成交 6701.1 亿</div></div>
+  <div class="kpi"><div class="n">创业板指</div><div class="v green num">2189.33</div><div class="c green">−2.18%</div><div class="t">失守 2200 点</div></div>
+  <div class="kpi"><div class="n">科创50</div><div class="v green num">1234.62</div><div class="c green">−2.25%</div><div class="t">科创综指 −2.81%</div></div>
+  <div class="kpi"><div class="n">北证50</div><div class="v green num">768.51</div><div class="c green">−3.47%</div><div class="t">小盘最弱</div></div>
+  <div class="kpi"><div class="n">沪深300</div><div class="v green num">3902.84</div><div class="c green">−0.68%</div><div class="t">上证50 −0.27% 最抗跌</div></div>
+  <div class="kpi"><div class="n">中证1000</div><div class="v green num">5930.48</div><div class="c green">−2.21%</div><div class="t">中证500 −1.46%</div></div>
+</div>
+
+<div class="cap">情绪表 ｜ 收盘 15:00—16:45 ｜ 涨停/跌停/连板/炸板口径见注</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>情绪指标</th><th>数值</th><th>较前一交易日</th><th>口径与来源</th></tr></thead>
+<tbody>
+<tr><td>两市成交额</td><td class="num">1.23 万亿</td><td class="red">放量 282 亿</td><td>新华财经 15:41；另一源“292 亿”，差异 0.8% 未达 1pp 分歧线，采主口径</td></tr>
+<tr><td>上涨 / 下跌家数</td><td>暂无 / 超 4700 家</td><td>—</td><td>上涨家数权威口径 <span class="na">暂无/待更新</span>；下跌家数取自每经、金融界 15:20—16:26</td></tr>
+<tr><td>涨停家数</td><td class="red">29 家（含 ST/北交所）<br>24 家（东财涨停池非 ST）</td><td>较 12-24 的 62 家大幅回落</td><td>财联社/金融界/每经 vs 东财涨停池；<b>两源分歧（口径差异，非数据冲突）</b></td></tr>
+<tr><td>跌停家数</td><td class="green">90 家（每经）/ 94 家（金融界）<br>66 家（东财跌停池非 ST）</td><td>较 12-24 的 30—31 家激增</td><td><b>两源分歧</b>，差异来自 ST 与北交所是否计入</td></tr>
+<tr><td>连板股</td><td>7 只</td><td>较 12-24 的 8 只减少</td><td>财联社 15:58；连板晋级率 37.5%</td></tr>
+<tr><td>封板率 / 炸板</td><td>61.5% / 炸板 15 家</td><td>封板率回落</td><td>东财涨停池 24 + 炸板池 15 推算（24/39）</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>待证实 / 待更新：</b>两市上涨家数、两融余额与融资买入占比、北向资金（已停止盘中实时披露）本时点<span class="na">暂无/待更新</span>；<b>龙虎榜</b>仅恒宝股份已公布（16:26），其余<span class="na">龙虎榜待公布</span>。</div>
+
+<div class="card">
+<b>全天强弱（观点）：</b>这是一次<b>放量破位</b>而非缩量阴跌——成交额反而放大 282 亿、跌停家数冲到 90 家，说明筹码在“特朗普将签芯片出口管制法案”的外部冲击下主动换手，杀跌集中在科技成长（机器人、AI 短剧影视、消费电子、半导体设备），而资金只在<b>“反制 + 安全”</b>两条链里抱团。依据：创业板 −2.18%、北证50 −3.47%、中证1000 −2.21% vs 上证50 −0.27%、沪深300 −0.68%，权重与小微盘严重劈叉；同时高股息（招商港口、青岛港、瀚蓝环境、华新建材）集体创历史新高，属典型防御抱团。
+</div>
+
+<h2 id="sec2">二、榜单个股 → 题材板块归类（一图看懂）</h2>
+<div class="cap">榜单口径：涨停榜（东财涨停池，24 只非 ST）为主，辅以人气榜（东财人气榜 16:55 快照）｜收盘 15:00 / 盘后信息与龙虎榜截至 16:45</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>排名</th><th>名称·代码</th><th>收盘价(元)</th><th>当日涨幅</th><th>连板天数</th><th>所属题材·板块</th><th>上涨核心逻辑</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>广东鸿图 002101</td><td class="num">10.66</td><td class="red">+10.01% <span class="pill p-zt">涨停</span></td><td>4 连板（4 天 4 板）</td><td>汽车零部件 / 机器人镁合金</td><td>一字封板 09:25，封单 2.19 亿、成交仅 1.56 亿、换手 2.2%，是全场连板高度标杆；镁合金定点+关节模组叙事延续</td></tr>
+<tr><td>2</td><td>天融信 002212</td><td class="num">8.47</td><td class="red">+10.00% <span class="pill p-zt">涨停</span></td><td>8 天 4 板（2 连板）</td><td>抗量子密码 / AI 安全</td><td>09:30 封板零炸板，封单 2.65 亿；量子安全是当日科技唯一有梯队的进攻方向</td></tr>
+<tr><td>3</td><td>恒宝股份 002104</td><td class="num">13.43</td><td class="red">+9.99% <span class="pill p-zt">涨停</span></td><td>5 天 4 板（3 连板）</td><td>抗量子密码 / 数字人民币</td><td>T 字板（开板 2 次后回封），成交 20.73 亿、换手 25.7%；已发风险提示仍封板，龙虎榜偏离值 12.09%</td></tr>
+<tr><td>4</td><td>爱丽家居 603221</td><td class="num">18.77</td><td class="red">+10.02% <span class="pill p-zt">涨停</span></td><td>5 天 4 板（3 连板）</td><td>并购重组 / 家居</td><td>打开一字板后放量涨停（低开 17.30 起拉），全天炸板 4 次，成交 5.08 亿、换手 11.6%</td></tr>
+<tr><td>5</td><td>格尔软件 603232</td><td class="num">24.62</td><td class="red">+10.01% <span class="pill p-zt">涨停</span></td><td>首板</td><td>抗量子密码 / 商用密码</td><td>14:30 尾盘封板，最低 21.70 深水反包，换手 30.7%、成交 16.59 亿，人气榜第 13</td></tr>
+<tr><td>6</td><td>启明星辰 002439</td><td class="num">17.41</td><td class="red">+9.98% <span class="pill p-zt">涨停</span></td><td>首板</td><td>网络安全 / AI 安全</td><td>09:51 首封、13:51 末封，全天炸板 6 次，成交 23.04 亿、换手 18.5%，属“勉强封住”</td></tr>
+<tr><td>7</td><td>盛和资源 600392</td><td class="num">15.65</td><td class="red">+9.98% <span class="pill p-zt">涨停</span></td><td>首板</td><td><span class="pill p-tag">稀土永磁</span></td><td>09:30 首封后两次开板、10:03 回封，封单 1.70 亿（1085.8 万股）；稀土冶炼分离+海外矿弹性，人气榜第 3</td></tr>
+<tr><td>8</td><td>华宏科技 002645</td><td class="num">13.54</td><td class="red">+9.99% <span class="pill p-zt">涨停</span></td><td>首板</td><td><span class="pill p-tag">稀土永磁</span> 回收</td><td>10:46 首封、13:00 回封，封单 6715 万元（495.9 万股），废料回收+再生资源属性</td></tr>
+<tr><td>9</td><td>大庆华科 000985</td><td class="num">18.55</td><td class="red">+10.02% <span class="pill p-zt">涨停</span></td><td>4 天 3 板（2 连板）</td><td>炼化贸易 / 国资小盘</td><td>09:30 封板，封单 3.37 亿（1815.7 万股）为全场最厚，成交仅 2.62 亿、换手 10.9%</td></tr>
+<tr><td>10</td><td>科恒股份 300340</td><td class="num">8.21</td><td class="red">+20.03% <span class="pill p-zt">涨停</span></td><td>首板（20cm）</td><td><span class="pill p-tag">固态电池</span></td><td>10:55 封板，创业板 20cm，封单 1704 万元，换手 15.7%、成交 3.35 亿</td></tr>
+<tr><td>11</td><td>龙蟠科技 603906</td><td class="num">14.91</td><td class="red">+10.04% <span class="pill p-zt">涨停</span></td><td>首板</td><td><span class="pill p-tag">固态电池</span></td><td>10:13 封板、10:17 回封，封单 6606 万元，磷酸铁锂+固态电解质叙事</td></tr>
+<tr><td>12</td><td>金龙羽 002882</td><td class="num">21.02</td><td class="red">+9.99% <span class="pill p-zt">涨停</span></td><td>首板</td><td><span class="pill p-tag">固态电池</span></td><td>10:46 直封未开板，封单 1116 万元（偏薄，易开板）</td></tr>
+<tr><td>13</td><td>维科技术 600152</td><td class="num">7.07</td><td class="red">+9.95% <span class="pill p-zt">涨停</span></td><td>首板</td><td><span class="pill p-tag">固态电池</span> 消费电池</td><td>11:04 封板，最低探至 6.17 后拉板，换手 15.4%、成交 5.49 亿</td></tr>
+<tr><td>14</td><td>三峡新材 600293</td><td class="num">3.33</td><td class="red">+9.90% <span class="pill p-zt">涨停</span></td><td>2 连板</td><td>玻璃玻纤 / 低位补涨</td><td>09:32 封板零炸板，价格 3.33 元的低价股属性，封单 4737 万元</td></tr>
+<tr><td>15</td><td>中化装备 600579</td><td class="num">7.29</td><td class="red">+9.95% <span class="pill p-zt">涨停</span></td><td>2 连板</td><td>专用设备 / 央企重装</td><td>14:13 才封板，封单 8019 万元，属尾盘补涨型连板</td></tr>
+</tbody>
+</table>
+</div>
+<div class="q">补充（未封板但属榜单焦点）：<b>中国稀土 000831</b> 开 42.49 后直线拉至涨停价 45.05，随后开板，收 <span class="red">42.72（+4.32%）</span>，成交 23.75 亿，为当日最典型的“触板未封”；<b>北方稀土 600111</b> <span class="red">+3.69%</span>（最高 37.40）、<b>中稀有色 600259</b> <span class="red">+2.50%</span>（最高 58.95 后回落）。</div>
+<div class="card"><b>一句话归纳：</b>这<b>不是</b>分散的个股行情，而是“<b>反制 + 安全</b>”两条主线对“外部冲击”的一次集中定价——15 只代表性榜单个股中，<b>稀土永磁 2 只（盛和、华宏）+ 抗量子密码/AI 安全 4 只（天融信、恒宝、格尔、启明星辰）</b>共 6 只属当日主攻方向；固态电池 4 只（科恒、龙蟠、金龙羽、维科）是有产业催化的次主线；其余 5 只（广东鸿图、爱丽家居、大庆华科、三峡新材、中化装备）为连板梯队、并购重组与低位补涨，属情绪与资金结构产物，而非产业逻辑。</div>
+
+<h2 id="sec3">三、题材归堆：4—6 大方向与强弱排序</h2>
+<div class="cap">收盘 15:00 ｜ 板块涨幅为公开报道口径，取不到处标注暂无</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>方向</th><th>包含榜单个股</th><th>涨停家数</th><th>板块指数涨幅</th><th>强弱</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>稀土永磁 / 对美反制</td><td>盛和资源、华宏科技（中国稀土触板未封、北方稀土 +3.69%、中稀有色 +2.50%）</td><td>2</td><td>稀土指数盘中 +6%～7%<span class="muted">（两源分歧，收盘涨幅暂无）</span></td><td><span class="pill p-good">强</span></td><td>唯一“指数级”进攻方向，但封板个股仅 2 只、龙头中国稀土炸板，属“指数强、个股不齐”</td></tr>
+<tr><td>抗量子密码 / AI 安全 / 数据要素</td><td>天融信、恒宝股份、格尔软件、启明星辰、海量数据（榕基软件、浙江东方为延伸）</td><td>5</td><td>暂无（公开报道称抗量子密码、AI 安全、网络安全概念指数领涨）</td><td><span class="pill p-good">强</span></td><td>梯队最完整：8 天 4 板、5 天 4 板、首板各就位，吉大正元/电科网安/安恒信息涨超 5%</td></tr>
+<tr><td>固态电池</td><td>科恒股份（20cm）、龙蟠科技、金龙羽、维科技术</td><td>4</td><td>暂无（电池板块涨幅居前）</td><td><span class="pill p-watch">中</span></td><td>丰田全固态电池进度催化，午后 10:13—11:04 集中封板，属“盘中异动型”</td></tr>
+<tr><td>高股息 / 大金融防御</td><td>无涨停（招商港口 +2.76%、青岛港 +3.52%、华新建材 +4.12%、瀚蓝环境 +2.51%、中信银行 +1.25%，均创历史新高）</td><td>0</td><td>保险、国有大行、股份制银行涨幅居前</td><td><span class="pill p-watch">中</span></td><td>不涨停但创新高，是当日真正的资金避风港；对指数贡献大于对情绪贡献</td></tr>
+<tr><td>并购重组 / 低位补涨</td><td>爱丽家居、大庆华科、三峡新材、中化装备、五矿发展、梅雁吉祥、海欣食品、安妮股份、凯恩股份</td><td>9</td><td>造纸、食品加工、贸易等低位板块局部活跃</td><td><span class="pill p-neu">弱—中</span></td><td>分散、无统一催化，靠“低价+小市值+重组预期”接住情绪溢出</td></tr>
+<tr><td>退潮方向（对照）</td><td>机器人：华新精科 −10.00%、巨轮智能 −10.00%、襄阳轴承 −9.98%、望变电气 −9.97%；AI 影视：上海电影 −10.00%；消费：九阳股份 −9.99%、好当家 −9.94%</td><td>0</td><td>影视院线 −6.5%、电机约 −5%（金融界）；机器人、消费电子、半导体设备、CPO 跌幅居前</td><td><span class="pill p-bad">退潮</span></td><td>12-24 的 27 只机器人涨停一日转跌停，主线“一日一换”特征强化</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="sec4">四、为什么会涨？——题材级驱动（当日真实催化）</h2>
+<div class="cap">盘后信息与龙虎榜截至 16:45 ｜ 每条标注来源与时点</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>驱动因素</th><th>具体内容</th><th>来源时点</th></tr></thead>
+<tbody>
+<tr><td>外部冲击（核心矛盾）</td><td>特朗普确认将签署《芯片出口管制法案》（美众议院此前通过），隔夜美股半导体走弱；A股科技成长开盘即被抽血，双创盘中跌超 2%</td><td>财联社/东财 12-25 早间；智通财经 09:41 开盘速递</td></tr>
+<tr><td>中方反制表态（稀土直接催化）</td><td>外交部回应：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制 → 市场把“稀土出口管制”作为最直接的反制筹码</td><td>澎湃新闻/东方财富 12-25（当日盘后时段发布，属 16:45 前可得）</td></tr>
+<tr><td>稀土供给刚性（研报级）</td><td>高盛 11 月底研报将 2027 年全球氧化镨钕供应缺口从约 2400 吨上调至 6900 吨，预计 2026—2030 连续五年供不应求；2025—2030 需求由 8.88 万吨增至 11.84 万吨（年均 +6%，电动车贡献约 2/3）</td><td>高盛研报（11 月底）；东财 12-23 11:44、12-25 11:18 转述</td></tr>
+<tr><td>政策监管细化</td><td>工信部细化稀土监管，强化“供给刚性 + 配额严控”逻辑；稀土管理细则落地、产业链并购重组提速</td><td>东财 12-25 11:18《高盛上调镨钕缺口，工信部细化监管》</td></tr>
+<tr><td>现货价格</td><td>12 月下旬氧化镨钕现货连续两个交易日止跌回升，持货商挺价、低价货源收紧，报价由观望转跟涨</td><td>新浪财经 12-23 17:40（SMM 口径）</td></tr>
+<tr><td>固态电池产业事件</td><td>丰田表示全固态电池研发按既定时间表推进，已进入生产准备及产线工艺建设阶段，目标 2027—2028 推向市场；EVTank 测算 2030 年全球固态电池出货 614.1GWh、规模超 2500 亿元</td><td>同花顺 12-25 11:49、腾讯财经 12:34</td></tr>
+<tr><td>量子安全情绪</td><td>无当日新增政策，属 12-21 以来“后量子密码迁移”叙事的延续发酵；恒宝股份当日公告提示“数字人民币收入占比不足 5%、抗量子密码尚无业务收入”，情绪未受抑制</td><td>腾讯财经 12-25 11:58（公告引自公司披露）</td></tr>
+<tr><td>资金面 / 稳市</td><td>沪深 300ETF 尾盘大幅放量，政策稳市意图明显；央行行长潘功胜与证监会主席吴清会谈，探讨完善资本市场稳市机制</td><td>每日经济新闻 15:07；东方财富 12-25</td></tr>
+<tr><td>财政政策</td><td>全国财政工作会议（12-24 至 12-25）：把扩大内需与就业优先摆在更突出位置，实施更积极有效财政政策；研究完善新产业、新业态相关税收政策</td><td>新华财经 12-25、每经 12:04</td></tr>
+<tr><td>隔夜外盘映射</td><td>12-24 美股平安夜半日市收涨（道指 +0.86% 报 50,539.15、标普 +0.71%、纳指 +0.63%），但费半 −0.90%，芯片管制法案压制半导体估值</td><td>本任务 12-25 09:00 盘前速览（美股 12-24 收盘口径）</td></tr>
+<tr><td>全天节奏（盘中 vs 收盘差异）</td><td>早盘三大指数低开后一度翻红，稀土/安全冲高；10:30 后指数走弱、14:32 跌停一度达 64 家；尾盘沪深300ETF 放量但指数未收复失地。中国稀土“开盘直线涨停→开板→收 +4.32%”，是全天“冲高回落”的缩影</td><td>智通财经 09:41、金融界 16:26、自算行情（新浪接口 15:00）</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>待证实（灰底，不写入上涨核心逻辑）：</b>① 市场传闻“中方将很快出台稀土出口管制细化措施/对日反制清单”——截至 16:45 <b>未见官方文件</b>，仅交易层面的“反制预期”；② 传闻某类稀土指标（开采/冶炼分离配额）2026 年同比下调——<b>未见工信部明文</b>；③ 关于“芯片法案具体签署时点与生效条款”，目前仅有特朗普口头确认，<b>文本未公布</b>。以上均属待证实信息。</div>
+
+<h2 id="sec5">五、每只股票“为什么涨”逐一点评</h2>
+<div class="cap">与 memory.md 最近 7 个交易日（12-14—12-24）比对去重 ｜ 新增=<span class="badge b-new">新增</span>，延续=<span class="badge b-cont">延续</span></div>
+
+<div class="card">
+<h3>主线高标（4 只）</h3>
+<ul>
+<li><b>广东鸿图 002101</b> <span class="badge b-cont">延续</span>：<b>新增：晋级 4 连板（一字，封单 2.19 亿、换手仅 2.2%）</b>，成为全场连板高度标杆。前次（12-24）拆解为“镁合金定点 2027Q1 投产+关节模组/低空业务”，今日无新公告，属<b>资金抱团高标</b>型上涨，个股专属催化暂无。</li>
+<li><b>天融信 002212</b> <span class="badge b-cont">延续</span>：<b>新增：8 天 4 板、09:30 封板零炸板</b>，封单 2.65 亿为安全线最厚。属“量子安全 beta + 龙头溢价”，无当日个股公告。</li>
+<li><b>恒宝股份 002104</b> <span class="badge b-cont">延续</span>：<b>新增：5 天 4 板 T 字板（开板 2 次回封），成交 20.73 亿、换手 25.7%</b>；盘后龙虎榜已出（涨幅偏离值 7% 前 5，偏离值 12.09%）。<b>注意</b>：公司已发风险提示，明示数字人民币收入占比不足 5%、抗量子密码无收入，属纯情绪定价。</li>
+<li><b>爱丽家居 603221</b> <span class="badge b-cont">延续</span>：<b>新增：打开一字板后放量涨停，走出 3 连板（5 天 4 板）</b>，全天炸板 4 次——一字板转放量板，通常意味着<b>分歧加大</b>而非加强。</li>
+</ul>
+
+<h3>主攻方向跟风/反包（4 只）</h3>
+<ul>
+<li><b>格尔软件 603232</b> <span class="badge b-new">新增</span>：14:30 尾盘封板，最低 21.70 深水反包，换手 30.7%、成交 16.59 亿，是“量子安全 + 商用密码”里<b>换手最充分</b>的标的；属情绪反包型，无个股公告。</li>
+<li><b>启明星辰 002439</b> <span class="badge b-cont">延续</span>：<b>新增：首板但全天炸板 6 次、13:51 才末封</b>，成交 23.04 亿。属“安全板块 beta”，封板质量弱于天融信/格尔。</li>
+<li><b>盛和资源 600392</b> <span class="badge b-new">新增</span>：稀土冶炼分离+海外矿权，直接受益“供给刚性 + 反制预期”；<b>盘中两次开板</b>（09:30 首封、10:03 回封），封单 1.70 亿，属板块启动首日的健康换手。</li>
+<li><b>华宏科技 002645</b> <span class="badge b-new">新增</span>：稀土废料回收/再生资源，弹性来自“稀土价格上涨→回收价值重估”；10:46 首封、13:00 回封，封单 6715 万元偏薄。</li>
+</ul>
+
+<h3>次主线（4 只）</h3>
+<ul>
+<li><b>科恒股份 300340</b> <span class="badge b-new">新增</span>：20cm 首板（10:55 封），锂电正极+固态电池概念，成交 3.35 亿、换手 15.7%；无个股公告，纯题材 beta。</li>
+<li><b>龙蟠科技 603906</b> <span class="badge b-new">新增</span>：磷酸铁锂+固态电解质，10:13 封板 10:17 回封，封单 6606 万元。</li>
+<li><b>金龙羽 002882</b> <span class="badge b-new">新增</span>：电缆+固态电池，10:46 直封未开板，但封单仅 1116 万元，<b>封单薄是最大隐患</b>。</li>
+<li><b>维科技术 600152</b> <span class="badge b-new">新增</span>：消费电池+固态电池，最低 6.17 后拉板，换手 15.4%，属跟风补涨。</li>
+</ul>
+
+<h3>连板梯队 / 重组 / 低位（3 只）</h3>
+<ul>
+<li><b>大庆华科 000985</b> <span class="badge b-new">新增</span>：4 天 3 板（2 连板），封单 3.37 亿（1815.7 万股）为全场最厚、成交仅 2.62 亿——典型<b>小盘低流通 + 锁仓</b>结构，非产业逻辑。</li>
+<li><b>三峡新材 600293</b> <span class="badge b-new">新增</span>：2 连板低价股（3.33 元），09:32 封板零炸板，属情绪溢出接盘的低位补涨。</li>
+<li><b>中化装备 600579</b> <span class="badge b-new">新增</span>：14:13 尾盘才封的 2 连板，央企重装+设备更新叙事，封板质量一般。</li>
+</ul>
+
+<div class="tbc"><b>盘后：</b>恒宝股份龙虎榜已公布（16:26，东财 Choice），其余榜单个股<span class="na">龙虎榜待公布</span>；截至 16:45 未见上述个股新增重大公告（业绩预告/重大合同/监管问询）。<b>中国稀土</b>当日触板未封（收 +4.32%），以“题材龙头”身份在第六节单独重点拆解，其“未封板”事实已在第二节与本节标注，不作涨停处理。</div>
+</div>
+
+<h2 id="sec6">六、重点拆解：中国稀土 000831（题材龙头 / 当日“最强的未封板股”）</h2>
+<div class="card">
+<h3>1. 它是什么公司</h3>
+<ul>
+<li><b>全称与归属：</b>中国稀土股份有限公司（000831），<b>中国稀土集团</b>（央企）旗下上市平台，属申万“有色金属—小金属—稀土”。</li>
+<li><b>主业：</b>稀土资源开发、<b>冶炼分离</b>、精深加工、科技研发及技术咨询服务，是国内<b>中重稀土冶炼分离</b>的代表性企业（南方离子型稀土链）。</li>
+<li><b>行业地位与结构：</b>2026 上半年营收 16.47 亿元，在 5 家可比稀土企业中排第 5（北方稀土 257.99 亿元居首），体量小但<b>中重稀土稀缺性</b>强，价格弹性大于轻稀土龙头。</li>
+<li><b>近期基本面变化（事实）：</b>2026 前三季营收 26.57 亿元（+6.52%）、归母净利 4.08 亿元（+112.37%）、扣非 4.11 亿元（+123.07%）；Q3 单季营收 10.11 亿元（+63.19%，环比 +22.36%）、归母净利 1.71 亿元（<b>+461.73%</b>）、扣非 1.70 亿元（+477.12%）。<span class="muted">（来源：公司三季报，10-26 盘后披露；证券之星 12-20/12-25 汇总）</span></li>
+</ul>
+
+<h3>2. 上涨的直接催化剂与逻辑链</h3>
+<ul>
+<li><b>链条：</b>美众院通过并即将签署《芯片出口管制法案》→ 中方外交部表态“坚决反制”→ 市场把<b>稀土出口管制</b>视为最有效反制工具 → 稀土板块获得“战略筹码”溢价 → 中重稀土现货（氧化镨钕等）报价止跌回升 + 高盛上调 2027 缺口至 6900 吨/工信部细化监管 → 冶炼分离环节盈利弹性被重估 → <b>中国稀土作为中重稀土龙头成为首选载体</b>。</li>
+<li><b>当日盘口时间线（事实）：</b>开 42.49（前收 40.95）→ <b>开盘后直线拉至涨停价 45.05</b>（主板 ±10% 上限）→ 随后开板回落，全天最低即开盘价 42.49 → 收 <b>42.72（+4.32%）</b>，成交 23.75 亿元。<b>即“涨停—开板—收在 +4.3%”，并非收盘涨停。</b></li>
+<li><b>板块同步性：</b>稀土指数盘中一度涨超 6%（另一源称“大涨超 7%”，<b>两源分歧</b>），盛和资源、华宏科技收盘封板，北方稀土 +3.69%、中稀有色 +2.50%——<b>板块强、龙头未封</b>，说明资金在“指数 ETF/大票”与“小票封板”之间分流。</li>
+</ul>
+
+<h3>3. 上涨的“助攻”因素</h3>
+<ul>
+<li><b>题材共振：</b>稀土（资源）+ 反制（地缘）+ 机器人长期需求（磁材）三线共振，是高盛缺口逻辑之外的情绪放大器。</li>
+<li><b>价格与业绩双击：</b>Q3 净利同比 +461.73% 提供“业绩不空”的底气，与纯情绪股（如恒宝股份已自证无收入）形成对比。</li>
+<li><b>资金面：</b>12-25 成交 23.75 亿元、居稀土板块前列；但需注意 <b>12-23 主力净卖出 1.08 亿元、12-24 主力净卖出 1.82 亿元</b>（证券之星资金流向），即<b>拉升前两日主力在流出</b>——本轮更偏游资/情绪驱动而非机构建仓。龙虎榜<span class="na">待公布</span>，尚无席位证据。</li>
+</ul>
+
+<h3>4. 必须提示的风险（客观）</h3>
+<ul>
+<li><b>高位分歧已经出现：</b>开盘直线涨停却收在 +4.32%，<b>触板未封本身就是分歧信号</b>；主板 10% 涨跌幅下，次日若低开，追高者面临 T+1 隔日风险。</li>
+<li><b>资金与股价背离：</b>12-23、12-24 连续两日主力净流出合计约 2.9 亿元，而 12-25 股价上冲——筹码结构不稳。</li>
+<li><b>逻辑依赖外部事件：</b>本轮上涨的核心是“反制预期”，若芯片法案签署节奏推迟、或中方未出台稀土管制细则，溢价可能快速回吐；稀土现货价格若不能持续回升，业绩弹性逻辑也会打折。</li>
+<li><b>估值与周期属性：</b>稀土为强周期品种，价格波动直接决定利润；当前市值约 450 亿元（按 42.72 元与前次 48.69 元/516.71 亿元市值折算），对应三季报年化利润的估值不低，<b>周期股高估值 + 高波动</b>需自行衡量。引用机构观点：长城证券 12-23 研报称“新能源汽车与人形机器人需求高增”支撑稀土中长期需求——<b>评级/观点 ≠ 立刻上涨</b>。</li>
+</ul>
+<div class="q"><b>对照：</b>当日<b>最高连板</b>为广东鸿图（4 连板，一字封单 2.19 亿），属情绪高度标杆；<b>题材龙头</b>为中国稀土（中重稀土+反制筹码），二者分别代表“情绪”与“产业”两条定价路径，本报告选后者做重点拆解，前者已在 12-23/12-24 拆解过、本次仅作延续跟踪。</div>
+</div>
+
+<h2 id="sec7">七、盘后增量信息（收盘后至 16:45）</h2>
+<div class="cap">按重要性排序 ｜ 每条含事件 / 来源时间 / 对 12-28 开盘或相关题材的影响</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>#</th><th>事件</th><th>来源时间</th><th>对次日（12-28）影响</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>龙虎榜：恒宝股份</b>因“日涨幅偏离值达 7% 前 5 只证券”上榜，偏离值 12.09%、换手 25.66%、成交 20.73 亿元</td><td>同花顺 16:21、东财 Choice 16:26</td><td>量子安全龙头进入监管披露视野，席位明细（游资/机构）待披露；若为游资接力，次日高开分歧概率上升</td></tr>
+<tr><td>2</td><td><b>外交部就芯片法案表态</b>：已敦促美方不得推动法案落地生效，否则中方必将坚决反制</td><td>澎湃新闻/东方财富 12-25（盘后时段）</td><td>直接强化“稀土/稀土磁材/军工”反制链，是 12-28 稀土能否接力的最关键一句话</td></tr>
+<tr><td>3</td><td><b>央行行长潘功胜与证监会主席吴清会谈</b>，探讨完善资本市场稳市机制；沪深300ETF 尾盘大幅放量</td><td>东方财富 12-25；每经 15:07</td><td>稳市预期托底权重与大金融，利好银行/保险/高股息的持续性，但对小微盘无直接提振</td></tr>
+<tr><td>4</td><td><b>全国财政工作会议</b>（12-24—12-25）：扩大内需与就业优先更突出，研究完善新产业新业态税收政策</td><td>新华财经 12-25、每经 12:04</td><td>中期利好新产业（AI、机器人、商业航天等）税收环境，短期难成交易主线</td></tr>
+<tr><td>5</td><td><b>日程：</b>12-26、12-27 周末休市，下一交易日 12-28（周一）；新股申购/上市、解禁与重要数据本时点<span class="na">暂无/待更新</span></td><td>交易日历</td><td>两日“信息真空 + 外围（美股 12-25 休市）”下，情绪易被单一消息放大，需防跳空</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>龙虎榜待公布：</b>除恒宝股份外，盛和资源、华宏科技、天融信、格尔软件、广东鸿图等当日涨停/异动个股的龙虎榜席位，截至 16:45 <b>尚未公布</b>（交易所通常 17:30 后陆续披露），<b>不得据传闻推断席位结构</b>。每经/金融界所述“94 只跌停”与“90 只跌停”并存，属口径分歧，已在情绪表标注。</div>
+
+<h2 id="sec8">八、风险提示（当日榜单需注意的 3 点）</h2>
+<div class="card">
+<div class="sum"><span class="pill p-var">高标分歧</span><span>广东鸿图 4 连板一字、换手仅 2.2%，一旦开板易形成“一字断板 + 补跌”；恒宝股份 T 字板换手 25.7%，已是高位换手，追高即接最后一棒的风险显著。</span></div>
+<div class="sum"><span class="pill p-bad">题材退潮</span><span>12-24 的 27 只机器人涨停 → 12-25 华新精科、巨轮智能、襄阳轴承直接跌停，主线“一日一换”被再次验证；稀土、固态电池若次日不能延续封板，复制同一路径的概率不低。</span></div>
+<div class="sum"><span class="pill p-neu">业绩与估值</span><span>安全线多只标的已自证“无相关收入”（恒宝股份抗量子密码收入为零、数字人民币占比不足 5%），属纯情绪定价；稀土为强周期，价格一旦回落业绩弹性即反噬。涨停与高涨幅不等于推荐，<b>T+1 制度下追高存在隔日风险</b>。</span></div>
+<div class="q"><b>特别提示：</b>跌停 90 家、连板仅 7 只、封板率 61.5% 的组合，说明市场处于“<b>亏钱效应放大 + 局部抱团</b>”阶段；此时榜单个股的“涨停”更多反映资金避险式集中，而非全面做多。</div>
+</div>
+
+<div class="foot">
+<b>数据来源：</b>东方财富（涨停池/炸板池/跌停池、龙虎榜 Choice、人气榜、研报转述）／ 同花顺问财（仅用于圈定题材范围，不作事实结论）／ 巨潮资讯（公司公告口径）／ 东方财富研报中心、慧博投研、烽火研报（机构观点转述）／ 第一财经、财联社、金十、华尔街见闻、新华财经、澎湃新闻（新闻与收评）／ 雪球（社区观点，非事实，本文未引用作事实依据）。行情收盘价与成交额另用新浪行情接口（15:00 收盘）复核。<br>
+<b>数据说明：</b>①空值一律写“暂无/待更新”，不做估算填充；②无法核实的传闻只进灰底块并标“待证实”，不进入“上涨核心逻辑”；③龙虎榜截至 16:45 仅恒宝股份已公布，其余标“龙虎榜待公布”，不推断席位；④行情为 2026-12-25 15:00 收盘数据，非盘中快照；⑤涨停板制度：主板 ±10%、创业板/科创板 ±20%（科恒股份 +20.03% 属 20cm 上限内）、北交所 ±30%、ST 股 ±5%；⑥涨停家数 29（含 ST/北交所）与 24（东财非 ST 池）为口径差异，非数据冲突；⑦稀土指数盘中涨幅 6%—7% 为两源分歧，已标注。<br>
+<b>memory.md 校验：</b>已读取最近 7 个交易日（12-14、12-15、12-16、12-17、12-18、12-21、12-22、12-23、12-24）去重基线，本次对广东鸿图、天融信、恒宝股份、爱丽家居、启明星辰标注“延续”并只写新增信息，其余 10 只标注“新增”。<br>
+<b>免责声明：</b>本文为公开信息整理与逻辑分析，非投资建议；涨停与高涨幅不等于推荐，追高需谨慎；个股价格与涨幅以收盘数据及公开报道为准，未核实处注明“暂无”；股票有风险，投资需谨慎。<br>
+<b>再次提示：</b>行情为 15:00 收盘数据，非盘中快照；盘后信息与龙虎榜截至 16:45，临近 12-28 开盘可能变动（尤其龙虎榜席位与周末政策消息）。
+<div style="margin-top:8px;color:#4d5560">AI生成</div>
+</div>
+
+</div>
+</body>
+</html>
