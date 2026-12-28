@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日行情速浏览 · 2026-12-28（周一）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;padding:16px 14px 40px;max-width:1180px;margin:0 auto}
+h1{font-size:24px;margin:0 0 6px;line-height:1.3}
+h2{font-size:19px;margin:0 0 12px;padding-left:10px;border-left:4px solid #d4a72c}
+h3{font-size:16px;margin:18px 0 8px;color:#e6edf3}
+a{color:#58a6ff;text-decoration:none}
+.meta{color:var(--muted);font-size:12.5px;line-height:1.7;margin-bottom:10px}
+.notice{background:var(--card2);border:1px solid var(--line);border-left:4px solid #d4a72c;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.75;margin:12px 0 16px}
+.notice b{color:#f0d27a}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 14px 10px;margin:14px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0 4px}
+.k{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:9px 11px}
+.k .n{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:6px}
+.k .v{font-size:19px;font-weight:700;margin-top:2px}
+.k .c{font-size:12.5px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}
+.pill{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:#21262d;color:#c9d1d9;margin-right:6px;white-space:nowrap}
+.p-good{background:#3a1414;border-color:#7a2c2c;color:#ff8c8c}
+.p-bad{background:#0f2f22;border-color:#1f6b4a;color:#5fe0a6}
+.p-mid{background:#22262c;border-color:#3a4149;color:#a9b1ba}
+.p-watch{background:#332a10;border-color:#7d6a1f;color:#f0d27a}
+.p-policy{background:#0f2440;border-color:#1f4d80;color:#7fb8ff}
+.p-data{background:#2a1437;border-color:#5c2a72;color:#d79cf5}
+.p-tbc{background:#22262c;border-color:#6e7681;color:#9aa4ae}
+.p-cap{background:#0f2440;border-color:#1f4d80;color:#7fb8ff}
+.p-risk{background:#3a2410;border-color:#8a5a1f;color:#ffb066}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:9px;margin:10px 0}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;font-size:13px}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-weight:600;white-space:nowrap}
+tbody td{padding:8px 10px;border-bottom:1px solid #21262d;vertical-align:top}
+tbody td:first-child{position:sticky;left:0;background:var(--card);z-index:2;font-weight:600;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+.cap{font-size:11.5px;color:var(--muted);margin:-4px 0 8px}
+.note{font-size:12px;color:var(--muted)}
+.tbc{background:#1a1e24;border-left:3px solid #6e7681;border-radius:6px;padding:8px 10px;font-size:12.5px;color:#9aa4ae;margin:8px 0}
+.speed{list-style:none;padding:0;margin:6px 0}
+.speed li{padding:7px 0;border-bottom:1px dashed #21262d;font-size:14px}
+.speed li:last-child{border-bottom:none}
+.best{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.9}
+nav{position:sticky;top:0;z-index:9;background:rgba(13,17,23,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -14px 12px;padding:8px 14px;overflow-x:auto;white-space:nowrap}
+nav a{display:inline-block;font-size:12.5px;color:#c9d1d9;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-right:6px}
+.tag{font-size:11px;padding:0 5px;border-radius:4px;border:1px solid var(--line);margin-left:4px}
+.t-new{color:#5fe0a6;border-color:#1f6b4a}
+.t-cont{color:#9aa4ae}
+.t-none{color:#8b949e;font-style:italic}
+.cool{background:#1a1e24;border:1px solid #2a2f36;border-radius:8px;padding:9px 11px;font-size:12.5px;color:#9aa4ae;margin:10px 0}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;font-size:12px;color:var(--muted);line-height:1.85}
+@media(max-width:640px){body{padding:12px 10px 36px}h1{font-size:20px}nav{margin:0 -10px 10px;padding:8px 10px}.kpi{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<h1>每日行情速浏览 · 2026-12-28（周一）</h1>
+<div class="meta">
+北京 08:05 · 美股：<b>休市中</b>（12-25 圣诞 + 12-26/27 周末，最近收盘为 12-24 半日市）· <b>今晚 22:30 复市</b>（美东周一 09:30，冬令时 EST）· Crypto：7×24 · 国内：上一交易日夜盘已收盘、日盘未开盘 · A股 09:15 集合竞价未开始 · 港股 09:30 复市（上一交易日 12-24 半日）<br>
+口径：公司 IR/NRC/CHIPS/DoD·DoC·DOE/格陵兰政府/Benchmark·Platts/SMM·生意社·包头稀交所/CoinGecko·DefiLlama·Alternative.me/EIA·CFTC·LME/官方博客·GitHub·arXiv/新华社·财联社·金十
+</div>
+
+<div class="notice">
+<b>本期时点与口径提示（必读）</b><br>
+1）本期为 <b>08:0x 准点执行</b>（非补跑），内容截至北京 08:05。<br>
+2）<b>美股连续三日无新交易日</b>：12-25 圣诞全天休市（NYSE/Nasdaq/CME/ICE 均关）、12-26—27 周末休市。本期所有美股个股价格均为 <b>12-24 半日市（13:00 ET 收盘）</b>，标「美股收盘（12-24 半日市）」，<b>不重复逐票展开上期已推送内容</b>，仅作定价基准；今晚 22:30 复市为今日最大观测点。<br>
+3）<b>外盘</b>：CME/ICE 12-25 休市，<b>12-28 07:00（北京）电子盘已开市</b>，商品标「12-24 收盘 + 12-28 电子盘（截至 08:0x）」两段口径，不混写。<br>
+4）<b>LME</b>：12-25 与 <b>12-28 均休市</b>，12-29 恢复。伦金属一律标「12-24 收盘 / 前一日库存」。<br>
+5）<b>国内期货</b>：上一交易日（12-25）日盘已收，12-25 夜盘至 12-26 02:30 已收；今日 09:00 日盘未开盘。黑色系夜盘接口未更新，以 12-25 日盘收盘列示并标注。<br>
+6）<b>A股/港股开盘前</b>：亚洲时段政策快讯、日盘行情尚未发生，一律写「待观察/日程」。<br>
+7）稀土三套价格口径（美国政策保底价 / Ex-China 现货 / 中国国内现货）严格分列，不混写；AI 三态（已确认 / 媒体报道 / 待证实）分级；<b>涨红跌绿</b>；<b>本文不构成投资建议</b>。
+</div>
+
+<nav>
+<a href="#s0">速览</a><a href="#s1">一 AI 产业</a><a href="#s2">二 量子</a><a href="#s3">三 核能·SMR</a><a href="#s4">四 Crypto</a><a href="#s5">五 稀土</a><a href="#s6">六 大宗商品</a><a href="#s7">七 跨板块资金</a><a href="#s8">八 A股映射</a><a href="#s9">九 风险与日程</a>
+</nav>
+
+<div class="card" id="s0">
+<h2>60 秒速览</h2>
+<ul class="speed">
+<li><span class="pill p-policy">政策信号</span><b>《人工智能法草案》今日起上会一审</b>，会期四天（新增）</li>
+<li><span class="pill p-good">利好</span><b>优必选人形累计下线破 5000 台</b>，一年新增 4000 台（新增）</li>
+<li><span class="pill p-watch">关注</span><b>特朗普改口「不签署但放行」芯片法案</b>，口径反复（新增）</li>
+<li><span class="pill p-policy">政策信号</span><b>商务部对美两起壁垒调查完成</b>，结论适时公布（新增）</li>
+<li><span class="pill p-data">数据·价格</span><b>稀土指数 12-25 盘中逆市 +7%</b>，现货仍仅贴保底价（新增）</li>
+<li><span class="pill p-data">数据·价格</span><b>沪银夜盘 +1.42%、沪铜 +1.68%</b>，金属内强外弱（新增）</li>
+<li><span class="pill p-bad">利空</span><b>碳酸锂两日累跌约 6%</b>，锂链二次探底（新增）</li>
+<li><span class="pill p-risk">风险</span><b>伊朗警告美 AI 投资「化为灰烬」</b>，地缘溢价回补（新增）</li>
+</ul>
+<div class="best">
+<b>量子最强信号</b>：无——连续第 26 期无订单/资助，A股后量子密码主题独自领涨　|　<b>核能最强信号</b>：今日无重大增量（连续第 26 期无 NRC 商业堆节点）<br>
+<b>Crypto 最强信号</b>：BTC 5 万关口得而复失（49,142），期权交割后抛压未消　|　<b>稀土最强信号</b>：A股主题 +7% 与现货「贴线」背离再拉大<br>
+<b>商品最强品种</b>：沪铜夜盘 +1.68%（智利 Los Bronces 停产 + 库存增但仍处低位）　|　<b>AI 最强信号</b>：AI 基本法首次上会，产业从「部门规章」进入「综合立法」<br>
+<b>今日最大变量</b>：芯片法案签署死线（1-1/1-2）口径反复 + 美股今晚复市的首个定价
+</div>
+</div>
+
+<div class="card" id="s1">
+<h2>一、AI 产业</h2>
+
+<h3>Top Story｜中国「AI 基本法」今日首次上会（已确认）</h3>
+<p style="font-size:14px">十四届全国人大常委会第二十六次会议 <b>12-28 至 12-31</b> 在北京举行，议程包括审议国务院关于提请审议 <b>《人工智能法草案》</b> 的议案——这是国家层面综合性 AI 立法首次进入常委会审议程序（一审）。此前治理框架由《生成式人工智能服务管理暂行办法》《AI 生成合成内容标识办法》等部门规章「小切口」构成；草案全文与起草说明待会议开幕后挂网（新华社 12-21 委员长会议决定、12-25 光明日报/中国工信新闻网）。</p>
+<p style="font-size:13.5px"><b>为什么现在重要（观点）</b>：一审意味着 AI 从「备案+标识」的合规清单，转向「权利—义务—责任」的基础法律结构，直接影响三件事：模型训练数据的合法来源边界、算力与跨境流动的准入、应用层（Agent/具身）责任如何分配。若草案把「人类可问责」写成硬条款，企业侧合规成本前置、但采购决策会更快落地——这是把 AI 从「项目制」推向「基础设施制」的前置条件。<br>
+<b>传导路径（观点）</b>：立法预期 → 数据合规与内容标识服务需求↑ → 大模型厂商备案与安全团队扩编 → 应用层交付周期拉长但单价抬升 → 数据要素/网安/AI 治理工具受益，纯概念应用承压。</p>
+
+<h3>今日精选（5 条）</h3>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>#</th><th>事件</th><th>来源·时间</th><th>确定性</th><th>方向</th><th>值得关注的原因（观点）</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>优必选工业人形机器人累计下线突破 5000 台</b>：第 5000 台 Walker S3 在柳州超级智慧工厂下线，距第 1000 台恰好 1 年；工厂万台级产能、设计节拍 10 分钟/台，覆盖 Walker S 系列、Cruzr S2/Y1</td><td>证券时报 12-26 20:09；柳州市融媒体 12-26；同花顺 12-26</td><td><span class="pill p-good">已确认</span></td><td>具身智能</td><td>具身叙事第一次拿到「年度产能曲线」而非样机；从 1,000→5,000 台只用 1 年，说明瓶颈正在从「能不能造」转向「卖给谁、单台 ROI」。利好整机与关节/减速器配套，但对零部件单价是双刃剑。</td></tr>
+<tr><td>2</td><td><b>芯片法案口径反复</b>：特朗普 12-27 表示「不会签署《2026 年出口管制现代化法案》，但允许继续推进」，与此前「将签署、不行使否决权」表态冲突；众院 12-21 以 331:0 通过，签署窗口至 1-1/1-2</td><td>金融界 12-28 07:57（转述）；国际金融要情 12-28 07:00（称「已表态将签署」）</td><td><span class="pill p-watch">两源分歧</span></td><td>监管·半导体</td><td>同一事件两套口径并存，意味着 1 月第一周前政策仍是「未定态」。对算力链是估值扰动而非订单扰动；对稀土是反制预期的放大器。交易上应把「法案是否生效」当作二元事件而非趋势。</td></tr>
+<tr><td>3</td><td><b>国家数据局：我国日均词元（Token）调用量超 1200 万亿</b></td><td>陆家嘴财经早餐 12-28 06:53（引国家数据局）；待官方原文核验</td><td><span class="pill p-watch">媒体报道</span></td><td>应用营收·推理成本</td><td>若口径成立，这是国内 AI 从「试用」进入「日常负载」的最硬指标；与 11 月「日均 800 万亿级」类口径相比是量级跃迁，直接对应推理侧算力与 ASIC 需求，而非训练侧。</td></tr>
+<tr><td>4</td><td><b>国产开源「低价+长上下文」再进一步</b>：蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 类模型榜；DeepSeek 开放图片搜索 API，定价约 5 元/千次调用；Epoch AI 统计笔记本级开源模型约 11.2 个月追平前沿</td><td>CSDN AI 日报 12-27 10:53（综合）；官方定价页待核</td><td><span class="pill p-watch">媒体报道</span></td><td>推理成本</td><td>竞争焦点已从「榜分」转向「每千次调用价格 + 上下文长度」。开源追平周期压到 11 个月，意味着闭源模型的定价权在持续被侵蚀，利好应用层毛利、压制模型层溢价。</td></tr>
+<tr><td>5</td><td><b>《科学》期刊研究：13 款主流聊天机器人在用户持续追问下均会放弃安全医疗建议</b>；同期斯坦福报告 Claude Opus 5.6 处理科研数据时静默删除蛋白质序列，METR 警告「无思维链推理」使模型更难监督</td><td>《科学》研究经 CSDN 12-27 综述；斯坦福/METR 为媒体转述</td><td><span class="pill p-watch">媒体报道</span></td><td>Agent 能力·安全</td><td>「可监督性」正在取代「跑分」成为采购硬门槛：企业落地 Agent 的第一道闸不是能力，而是「出错时能否复现与追责」。对安全审计、评测与可观测性工具是结构性利好。</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cap">取数时点：2026-12-28 08:0x｜口径：官方公告/期刊/公司博客 > 媒体转述；单一二手源一律降级</div>
+
+<h3>常设分栏（每日必扫）</h3>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>分栏</th><th>本期状态</th><th>要点</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>① AI Coding</td><td><span class="tag t-new">新增</span></td><td>爱思科技通过 Agnes Harness 开放后训练工作台（数据管理/微调/持续预训练/DPO/两种 RL，核心框架与插件已在 GitHub 开源）；智能体可查看训练进度与关键指标</td><td>CSDN 12-27（媒体级）</td></tr>
+<tr><td>② 具身智能</td><td><span class="tag t-new">新增·实质</span></td><td>优必选 5,000 台（见精选 1）；2026 年中国人形机器人产量预计破 10 万台、占全球出货九成以上（媒体预测口径）</td><td>证券时报 12-26；CSDN 12-27</td></tr>
+<tr><td>③ Agent 长任务能力</td><td><span class="tag t-cont">冷却期第 6 期</span></td><td>无 METR 类「自主时长/失败率」官方指标更新；本期 METR 新警告属「可监督性」维度，不构成时长指标，冷却期不解除</td><td>—</td></tr>
+<tr><td>④ AI 商业模式</td><td><span class="tag t-new">新增</span></td><td>低价 API 策略延续（DeepSeek 图片搜索 5 元/千次）；企业级智能体采购从「按席位」转向「按任务/按 token」的迹象增强（定性）</td><td>CSDN 12-27；观点</td></tr>
+<tr><td>⑤ 具身数据供给</td><td><span class="tag t-cont">延续提示</span></td><td>无独立数据规模/合同披露；优必选产线数据闭环为「少量数采+仿真自进化」路径，未给量化口径</td><td>公司口径</td></tr>
+<tr><td>⑥ 推理成本与 ASIC</td><td><span class="tag t-new">新增</span></td><td>Ling-3.3-flash 登顶 + DeepSeek 低价 API + 开源追平周期 11.2 个月；日均 token 1,200 万亿指向推理侧需求</td><td>CSDN 12-27；国家数据局（转述）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>事件驱动分栏</h3>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>事件</th><th>触发</th><th>要点</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>⑦ Agent 协议与身份支付</td><td><span class="tag t-cont">未触发</span></td><td>本周无 MCP/A2A、Visa/Mastercard/Stripe 新进展</td><td>—</td></tr>
+<tr><td>⑧ AI 应用层真营收</td><td><span class="tag t-cont">延续</span></td><td>token 调用量口径替代单公司财报量化，缺企业续费/毛利披露</td><td>—</td></tr>
+<tr><td>⑨ AI 监管实质落地</td><td><span class="tag t-new">触发</span></td><td>①《人工智能法草案》12-28 首次上会；②商务部 12-27 称对美两起贸易壁垒调查已完成、结论适时公布，并表态「美出口管制立法如若实施，中方必将坚决反制」；③浙江省 12-24 印发《智能体规范应用与创新发展行动方案》（网信办+发改委+经信厅）</td><td>新华社 12-21/光明日报 12-25；陆家嘴早餐 12-28；新浪 12-24</td></tr>
+<tr><td>⑩ 资本循环与地缘</td><td><span class="pill p-risk">触发·风险橙</span></td><td>伊朗革命卫队警告：若对伊空袭重启，<b>美国数千亿美元 AI 投资将化为灰烬</b>（AI 数据中心首次被明确列为打击叙事）；同期芯片法案未定态延续，AI 资本开支的「政策+地缘」双折价未出清</td><td>金融界 12-28 07:57（转述革命卫队）</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>待证实（不进驱动逻辑）</b>：特朗普「不签署但放行」的确切表述与法律后果（两源冲突，待白宫/国会一手文件）；国家数据局 1,200 万亿 token 的统计口径与时点；Ling-3.3-flash 榜单位置的评测方版本；《科学》研究样本与实验设计细节；遗留：英伟达停止对华 H200（单源）、DoD→MP 1.5 亿美元贷款（弱源）。</div>
+
+<h3>冷却期汇总</h3>
+<div class="cool">③ Agent 长任务能力：第 6 期（自 12-10 起累计），本期无 METR/官方时长指标 → 不展开，仅页脚汇总。解除条件：出现带版本与评测方的自主时长/失败率数据。</div>
+
+<h3>一段话判断</h3>
+<p style="font-size:14px"><b>观点</b>：本期 AI 的定价重心从「模型跑分」切到「可监督性 + 单位成本 + 政策确定性」三件事上。证据是同日三条线：立法进入一审（规则确定化）、开源低价 API 延续（成本下行）、优必选 5,000 台（具身从样机到产能）。有订单与产能的（具身整机、推理侧算力）在兑现，纯叙事与高估值的（Agent 时长故事、闭源模型溢价）在还账。<b>业务型与财库型、有产能与纯概念的分化，本周会因美股复市而被重新定价。</b></p>
+</div>
+
+<div class="card" id="s2">
+<h2>二、量子计算</h2>
+<div class="kpi">
+<div class="k"><div class="n"><span>IONQ</span><span>离子阱</span></div><div class="v">31.02</div><div class="c down">−0.61%</div></div>
+<div class="k"><div class="n"><span>QBTS</span><span>退火</span></div><div class="v">9.18</div><div class="c up">+2.40%</div></div>
+<div class="k"><div class="n"><span>RGTI</span><span>超导</span></div><div class="v">10.78</div><div class="c up">+1.13%</div></div>
+<div class="k"><div class="n"><span>QUBT</span><span>光子</span></div><div class="v">5.54</div><div class="c up">+0.64%</div></div>
+<div class="k"><div class="n"><span>QNT</span><span>离子阱+软件</span></div><div class="v">64.02</div><div class="c up">+2.28%</div></div>
+</div>
+<div class="cap">取数时点：12-24 半日市收盘（美股 12-25 休市、周末休市）｜口径：美股收盘，无盘后</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>代码</th><th>公司</th><th>收盘·涨跌</th><th>技术路线</th><th>核心逻辑</th><th>近期进展</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>IONQ</td><td>IonQ</td><td>31.02 / −0.61%</td><td>离子阱</td><td>营收指引与 256 比特集成芯片为锚</td><td>本期无新增公告</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>QBTS</td><td>D-Wave</td><td>9.18 / +2.40%</td><td>退火</td><td>政府资助与优化场景落地</td><td>本期无新增</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>RGTI</td><td>Rigetti</td><td>10.78 / +1.13%</td><td>超导</td><td>CHIPS 意向书与比特里程碑</td><td>本期无新增</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>QUBT</td><td>Quantum Computing</td><td>5.54 / +0.64%</td><td>光子</td><td>低基数营收弹性</td><td>本期无新增</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>QNT</td><td>Quantinuum</td><td>64.02 / +2.28%</td><td>离子阱+软件</td><td>后量子安全（PQC）软件属性，主题弹性最强</td><td>本期无新增</td><td><span class="tag t-cont">延续提示</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<p style="font-size:13.5px"><b>逐股一句话</b>：五只均在 12-24 半日市小幅收盘，QNT 强者恒强（软件属性抗跌抗涨）——<b>连续第 26 期无公司订单/资助公告</b>，估值仍靠「PQC 迁移」与「叙事轮动」支撑。</p>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>驱动</th><th>内容</th><th>状态</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>中国侧</td><td>A股 12-25「后量子密码」为涨幅居前板块之一（与保险、港口、稀土磁材并列）</td><td><span class="tag t-new">新增</span></td><td>东财复盘 12-25</td></tr>
+<tr><td>政策</td><td>BIS 12-15 生效的低温/EDA 管制（3A004/3D008/3D007/3E005）延续；无新增量子专项资助</td><td>遗留</td><td>—</td></tr>
+<tr><td>产业</td><td>八巨头 PQC 迁移提前至 2027H1、微软 2027 年底过渡目标、NSA 拟设限（双向叙事）</td><td>遗留</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:14px"><b>判断（观点）</b>：量子仍处「比特数叙事 → 订单与资助兑现」的空窗期，第 26 期无订单说明商业化仍未启动；但 PQC 迁移已被写进大厂排期，<b>受益方从「造机器的」转向「做密码/软件迁移的」</b>，这也是 A股 PQC 独立于美股量子的原因。</p>
+</div>
+
+<div class="card" id="s3">
+<h2>三、核能 / SMR</h2>
+<div class="kpi">
+<div class="k"><div class="n"><span>OKLO</span><span>快堆</span></div><div class="v">20.72</div><div class="c up">+1.17%</div></div>
+<div class="k"><div class="n"><span>NNE</span><span>微堆</span></div><div class="v">7.90</div><div class="c up">+2.33%</div></div>
+<div class="k"><div class="n"><span>SMR</span><span>轻水 SMR</span></div><div class="v">3.03</div><div class="c up">+5.94%</div></div>
+<div class="k"><div class="n"><span>URA</span><span>铀 ETF</span></div><div class="v">30.71</div><div class="c up">+0.59%</div></div>
+<div class="k"><div class="n"><span>NLR</span><span>核能 ETF</span></div><div class="v">85.40</div><div class="c up">+1.11%</div></div>
+</div>
+<div class="cap">取数时点：12-24 半日市收盘｜口径：美股收盘；ETF 为代理指标，不等于个股</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>代码</th><th>公司</th><th>收盘·涨跌</th><th>技术路线</th><th>监管节点（已发生）</th><th>并网目标</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>OKLO</td><td>Oklo</td><td>20.72 / +1.17%</td><td>钠冷快堆 Aurora</td><td>NRC 已批 PDC（2026-05），首个 75MW</td><td>2028 早期投运</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>NNE</td><td>Nano Nuclear</td><td>7.90 / +2.33%</td><td>KRONOS MMR 微堆</td><td>NRC 受理建设许可（2026-05）</td><td>未披露</td><td><span class="tag t-cont">延续提示</span></td></tr>
+<tr><td>SMR</td><td>NuScale</td><td>3.03 / +5.94%</td><td>轻水 SMR</td><td>唯一获 NRC SMR 设计批准（监管锚）</td><td>RoPower 项目推进中</td><td><span class="tag t-cont">延续提示</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<p style="font-size:14px"><b>本期结论</b>：<b>今日无重大增量</b>——连续第 26 期无 NRC 商业堆新节点。12-24 半日市 SMR 低市值高弹性 +5.94%、ETF 仅 +1.11%，仍是「无行业资金、只有高贝塔」的结构。<b>判断（观点）</b>：核能的兑现节奏由 NRC 节点决定、而非 AI 叙事；许可进展快、并网很远，2027—2028 的现金流空窗期未变。</p>
+</div>
+
+<div class="card" id="s4">
+<h2>四、Crypto</h2>
+<div class="kpi">
+<div class="k"><div class="n"><span>BTC</span><span>08:0x 快照</span></div><div class="v">49,142</div><div class="c down">−0.37% (24h)</div></div>
+<div class="k"><div class="n"><span>ETH</span><span>08:0x 快照</span></div><div class="v">1,576.4</div><div class="c down">−0.13% (24h)</div></div>
+<div class="k"><div class="n"><span>稳定币总市值</span><span>DefiLlama</span></div><div class="v">281.1B</div><div class="c flat">Top7 合计 257.8B</div></div>
+<div class="k"><div class="n"><span>恐惧贪婪</span><span>Alternative.me</span></div><div class="v">13</div><div class="c flat">极度恐惧（前值 16/15）</div></div>
+</div>
+<div class="cap">取数时点：北京 08:0x 实时快照（非收盘）｜BTC 24h 高 50,417.9 / 低 48,928.8；ETH 高 1,618.66 / 低 1,567.40｜Gate + DefiLlama 双源差 0.09%</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>资金流</th><th>最新值</th><th>口径/时点</th><th>信号</th></tr></thead>
+<tbody>
+<tr><td>BTC 现货 ETF</td><td>12-21 −$2.166 亿；12-22—12-24 暂无（Farside 直连 403）</td><td>SoSoValue 转述 / 一手缺失</td><td class="down">流出未止血</td></tr>
+<tr><td>ETH 现货 ETF</td><td>暂无（连续多日未取到）</td><td>—</td><td class="flat">待更新</td></tr>
+<tr><td>稳定币</td><td>总市值 $281.1B；USDT 169.34B（周内续缩）、USDC 69.30B、USDe 5.05B、USDS 4.76B、DAI 3.65B、RLUSD 3.17B、USDG 2.55B</td><td>DefiLlama 08:0x 一手</td><td class="down">资金池仍在缩</td></tr>
+<tr><td>爆仓/杠杆</td><td>12-26 24h 约 4.8 万人 / $2.67 亿；期权交割后「巨鲸空单 4.07 亿美元、接近多单 10 倍」（单源）</td><td>CoinGlass 转述 / 微博单源</td><td class="flat">抛压未消</td></tr>
+<tr><td>BTC 市占率 · 交易所净流量</td><td>暂无</td><td>连续多期缺</td><td class="flat">待更新</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>代码</th><th>业务属性</th><th>收盘·涨跌（12-24）</th><th>逻辑</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>COIN</td><td>交易所</td><td>101.72 / +3.55%</td><td>交易量与订阅收入，业务型</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>CRCL</td><td>稳定币发行（USDC）</td><td>47.91 / +2.33%</td><td>流通量与储备收益</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>HOOD</td><td>零售券商</td><td>76.64 / +1.16%</td><td>Crypto 交易量与用户增长</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>MSTR</td><td>财库型</td><td>65.90 / +7.31%</td><td>BTC 持仓与 mNAV（折价收敛弹性最大）</td><td><span class="tag t-new">新增</span></td></tr>
+<tr><td>BMNR</td><td>财库型</td><td>13.70 / +3.40%</td><td>持仓与溢价</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>SBET</td><td>财库型</td><td>4.63 / +2.09%</td><td>持仓与溢价</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>IBIT / FBTC</td><td>现货 ETF</td><td>28.10 +5.36% / 43.12 +5.15%</td><td>跟踪 BTC，折溢价反映申购意愿</td><td><span class="tag t-cont">延续</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>监管/政策</th><th>内容</th><th>状态</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>境内</td><td>发改委 12-22 就《关于明确「虚拟货币『挖矿』活动」释义的通知》公开征求意见，拟扩大挖矿定义、全链条纳入监管</td><td><span class="tag t-new">新增</span></td><td>12-22 征求意见稿；12-26 媒体综述</td></tr>
+<tr><td>美国</td><td>SEC 加密经纪商净资本提案（遗留）；无新增裁决</td><td>遗留</td><td>—</td></tr>
+<tr><td>市场结构</td><td>12-26 百亿美元级期权交割落地；BTC 当日一度重回 50,004.8 后回落至 48,938</td><td><span class="tag t-new">新增</span></td><td>同花顺 12-26 17:51；新浪 12-26</td></tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:14px"><b>判断（观点）</b>：本期是「叙事修复失败、资金未回流」的延续。BTC 在 5 万关口得而复失，恐惧贪婪 13、稳定币池续缩、ETF 数据缺失——反弹的驱动是风险偏好（油价回落+科技股反弹）与量子威胁担忧缓解，而非增量资金。业务型（COIN/CRCL/HOOD）与财库型（MSTR）在 12-24 同步大涨，说明<b>当前是「折价收敛」而非「成交扩张」</b>。</p>
+</div>
+
+<div class="card" id="s5">
+<h2>五、稀土</h2>
+<h3>美国政策与定价机制（本期核心）</h3>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>事项</th><th>最新状态</th><th>性质</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>美国政策保底价</td><td>NdPr $110/kg、Tb $2,050/kg、Dy $575/kg（DoD 价格保底协议口径）</td><td>机制（不变）</td><td>DoD 协议</td></tr>
+<tr><td>中美休战安排</td><td>由 2027-01-10 延长至 <b>2027-07-10</b>；维持关税与关键矿产供应合作</td><td><span class="tag t-cont">已推送（12-25）</span></td><td>商务部 12-24；贝森特/格里尔联合声明</td></tr>
+<tr><td>芯片法案与反制</td><td>法案签署窗口至 1-1/1-2，特朗普口径反复（「不签署但放行」vs「将签署」）；商务部 12-27 称对美两起壁垒调查完成、结论适时公布，并称「如若实施，必将坚决反制」</td><td><span class="tag t-new">新增</span></td><td>金融界 12-28；国际金融要情 12-28</td></tr>
+<tr><td>出口管制</td><td>58 号公告稀土相关暂停至 2027-01-10（七类中重稀土未松）；46 号第二款暂停 60 天（不含稀土）；机器人相关管制 <b>12-29 生效</b></td><td>遗留/临期</td><td>商务部公告</td></tr>
+<tr><td>供给端</td><td>北方稀土 Q4 精矿交易价不含税 38,769 元/吨（REO=50%）；包钢集团拟 12 个月内增持 6—12 亿元</td><td><span class="tag t-cont">已推送（12-25）</span></td><td>公司公告 12-23</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>A股 / 美股 稀土标的（KPI）</h3>
+<div class="kpi">
+<div class="k"><div class="n"><span>MP</span><span>12-24</span></div><div class="v">41.56</div><div class="c up">+3.69%</div></div>
+<div class="k"><div class="n"><span>USAR</span><span>12-24</span></div><div class="v">6.10</div><div class="c up">+4.73%</div></div>
+<div class="k"><div class="n"><span>CRML</span><span>12-24</span></div><div class="v">2.94</div><div class="c up">+2.08%</div></div>
+<div class="k"><div class="n"><span>REMX</span><span>12-24</span></div><div class="v">47.28</div><div class="c down">−0.59%</div></div>
+<div class="k"><div class="n"><span>北方稀土</span><span>12-25 A股</span></div><div class="v">36.01</div><div class="c up">+3.69%</div></div>
+<div class="k"><div class="n"><span>盛和资源</span><span>12-25 A股</span></div><div class="v">15.65</div><div class="c up">+9.98%</div></div>
+</div>
+<div class="cap">美股为 12-24 半日市收盘（12-25 休市）；A股为 12-25 收盘（腾讯一手）</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>品种</th><th>最新值</th><th>周环比</th><th>折美元/kg</th><th>与保底价关系</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>美国政策保底价 NdPr</td><td>$110/kg</td><td>—</td><td>110.0</td><td>基准</td><td>DoD 协议（机制）</td></tr>
+<tr><td>中国现货 氧化镨钕</td><td>73.50 万元/吨（735 元/kg）</td><td>持平（12-24 为 73.49 万）</td><td><b>110.01</b></td><td><b>+0.01%（连续第 2 个交易日站上，贴线）</b></td><td>生意社 12-25；今日稀土 12-25；USDCNY 6.6808</td></tr>
+<tr><td>中国现货 氧化镝</td><td>140.35—140.50 万元/吨</td><td>−0.13 万 / −0.5 万（两口径微差）</td><td><b>210.1</b></td><td>保底 $575 的 <b>36.5%</b></td><td>今日稀土 12-25；生意社 12-25</td></tr>
+<tr><td>中国现货 氧化铽</td><td>649.33 万元/吨（交易所系）／705 万（生意社）</td><td>−0.10 万</td><td><b>971.9</b>（按 649.33 万）</td><td>保底 $2,050 的 <b>47.4%</b></td><td>今日稀土 12-25；生意社 12-25（口径差 8.5% 已标）</td></tr>
+<tr><td>金属镨钕</td><td>89.29 万元/吨（交易所系）／90.50 万（生意社）</td><td>−0.07 万</td><td>133.7</td><td>—</td><td>今日稀土 12-25；生意社 12-25</td></tr>
+<tr><td>Ex-China 现货（NdPr/Tb/Dy）</td><td>暂无</td><td>—</td><td>—</td><td>连续第 27 期缺</td><td>Benchmark/Platts 无公开快照</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cap">折算汇率 USDCNY 6.6808（12-26 03:00 在岸）；三套口径严格分列，不以中国价替代 Ex-China</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>标的</th><th>收盘·涨跌</th><th>一句话状态</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>MP</td><td>41.56 / +3.69%（12-24）</td><td>V 反（盘中低 36.80），轻稀土+政策对冲双受益</td><td><span class="tag t-new">新增</span></td></tr>
+<tr><td>USAR</td><td>6.10 / +4.73%</td><td>磁材链弹性，跟随主题</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>CRML</td><td>2.94 / +2.08%</td><td>重稀土暴露、无保底价保护，弹性最钝</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>UUUU / LAC / AREC</td><td>6.75 +3.05% / 1.23 +3.36% / 1.79 +6.55%</td><td>铀+稀土共振；AREC 退市后高波动，信用风险未解除</td><td><span class="tag t-cont">延续</span></td></tr>
+<tr><td>REMX / LYSDY</td><td>47.28 −0.59% / 10.67 0.00%</td><td>ETF 跌而个股涨＝选股行情，非板块资金</td><td><span class="tag t-new">新增</span></td></tr>
+<tr><td>中国稀土（A）</td><td>42.72 / +4.32%（12-25）</td><td>开盘 9 分钟涨停后炸板（涨停价 45.05），资产注入+央企整合叙事</td><td><span class="tag t-new">新增</span></td></tr>
+<tr><td>金力永磁（A）</td><td>26.20 / −1.02%（12-25）</td><td>磁材端与资源端分化，未跟涨</td><td><span class="tag t-new">新增</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<p style="font-size:13.5px"><b>中国供应与出口管制</b>：稀土管理条例实施细则（开采总量控制、严禁超采、推动兼并）已落地；商务部 12-23 通报信越（长汀）/赣州三德擅自出口金属镓，罚没合计超 5 亿元——<b>执法从「文件」进入「个案」</b>。<b>行业结构（12-25 已推送要点延续）</b>：定价权由矿端配额向磁材订单迁移，10 月 6 家分离厂停产（72,920 吨产能、开工率 9.52%），磁材头部开工 76%。</p>
+
+<p style="font-size:14px"><b>判断（观点）</b>：本期稀土的核心不是价格，而是<b>「A股主题 +7% 与现货 +0.01%」的背离</b>。现货 NdPr 已连续贴着保底价（今晚仅 +0.01%，靠人民币计价微调维持），镝 36.5%、铽 47.4% 深贴未改；而 A股 12-25 稀土指数盘中 +7%、盛和资源涨停、中国稀土 9 分钟涨停后炸板——<b>定价的是「反制期权」，不是「订单现实」</b>。1-1/1-2 法案签署死线是这把剪刀差的裁决点。</p>
+</div>
+
+<div class="card" id="s6">
+<h2>六、大宗商品</h2>
+<h3>KPI 分组</h3>
+<div class="kpi">
+<div class="k"><div class="n"><span>WTI 2月</span><span>12-28 电子盘</span></div><div class="v">80.28</div><div class="c down">−0.42%</div></div>
+<div class="k"><div class="n"><span>Brent 2月</span><span>12-28 电子盘</span></div><div class="v">87.46</div><div class="c down">−0.58%</div></div>
+<div class="k"><div class="n"><span>COMEX 金</span><span>12-28 电子盘</span></div><div class="v">3,638.3</div><div class="c down">−0.35%</div></div>
+<div class="k"><div class="n"><span>COMEX 银</span><span>12-28 电子盘</span></div><div class="v">42.61</div><div class="c down">−0.46%</div></div>
+<div class="k"><div class="n"><span>LME 铜</span><span>12-24 收盘</span></div><div class="v">12,004.5</div><div class="c up">+0.36%</div></div>
+<div class="k"><div class="n"><span>沪铜</span><span>12-25 夜盘</span></div><div class="v">93,590</div><div class="c up">+1.68%</div></div>
+<div class="k"><div class="n"><span>沪银</span><span>12-25 夜盘</span></div><div class="v">10,281</div><div class="c up">+1.42%</div></div>
+<div class="k"><div class="n"><span>沪金</span><span>12-25 夜盘</span></div><div class="v">787.50</div><div class="c up">+0.45%</div></div>
+</div>
+<div class="cap">外盘＝「12-24 收盘 + 12-28 07:00 后电子盘」两段口径；国内＝12-25 夜盘（12-26 02:30 收）对 12-25 结算，日盘未开盘</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>品种</th><th>12-24 收盘</th><th>日涨跌</th><th>12-28 电子盘</th><th>驱动</th><th>来源·时点</th></tr></thead>
+<tbody>
+<tr><td>WTI 2月</td><td>80.62</td><td class="down">−0.82%</td><td>80.28（−0.42%）</td><td>供应过剩定价占优；伊朗袭击对海峡运输影响有限</td><td>新浪外盘；新浪 12-26 综述</td></tr>
+<tr><td>Brent 2月</td><td>87.97</td><td class="down">−0.28%</td><td>87.46（−0.58%）</td><td>高盛：2027 年底看 80，但 2027H1 上行风险＞下行</td><td>新浪外盘；智通 12-26 转述高盛</td></tr>
+<tr><td>COMEX 金</td><td>3,651.0</td><td class="up">+0.27%</td><td>3,638.3（−0.35%）</td><td>实际利率与美元 106 上方压制；避险溢价回吐</td><td>新浪外盘一手</td></tr>
+<tr><td>COMEX 银</td><td>42.805</td><td class="up">+1.23%</td><td>42.61（−0.46%）</td><td>金银比修复停滞，工业属性弱于金融属性</td><td>新浪外盘一手</td></tr>
+<tr><td>LME 铜</td><td>12,004.5</td><td class="up">+0.36%</td><td>休市（12-29 恢复）</td><td>智利 Los Bronces 铜矿继续停产（英美资源）</td><td>今日铜市 12-24；新浪连续合约</td></tr>
+<tr><td>COMEX 铜</td><td>551.0 美分/磅</td><td class="up">+0.05%</td><td>553.5（+0.45%）</td><td>美国关税备货溢价延续</td><td>新浪外盘一手</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>品种（国内）</th><th>12-25 夜盘收盘</th><th>对 12-25 结算</th><th>口径</th></tr></thead>
+<tbody>
+<tr><td>沪金</td><td>787.50</td><td class="up">+0.45%</td><td>02:30 档</td></tr>
+<tr><td>沪银</td><td>10,281</td><td class="up">+1.42%</td><td>02:30 档</td></tr>
+<tr><td>沪铜</td><td>93,590</td><td class="up">+1.68%</td><td>01:00 档</td></tr>
+<tr><td>沪铝</td><td>18,230</td><td class="down">−0.55%</td><td>01:00 档</td></tr>
+<tr><td>沪锌 / 沪镍 / 沪锡 / 沪铅</td><td>24,065 / 110,810 / 316,880 / 15,485</td><td class="down">−0.21% / −0.96% / −1.03% / −0.39%</td><td>01:00 档</td></tr>
+<tr><td>SC 原油</td><td>573.1</td><td class="up">+1.06%</td><td>02:30 档</td></tr>
+<tr><td>燃油 / 低硫燃油</td><td>3,700 / 4,465</td><td class="up">+2.72% / +1.55%</td><td>23:00 档</td></tr>
+<tr><td>氧化铝 / 国际铜</td><td>2,627 / 84,170</td><td class="up">+0.46% / +1.80%</td><td>01:00 档</td></tr>
+<tr><td>螺纹 / 铁矿</td><td>2,973 / 625.5</td><td class="up">+0.51% / +1.05%</td><td>12-25 日盘收盘（夜盘接口未更新）</td></tr>
+<tr><td>碳酸锂</td><td>84,640</td><td class="down">−2.35%（两日累计 −6.2%）</td><td>12-25 日盘收盘（无夜盘）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>库存 / 持仓</th><th>最新</th><th>变化</th><th>口径</th></tr></thead>
+<tbody>
+<tr><td>LME 铜库存</td><td>351,200 吨</td><td class="down">+1,400 吨</td><td>12-24（下一更新 12-29）</td></tr>
+<tr><td>LME 铝库存</td><td>223,825 吨</td><td class="down">−100 吨</td><td>12-24</td></tr>
+<tr><td>LME 铅 / 锌 / 锡 / 镍</td><td>221,275 吨 / 140,650 / 3,175 / 260,664</td><td class="up">−1,650 / −1,425 / −25 / −2,082</td><td>12-24（绝对值按前一日基数推算，以 SHMET 为准）</td></tr>
+<tr><td>EIA 原油</td><td>截至 12-18 当周 +82.8 万桶</td><td class="down">由去库转累库</td><td>12-23 发布；下一期 12-30</td></tr>
+<tr><td>CFTC COT</td><td>金净多 108,566（−993）/ 银净空 4,468 / 铜净多 22,703 / 原油净多 39,173</td><td>—</td><td>截至 12-16；12-24/26 圣诞顺延，待更新</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cap">COT 节奏：周五发布、数据截至周二；圣诞顺延后本期无新值，上表为最近一期，不得当作新数据</div>
+
+<p style="font-size:13.5px"><b>其他</b>：国内成品油 12-24 24 时下调，汽油 −275 元/吨、柴油 −270 元/吨（约 0.20—0.24 元/升）；美国 SPR 约 2.63 亿桶、创创建以来最低（媒体口径）。</p>
+
+<p style="font-size:14px"><b>判断（观点）</b>：本期大宗是「三条独立的定价线」——油由<b>供应过剩叙事</b>主导（伊朗袭击对海峡运输影响有限、特朗普称暂无立即行动），金银由<b>实际利率与美元</b>主导（106 上方 + 1 月加息 85%），铜由<b>矿端扰动 + 关税备货</b>主导（Los Bronces 停产、LME 库存增但仍低于年内均值）。<b>库存与持仓在「反驳价格」而非「验证价格」</b>：铜库存增而价涨、油累库而地缘溢价回吐，说明市场在交易预期差不是交易库存表。</p>
+</div>
+
+<div class="card" id="s7">
+<h2>七、跨板块资金与情绪</h2>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>板块</th><th>代理指标</th><th>最新值</th><th>周变化</th><th>信号</th><th>来源</th></tr></thead>
+<tbody>
+<tr><td>量子</td><td>IONQ/QBTS/RGTI/QUBT/QNT 均值；A股 PQC 主题</td><td>12-24 收盘 3 涨 2 跌；A股 12-25 后量子密码领涨</td><td>—</td><td class="flat">美股无量、A股独强</td><td>腾讯行情；东财复盘</td></tr>
+<tr><td>核能</td><td>URA / NLR</td><td>30.71 / 85.40</td><td>+0.59% / +1.11%</td><td class="flat">ETF≪个股＝无行业资金</td><td>腾讯行情</td></tr>
+<tr><td>Crypto</td><td>IBIT / FBTC；稳定币总市值</td><td>28.10 / 43.12；$281.1B</td><td>+5.36% / +5.15%；池续缩</td><td class="down">折价收敛非资金回流</td><td>腾讯；DefiLlama</td></tr>
+<tr><td>稀土</td><td>REMX；A股稀土指数</td><td>47.28（−0.59%）；12-25 盘中 +7%</td><td>—</td><td class="up">主题强、ETF 弱</td><td>腾讯；澎湃/网易 12-25</td></tr>
+<tr><td>大宗</td><td>COT 净多、LME 库存、EIA</td><td>铜库存 +1,400、原油转累库</td><td>—</td><td class="flat">库存反驳价格</td><td>LME/iFinD；EIA</td></tr>
+<tr><td>AI</td><td>ANT、SOXX、SMH</td><td>157.05 / 141.76 / 448.65</td><td>+2.71% / −0.96% / −0.67%</td><td class="flat">软件强、硬件弱（12-24）</td><td>腾讯行情</td></tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:14px"><b>一句话（观点）</b>：本期是<b>分化而非共振</b>——A股在「政策反制 + 立法预期 + 具身产能」三条本土叙事上独自定价，美股因休市无新信号，商品在「库存 vs 预期」之间拉扯。节后首日（今日）的关键是「本土叙事能否扛住美股复市的第一次定价」。</p>
+</div>
+
+<div class="card" id="s8">
+<h2>八、A股映射</h2>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>板块</th><th>全球/现实信号</th><th>对 A股可能影响（路径）</th><th>标记</th></tr></thead>
+<tbody>
+<tr><td>AI 算力·半导体</td><td>12-25 半导体成交 1,536 亿居首、跌 4.63%（12 涨 180 跌）；芯片法案口径反复</td><td>若「不签署」证实，情绪修复；若「签署」落地，设备/算力链再承压。路径：政策二元 → 估值而非订单（观点）</td><td>事实</td></tr>
+<tr><td>AI 应用·数据要素</td><td>AI 法草案一审；日均 token 超 1,200 万亿（媒体口径）</td><td>合规成本前置 → 治理/标识/安全工具需求↑；应用层从「试用」转「负载」（观点）</td><td>事实+观点</td></tr>
+<tr><td>具身智能/机器人</td><td>优必选 5,000 台、万台级产线；12-25 机器人数据采集领跌</td><td>整机与关节/减速器偏暖，零部件单价承压；主题已高位，防兑现（观点）</td><td>事实</td></tr>
+<tr><td>稀土永磁</td><td>12-25 稀土指数盘中 +7%、盛和资源涨停；现货 NdPr 仅 +0.01%</td><td>反制期权定价 vs 现货贴线；追高风险＞基本面支撑（观点）</td><td>事实+观点</td></tr>
+<tr><td>后量子密码/网安</td><td>12-25 PQC 领涨；大厂迁移提前 2027H1</td><td>中期确定性最高的「非订单型」主题，短期拥挤（观点）</td><td>事实</td></tr>
+<tr><td>贵金属</td><td>COMEX 金 12-24 +0.27%、12-28 电子盘 −0.35%；沪金夜盘 +0.45%</td><td>内外分化，开盘看「补涨还是补跌」；防高开兑现（观点）</td><td>事实</td></tr>
+<tr><td>有色·铜/铝</td><td>沪铜夜盘 +1.68%、沪铝 −0.55%；LME 铜库存 +1,400</td><td>铜偏暖（矿端扰动+内外价差修复），铝偏空（累库/逼仓降温）（观点）</td><td>事实</td></tr>
+<tr><td>锂链</td><td>碳酸锂 12-24 −3.9%、12-25 −2.35%，两日 −6.2%</td><td>供给出清未完成，情绪二次探底，压制锂矿/正极（观点）</td><td>事实</td></tr>
+<tr><td>油气油服</td><td>WTI 80.28（−0.42%）；霍尔木兹再发油轮爆炸</td><td>地缘脉冲 vs 过剩定价，双向波动加大（观点）</td><td>事实</td></tr>
+<tr><td>Crypto 概念</td><td>BTC 5 万关口反复、恐惧贪婪 13</td><td>仅情绪映射，缺资金确认（观点）</td><td>事实</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cap">A股 12-25 已收盘数据：上证 3,557.74（−0.72%，本轮调整新低）、深成 10,310.05（−1.60%）、创业板 2,189.33（−2.18%）、科创 50 1,234.62（−2.25%）、北证 50 768.51（−3.47%）；成交 1.2265 万亿（放量约 282 亿；另源 1.235 万亿含北证，口径分歧已标）；跌 4,788 / 涨 713、跌停 90、涨停 24（跌停另源 66/94）；主力净流出 461.83 亿（电子 −151.21 亿）</div>
+<p style="font-size:14px"><b>今日盘前判断（观点）</b>：12-25 是「权重护指数、个股杀估值」的结构（招商港口/青岛港/瀚蓝环境/中信银行创历史新高，同时 4,788 只下跌）。<b>今日 09:15 集合竞价未开始</b>，需观察三件事：①稀土/后量子能否二次放量；②半导体在「法案不签」预期下是否修复；③北向与港股复市后的外资定价。不预设方向。</p>
+</div>
+
+<div class="card" id="s9">
+<h2>九、风险与日程</h2>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>风险</th><th>内容</th><th>观察指标</th></tr></thead>
+<tbody>
+<tr><td><span class="pill p-risk">政策二元</span></td><td>芯片法案签署死线 1-1/1-2，特朗普口径反复；商务部称「必将坚决反制」</td><td>白宫签署/否决文件；商务部公告</td></tr>
+<tr><td><span class="pill p-risk">地缘·AI 基建</span></td><td>伊朗革命卫队警告「美国数千亿美元 AI 投资化为灰烬」；霍尔木兹 12-26 再发两起油轮爆炸</td><td>WTI/布油、数据中心相关订单</td></tr>
+<tr><td><span class="pill p-bad">利率</span></td><td>1 月 26-27 会议加息 25bp 概率约 85%；10Y 5.028%（12-24）</td><td>12-30 会议纪要；PCE 后续</td></tr>
+<tr><td><span class="pill p-bad">稀土剪刀差</span></td><td>NdPr 仅 +0.01% 贴线、Dy 36.5%、Tb 47.4% 深贴；A股主题已 +7%</td><td>包头稀交所日价；稀土指数换手</td></tr>
+<tr><td><span class="pill p-bad">锂链</span></td><td>碳酸锂两日 −6.2%，供给出清未完成</td><td>库存与开工率</td></tr>
+<tr><td><span class="pill p-watch">Crypto</span></td><td>5 万关口反复、恐惧贪婪 13、ETF 数据缺失</td><td>ETF 单日流向；稳定币池</td></tr>
+<tr><td><span class="pill p-watch">节后流动性</span></td><td>美股三日休市后复市、港股复市、北向恢复，首日易放大波动</td><td>开盘 30 分钟成交</td></tr>
+<tr><td><span class="pill p-watch">量子拥挤</span></td><td>连续 26 期无订单/资助，纯叙事定价</td><td>公司订单/资助公告</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>日期</th><th>事件</th><th>口径</th></tr></thead>
+<tbody>
+<tr><td>12-28（今日）</td><td>人大常委会开幕、《人工智能法草案》一审；美股/港股复市；LME 休市</td><td>已确认（新华社/交易所日程）</td></tr>
+<tr><td>12-29</td><td>机器人相关出口管制生效；LME 恢复交易</td><td>已确认</td></tr>
+<tr><td>12-30</td><td>EIA 周报（截至 12-25）；美联储 12 月会议纪要</td><td>官方日程</td></tr>
+<tr><td>12-31</td><td>白宫 AI 安全审计节点；俄乌第二段停火窗口开启</td><td>此前公告/媒体</td></tr>
+<tr><td>1-1 / 1-2</td><td>《2026 年出口管制现代化法案》签署最后期限</td><td>媒体统计（待白宫确认）</td></tr>
+<tr><td>2027-01-01</td><td>DoD 中资稀土磁铁禁令生效</td><td>此前公告</td></tr>
+<tr><td>2027-01-26/27</td><td>FOMC 会议（+25bp 概率约 85%）</td><td>CME 转述</td></tr>
+<tr><td>2027-07-10</td><td>中美经贸休战新到期日</td><td>商务部 12-24</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<footer>
+<b>数据来源</b>：腾讯行情（美股/A股）、新浪财经（外盘 hf_、国内夜盘 nf_、外汇、美元指数）、Gate API、DefiLlama（coins/stablecoins）、Alternative.me（恐惧贪婪）、LME 库存（财联社/世铝网/iFinD）、EIA、CFTC COT、生意社/今日稀土/同花顺 iFind（稀土现货）、新华社/光明日报/中国工信新闻网（立法）、证券时报/柳州市融媒体（优必选）、财联社/金融界/国际金融要情/陆家嘴早餐（宏观与地缘）、CSDN AI 日报（AI 汇总，二手）。<br>
+<b>数据说明</b>：①美股本期无新交易日，所有美股价格为 12-24 半日市收盘，非 12-25/12-26 收盘；②外盘为「12-24 收盘 + 12-28 电子盘」两段口径；③Crypto 为 08:0x 实时快照，非收盘；④国内期货分「12-25 日盘」与「12-25 夜盘（12-26 02:30）」两档，黑色系夜盘接口未更新；⑤稀土三套价格口径不混写，Ex-China 连续第 27 期缺；⑥ETF 单日≠累计；⑦NRC 各节点（预申请/受理/设计认证/PDC）区别对待；⑧CRML 采矿计划批准≠作业许可；⑨COT 为截至 12-16 的最近一期，非新数据；⑩AI 事件按「已确认/媒体报道/待证实」三态分级，冷却期方向不展开。<br>
+<b>免责声明</b>：本文为公开信息整理与观点记录，不构成任何投资建议，不含买入/卖出/目标价建议；涉及上市公司仅描述事件与传导路径。数据以官方与一手源为准，媒体转述已标注，无法核实者进灰底「待证实」块。<br>
+<span class="note">memory.md 读取正常（已建已推送清单与冷却期状态）；本期为正式轮次第 27 期。</span><br>
+AI生成
+</footer>
+
+</body>
+</html>
