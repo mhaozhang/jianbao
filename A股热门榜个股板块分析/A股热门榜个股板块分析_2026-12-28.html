@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股热门榜个股板块分析_2026-12-28（盘后版）</title>
+<style>
+:root{
+  --bg:#0d1117; --card:#161b22; --card2:#1c2230; --line:#30363d;
+  --txt:#e6edf3; --muted:#8b949e; --up:#ff5c5c; --down:#26c281;
+  --good:#ff5c5c; --bad:#26c281; --neu:#8b949e; --watch:#e3b341;
+  --flow:#58a6ff; --var:#bc8cff; --limit:#f0883e;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:22px;margin:6px 0 6px;line-height:1.35}
+h2{font-size:18px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--flow)}
+h3{font-size:15px;margin:16px 0 8px;color:#c9d1d9}
+p{margin:8px 0}
+.sub{color:#c9d1d9;font-size:14px;margin:0 0 8px}
+.dataline{color:var(--muted);font-size:12.5px;line-height:1.6;margin:0 0 10px}
+.notice{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:12.5px;color:#c9d1d9;margin:10px 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+.card2{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+.it{font-style:italic;color:var(--muted)}
+.up{color:var(--up)} .down{color:var(--down)} .b{font-weight:700}
+
+/* pills */
+.pill{display:inline-block;font-size:12px;line-height:1.5;padding:1px 8px;border-radius:999px;border:1px solid;margin:0 4px 4px 0;white-space:nowrap;vertical-align:middle}
+.p-good{color:#ff9b9b;border-color:#7d2b2b;background:rgba(255,92,92,.13)}
+.p-bad{color:#7ee2b8;border-color:#1f5c45;background:rgba(38,194,129,.12)}
+.p-neu{color:#b6bec8;border-color:#3a424b;background:rgba(139,148,158,.12)}
+.p-watch{color:#f0d38a;border-color:#6b5720;background:rgba(227,179,65,.13)}
+.p-flow{color:#9cc9ff;border-color:#23456e;background:rgba(88,166,255,.13)}
+.p-var{color:#d6bcff;border-color:#4b3a71;background:rgba(188,140,255,.13)}
+.p-limit{color:#ffc08a;border-color:#7a4a1a;background:rgba(240,136,62,.15)}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:5px;border:1px solid var(--line);background:#11161d;color:#b6bec8;margin:0 4px 4px 0;white-space:nowrap}
+.t-ai{color:#9cc9ff;border-color:#23456e}
+.t-sec{color:#d6bcff;border-color:#4b3a71}
+.t-mach{color:#ffc08a;border-color:#7a4a1a}
+.t-nuke{color:#8fe3d0;border-color:#1f5c53}
+.t-batt{color:#a7e3a0;border-color:#2c5a2a}
+.t-rare{color:#f0d38a;border-color:#6b5720}
+.badge{display:inline-block;font-size:10.5px;padding:0 5px;border-radius:4px;margin-left:4px;vertical-align:2px}
+.b-new{color:#7ee2b8;border:1px solid #1f5c45;background:rgba(38,194,129,.12)}
+.b-cont{color:#b6bec8;border:1px solid #3a424b;background:rgba(139,148,158,.12)}
+
+/* KPI */
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:6px 0 12px}
+.kpi .k{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:10px 11px}
+.kpi .kn{font-size:12.5px;color:var(--muted)}
+.kpi .kv{font-size:19px;font-weight:700;margin:2px 0 0}
+.kpi .kc{font-size:11px;color:var(--muted);margin-top:2px}
+
+/* tables */
+.tcap{text-align:right;font-size:11px;color:var(--muted);margin:0 0 4px}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:860px;font-size:13px}
+thead th{position:sticky;top:0;background:var(--card2);z-index:3;color:#c9d1d9;font-weight:600;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+tbody td{padding:9px 10px;border-bottom:1px solid #21262d;vertical-align:top}
+tbody td:first-child{position:sticky;left:0;background:var(--card);z-index:2;white-space:nowrap;border-right:1px solid #21262d}
+tbody tr:last-child td{border-bottom:none}
+td.num{white-space:nowrap;text-align:right}
+
+/* nav */
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.nav a{font-size:12.5px;color:#9cc9ff;text-decoration:none;border:1px solid #23456e;background:rgba(88,166,255,.08);padding:4px 9px;border-radius:999px}
+.nav a:hover{background:rgba(88,166,255,.18)}
+
+/* tbc */
+.tbc{background:#171b21;border-left:4px solid #6e7681;border-radius:0 8px 8px 0;padding:10px 12px;margin:10px 0;color:#aeb6c0;font-size:13px}
+.tbc b{color:#c9d1d9}
+
+/* lists */
+ul.clean{margin:6px 0 0;padding-left:18px}
+ul.clean li{margin:6px 0}
+.qlist{list-style:none;margin:0;padding:0}
+.qlist li{padding:8px 0;border-bottom:1px dashed #21262d}
+.qlist li:last-child{border-bottom:none}
+.sumline{margin-top:12px;padding:10px 12px;background:rgba(88,166,255,.08);border:1px solid #23456e;border-radius:8px;font-size:13px;color:#d6e6ff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.sline{font-size:12.5px;color:var(--muted);margin:4px 0 0}
+.pros{color:#ff9b9b} .cons{color:#7ee2b8}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;font-size:12px;color:var(--muted);line-height:1.7}
+footer b{color:#c9d1d9}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+<h1>A股热门榜个股板块分析_2026-12-28</h1>
+<p class="sub">【图解复盘】A股热门榜上涨个股 · 题材板块与上涨原因分析（盘后版）</p>
+<p class="dataline">数据时间：2026-12-28 15:00 收盘（盘后信息截至 16:45）｜来源：涨停榜/人气榜/龙虎榜 + 全天公开资讯；颜色约定：涨=红，跌=绿；涨停板制度说明：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%。</p>
+<div class="notice">数据说明：行情为当日 <b>15:00 收盘数据</b>，非盘中快照；盘后信息与龙虎榜截至 <b>16:45</b>；涨停与高涨幅不等于推荐；涨红跌绿；本文非投资建议。</div>
+</header>
+
+<!-- 速览 -->
+<section id="quick" class="card">
+<h2 style="border-color:var(--limit)">60 秒速览</h2>
+<ul class="qlist">
+<li><span class="pill p-limit">涨停·连板</span> 天融信 9 天 5 板晋级 3 连板，全场最高标</li>
+<li><span class="pill p-watch">关注</span> 44 股涨停、连板仅 6 只，晋级率 14%</li>
+<li><span class="pill p-good">利好</span> 光纤利润增 6.6 倍，长进光子 20cm 领涨</li>
+<li><span class="pill p-var">变量</span> 成交 1.13 万亿创年内新低，缩量弱修复</li>
+<li><span class="pill p-bad">利空</span> 广东鸿图断板、爱丽家居跌停，高位兑现</li>
+</ul>
+<div class="sumline">当日最强题材：<b>光通信/光纤</b> ｜ 最高连板：<b>天融信（9 天 5 板 / 3 连板）</b> ｜ 上榜主线个股数量：<b>4/15</b> ｜ 次日最大变量：<b>芯片法案自动生效与中方反制</b></div>
+</section>
+
+<nav class="nav">
+<a href="#quick">速览</a>
+<a href="#s1">一 大盘背景</a>
+<a href="#s2">二 榜单归类</a>
+<a href="#s3">三 题材归堆</a>
+<a href="#s4">四 题材驱动</a>
+<a href="#s5">五 逐一点评</a>
+<a href="#s6">六 最强拆解</a>
+<a href="#s7">七 盘后增量</a>
+<a href="#s8">八 风险提示</a>
+</nav>
+
+<!-- 一 -->
+<section id="s1" class="card">
+<h2>一、当日 A股大盘背景</h2>
+<div class="kpi">
+<div class="k"><div class="kn">上证指数</div><div class="kv down">3553.67</div><div class="kc">−0.11% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">深证成指</div><div class="kv down">10274.88</div><div class="kc">−0.34% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">创业板指</div><div class="kv up">2194.40</div><div class="kc">+0.23% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">科创50</div><div class="kv down">1212.07</div><div class="kc">−1.83% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">北证50</div><div class="kv up">769.24</div><div class="kc">+0.09% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">沪深300</div><div class="kv down">3899.96</div><div class="kc">−0.07% ｜ 收盘 15:00</div></div>
+<div class="k"><div class="kn">中证1000</div><div class="kv down">5897.71</div><div class="kc">−0.55% ｜ 收盘 15:00</div></div>
+</div>
+
+<div class="tcap">收盘 15:00 / 盘后信息与龙虎榜截至 16:45</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>指标</th><th>数值</th><th>口径与来源</th></tr></thead>
+<tbody>
+<tr><td>两市成交额</td><td class="num">11346.11 亿元</td><td>较上一交易日缩量 918.86 亿元；腾讯行情分项 沪市 5205 亿 + 深市 6141 亿（新浪 16:00 收评）</td></tr>
+<tr><td>全市场成交额</td><td class="num">11411 亿元</td><td>含北交所，缩量 939 亿；<b>创 2025-06-20 以来近一年半新低</b>，年内首次跌破 1.2 万亿</td></tr>
+<tr><td>上涨/下跌/平盘</td><td class="num"><span class="up">2029</span> / <span class="down">3353</span> / 200</td><td>Wind；新浪口径 2030 涨 / 3355 跌，差异小于 1%，未标分歧</td></tr>
+<tr><td>涨停家数</td><td class="num"><span class="up">44</span> 只</td><td>财联社/金融界（不含 ST、退市股）；含 ST 口径 53—54 只（21财经 15:35、微博 15:22）——<span class="it">两源分歧（ST 口径差异）</span></td></tr>
+<tr><td>跌停家数</td><td class="num"><span class="down">46—60</span> 只</td><td>微博 16:27 报 46 只、新浪 16:00 报 60 只——<span class="it">两源分歧（含/不含 ST 差异）</span></td></tr>
+<tr><td>炸板与封板</td><td class="num">炸板 16 / 炸板率 27% / 封板率 73%</td><td>财联社（不含 ST、退市股）；上周五封板率 62%，环比回升</td></tr>
+<tr><td>连板与晋级</td><td class="num">连板 6 只 / 晋级率 14.28%</td><td>金融界 15:46；上一交易日 7 只连板，三连板及以上仅 1 只</td></tr>
+<tr><td>最高连板</td><td class="num">3 连板</td><td>天融信 002212（9 天 5 板），封单 25.34 万手约 2.36 亿元</td></tr>
+<tr><td>赚钱效应</td><td class="num">37.7%</td><td>新浪 16:00 收评（涨跌中位数 −0.51%）</td></tr>
+<tr><td>内资主力</td><td class="num">净卖出 137.9 亿元</td><td>东方财富资金流 收盘口径；人工智能 −42 亿、计算机 −23.36 亿、半导体 −21.61 亿居前</td></tr>
+</tbody>
+</table>
+</div>
+<p><span class="pill p-watch">观点</span><b>地量弱修复，跌不动也涨不动。</b>依据：①成交 1.13 万亿创年内新低，上周五放量杀跌后恐慌抛售迅速衰竭，但增量资金未回流；②创业板指盘中一度涨超 1%、收盘仅 +0.23%，科创50 反而 −1.83%，权重科技与题材分化；③涨停 44 只表面较上周五 24 只近乎翻倍，但连板仅 6 只、晋级率 14%，情绪仍在冰点。全天强弱：权重红利（港口航运、中船系、油气）抗跌，贵金属、教育、影视院线、房地产、水产养殖杀跌。</p>
+</section>
+
+<!-- 二 -->
+<section id="s2" class="card">
+<h2>二、榜单个股 → 题材板块归类（一图看懂）</h2>
+<div class="tcap">收盘 15:00 / 榜单以涨停榜为主（财联社 44 只，不含 ST），辅以资金榜、人气榜、龙虎榜；盘后与龙虎榜截至 16:45</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>排名</th><th>名称·代码</th><th>收盘价(元)</th><th>当日涨幅</th><th>连板</th><th>所属题材·板块</th><th>上涨核心逻辑（事实 + 来源时点）</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>天融信</b> 002212</td><td class="num">9.32</td><td class="num up">+10.04%</td><td><span class="pill p-limit">3 连板（9天5板）</span></td><td><span class="tag t-sec">网络安全</span><span class="tag t-sec">量子科技</span></td><td>50 多家支付机构账户遭 AI 黑客入侵事件发酵（财联社 12-28），网安情绪高标；封单 2.36 亿、换手 22.28%</td></tr>
+<tr><td>2</td><td><b>长进光子</b> 688635</td><td class="num">157.27</td><td class="num up">+20.00%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-ai">光纤·特种光纤</span></td><td>前 11 月光纤制造利润 +6.6 倍（国家统计局 12-27）；科创板 20cm，成交 4.38 亿、换手 15.25%</td></tr>
+<tr><td>3</td><td><b>秦川机床</b> 000837</td><td class="num">14.62</td><td class="num up">+10.01%</td><td><span class="pill p-limit">3 天 2 板</span></td><td><span class="tag t-mach">工业母机</span></td><td>德国卡特尔局批准特斯拉收购埃马克部分资产（证券时报 12-28）+ 机床股业绩预增；主力净买 2.91 亿</td></tr>
+<tr><td>4</td><td><b>神州信息</b> 000555</td><td class="num">14.14</td><td class="num up">+10.04%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-sec">网络安全</span><span class="tag t-sec">信创</span></td><td>盘中最低 11.61 元（−9.65%）后“准地天板”；主力净买 7.68 亿居全市场第一（新浪 16:00）</td></tr>
+<tr><td>5</td><td><b>永鼎股份</b> 600105</td><td class="num">20.67</td><td class="num up">+10.01%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-ai">光通信</span><span class="tag t-ai">光纤光缆</span></td><td>光纤景气 + 光芯片供货 + 股份回购；午后两度炸板后回封，成交 25.25 亿、净买 7.65 亿</td></tr>
+<tr><td>6</td><td><b>通鼎互联</b> 002491</td><td class="num">12.31</td><td class="num up">+10.01%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-ai">光纤光缆</span></td><td>光纤光缆行业景气 + 生产基地投产 + 抗辐照光纤；年内涨幅超 105%，净买 3.99 亿</td></tr>
+<tr><td>7</td><td><b>安妮股份</b> 002235</td><td class="num">7.99</td><td class="num up">+10.06%</td><td><span class="pill p-limit">2 连板</span></td><td><span class="tag t-sec">网络安全</span><span class="tag t-sec">版权/防伪</span></td><td>13:10 后不到 4 分钟垂直涨停；防伪溯源 + 版权服务 + 行业智算业务标签；换手 21.97%、成交 9.12 亿</td></tr>
+<tr><td>8</td><td><b>榕基软件</b> 002474</td><td class="num">6.94</td><td class="num up">+9.98%</td><td><span class="pill p-limit">2 连板</span></td><td><span class="tag t-sec">网络安全</span><span class="tag t-sec">信创</span></td><td>网安板块分化中的二线接力；换手 27.27%、成交 9.31 亿；3 日涨幅偏离累计 20% 上龙虎榜</td></tr>
+<tr><td>9</td><td><b>浙江东方</b> 600120</td><td class="num">5.25</td><td class="num up">+10.06%</td><td><span class="pill p-limit">2 连板</span></td><td><span class="tag t-sec">量子科技</span><span class="tag t-rare">金控</span></td><td>回购股份注销 + 生命健康基金；封单 40.4 万手、换手仅 2.79%，缩量一字型承接</td></tr>
+<tr><td>10</td><td><b>华宏科技</b> 002645</td><td class="num">14.89</td><td class="num up">+9.97%</td><td><span class="pill p-limit">2 连板</span></td><td><span class="tag t-rare">稀土回收</span></td><td>中信证券上调 2026—2028 年氧化镨钕缺口至 1.1/1.8/2.8 万吨（12-28 报道）；区间 3 日 +20.96%</td></tr>
+<tr><td>11</td><td><b>梅雁吉祥</b> 600868</td><td class="num">2.89</td><td class="num up">+9.89%</td><td><span class="pill p-limit">2 连板</span></td><td><span class="tag t-nuke">电力</span><span class="tag t-nuke">核聚变</span></td><td>电力负荷攀升 + 锑银矿扩产 + BPO 并表；低价股补涨，换手 10.99%、成交 5.83 亿</td></tr>
+<tr><td>12</td><td><b>兰石重装</b> 603169</td><td class="num">6.28</td><td class="num up">+9.98%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-nuke">核聚变</span><span class="tag t-nuke">核电装备</span></td><td>2027 核聚变能科技与产业大会 2027-01-08 合肥召开（12-28）+ 核技术应用指导意见；收盘封单 20.19 万手</td></tr>
+<tr><td>13</td><td><b>中京电子</b> 002579</td><td class="num">13.94</td><td class="num up">+10.02%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-ai">PCB</span><span class="tag t-ai">算力硬件</span></td><td>PCB 环节资金承接最前，单日净流入 2.62 亿（东财资金榜 16:14）；成交 7.99 亿</td></tr>
+<tr><td>14</td><td><b>日发精机</b> 002520</td><td class="num">7.93</td><td class="num up">+9.99%</td><td><span class="pill p-limit">首板</span></td><td><span class="tag t-mach">工业母机</span></td><td>特斯拉并购埃马克 + 数控螺纹磨床 + 业绩扭亏；成交 3.91 亿、换手 7.08%</td></tr>
+<tr><td>15</td><td><b>国光电器</b> 002045</td><td class="num">12.83</td><td class="num up">+10.03%</td><td><span class="pill p-limit">首板</span><span class="badge b-cont">延续</span></td><td><span class="tag t-batt">消费电子</span><span class="tag t-batt">AI 硬件</span></td><td>新增：股权激励覆盖 216 人、授予价约市价 5 折 + 8 亿闲置募资补流（新浪财经个股异动分析 12-28）；换手 29.41%、净买 3.97 亿</td></tr>
+</tbody>
+</table>
+</div>
+<div class="card2 small">
+<b>榜单口径与榜外补充：</b>本表以财联社涨停榜（44 只，不含 ST/退市）为主，涨幅榜与资金榜补充。<b>未入表但同样涨停</b>：石大胜华 603026（44.98，+10.00%）、滨海能源 000695（10.43，+10.02%）、时代万恒 600241（7.33，+10.06%）、东尼电子 603595（31.55，+10.01%）、大金重工 002487（26.03，+10.02%）、万向德农 600371（11.46，+9.98%）、海陆重工 002255（7.26，+10.00%）、锡装股份 001332（22.22，+10.00%）、泰坦股份 003036（25.21，+9.99%）、杭州热电 605011（16.40，+9.99%）、宏和科技 603256（65.56，+10.00%）、海星股份 603115（36.52，+10.00%）、申科股份 002633（13.05，+10.03%）、立航科技 603261（43.34，+10.00%）、坤彩科技 603826（11.51，+10.04%）、乐凯胶片 600135（7.14，+10.02%）、科新发展 600234（17.71，+10.00%）、天地源 600665（2.54，+9.96%）。
+<br><b>触板炸板（涨幅榜口径）</b>：长飞光纤 601869 收 224.75（+7.59%，盘中 229.78 涨停）、新锐股份 688257 收 31.82（+15.58%，盘中 20cm）、麒麟信安 688152 收 37.48（+13.64%，盘中 20cm）、天邑股份 300504 收 18.77（+11.79%）、龙蟠科技 603906 收 15.94（+6.91%，盘中 2 连板 16.40）、至纯科技 603690 收 18.90（+6.96%）、金帝股份 603270 收 32.86（+5.80%）、三峡新材 600293 收 3.38（+1.50%）。
+<br><b>人气榜观察（盘前 08:48 同花顺/东财口径，仅圈定关注度）</b>：启明星辰、天融信、恒宝股份、格尔软件、电科网安、浙江东方、龙蟠科技、盛和资源、三六零、东信和平。其中启明星辰收涨后冲高回落、主力净卖 3.90 亿，恒宝股份收跌逾 7%——<b>人气榜第一不等于走势第一</b>。
+</div>
+<p><span class="pill p-watch">一句话归纳</span>这不是分散的个股行情，而是<b>“算力硬件超跌修复 + 安全主题高标抱团”</b>的双主线：15 只代表股中，光通信/光纤链 4 只、网安/量子 5 只、工业母机 2 只、核聚变/电力 2 只、稀土 1 只、消费电子 1 只；另有石大胜华等电池股、大金重工等风电股、万向德农等转基因股属于低位补涨与独立逻辑，而非主线扩散。</p>
+</section>
+
+<!-- 三 -->
+<section id="s3" class="card">
+<h2>三、题材归堆：6 大方向强弱排序</h2>
+<div class="grid2">
+<div class="card2">
+<h3><span class="pill p-good">强</span> 光通信 / 光纤 + PCB / 电子布（AI 算力硬件）</h3>
+<p class="small">涨停 8 只：长进光子、通鼎互联、永鼎股份、浙江众成、法尔胜、中京电子、宏和科技、海星股份；长飞光纤、至纯科技触板炸板。<br>
+资金：光纤光缆净流入 20.92 亿居首（14:15 口径）、光通信/5G +17.64 亿。板块指数涨幅：<span class="it">暂无/待更新</span>（以个股与资金口径替代）。<br>
+<b>强在</b>：8 只涨停 + 20cm 龙头 + 权重长飞光纤触板 + 资金净流入第一，是当日唯一有板块效应的方向。</p>
+</div>
+<div class="card2">
+<h3><span class="pill p-watch">中强</span> 网络安全 / 量子科技</h3>
+<p class="small">涨停 5 只（已核验：天融信、神州信息、安妮股份、榕基软件、浙江东方；另永信至诚亦涨停，媒体口径未逐一核验收盘价）；麒麟信安盘中 20cm 后收 +13.64%。<br>
+分化剧烈：证通电子、海能达跌停，吉大正元、宇信科技、国盾量子跌超 5%，启明星辰净卖 3.90 亿。<br>
+<b>强在</b>：全场最高标在此；<b>弱在</b>：后排出货、内部断档，属“龙头集中型”而非普涨。</p>
+</div>
+<div class="card2">
+<h3><span class="pill p-watch">中</span> 核聚变 / 核电 / 电力</h3>
+<p class="small">涨停 7 只：兰石重装、海陆重工、立航科技、泰坦股份、锡装股份、杭州热电、梅雁吉祥；电光科技 +5.74% 炸板。<br>
+催化：十三部门《核技术应用产业发展指导意见》（国原发〔2026〕14 号）+ 2027-01-08 合肥核聚变大会。<br>
+<b>特征</b>：低价小盘为主（兰石 6.28 元、梅雁 2.89 元），事件驱动脉冲，业绩关联弱。</p>
+</div>
+<div class="card2">
+<h3><span class="pill p-neu">中弱</span> 工业母机 / 机床</h3>
+<p class="small">涨停 3 只：秦川机床（3 天 2 板）、日发精机、申科股份；金帝股份 +5.80%、新锐股份 +15.58% 炸板。<br>
+催化：德国联邦卡特尔局批准特斯拉收购埃马克（EMAG）部分资产 + 机床股业绩预增。<br>
+<b>注意</b>：海外并购与 A 股公司暂无直接订单关系（金融界 11:40 点评），属映射型催化。</p>
+</div>
+<div class="card2">
+<h3><span class="pill p-neu">中弱</span> 固态电池 / 锂电材料</h3>
+<p class="small">涨停 3 只：石大胜华、滨海能源、时代万恒；龙蟠科技盘中 2 连板后炸板收 +6.91%，三峡新材触板收 +1.50%。<br>
+催化：前 11 月锂电出口额首破千亿美元 + 中信建投称 2026H2 固态电池政策脉络逐步清晰。<br>
+<b>特征</b>：早盘强、午后回落，龙头未守住涨停，持续性待观察。</p>
+</div>
+<div class="card2">
+<h3><span class="pill p-neu">弱</span> 稀土 / 低位补涨与防御</h3>
+<p class="small">稀土：华宏科技 2 连板、盛和资源快速冲高未封；中信证券上调镨钕缺口预测为支撑。<br>
+独立逻辑：万向德农（转基因）、大金重工（风电）、坤彩科技、乐凯胶片、天地源（地产重组）等。<br>
+上周五最强的稀土今日仅低开回升，<b>主线地位让位于光纤</b>。</p>
+</div>
+</div>
+</section>
+
+<!-- 四 -->
+<section id="s4" class="card">
+<h2>四、为什么会涨？——题材级驱动（当日真实催化）</h2>
+<div class="tcap">驱动信息截至 16:45；每条带来源与时点；无法确认者另置灰底块</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>驱动因素</th><th>具体内容</th><th>来源与时点</th></tr></thead>
+<tbody>
+<tr><td>产业数据（光纤）</td><td>前 11 个月光纤制造利润同比增长 <b>6.6 倍</b>、光缆制造 +1.7 倍，计算机通信和其他电子设备制造业利润 +1.0 倍——算力需求推动光纤光缆景气度回升</td><td>国家统计局 12-27 公布；21财经/新浪 12-28 12:37</td></tr>
+<tr><td>机构观点（光通信）</td><td>光大证券称光纤是数字基建“核心底座”，看好光通信全链条；多家机构发布看多报告，资金抄底前期调整筹码</td><td>光大证券 12-28（媒体转述，未见原文链接）</td></tr>
+<tr><td>海外并购（工业母机）</td><td>德国联邦卡特尔局批准特斯拉收购德国精密机床制造商埃马克（EMAG）集团部分资产；A股机床股同步披露业绩预增</td><td>证券时报 12-28；金融界 11:40 转述并提示“与A股公司尚无直接订单”</td></tr>
+<tr><td>安全事件（网安/量子）</td><td>财新/《中国新闻周刊》报道：50 多家第三方支付机构银企直联结算账户遭 AI 工具入侵，个别企业被盗划资金达数百万元，最近一次攻击发生在 12-24 夜间</td><td>财联社 12-28；网易/观点网 12-28 转述</td></tr>
+<tr><td>政策与会议（核聚变）</td><td>国家原子能机构等十三部门印发《核技术应用产业发展指导意见》（国原发〔2026〕14 号）；2027 核聚变能科技与产业大会 2027-01-08 在合肥召开，覆盖材料、装备、检测全链条</td><td>网易午评 12-28；财联社 10:33</td></tr>
+<tr><td>出口与产业（锂电）</td><td>前 11 月中国锂离子电池出口总额首次突破千亿美元；中信建投称 2026 年下半年固态电池术语分类、电解质标准、产业规划与安全规范共同构建产业化基础</td><td>格隆汇/新浪 12-28；中信建投研报 12-28（媒体转述）</td></tr>
+<tr><td>资金面</td><td>内资主力净卖 137.9 亿；结构上“卖应用买硬件”：光纤光缆 +20.92 亿（14:15）、光通信/5G +17.64 亿、固态电池 +15.66 亿；人工智能 −42 亿、计算机 −23.36 亿、半导体 −21.61 亿</td><td>东方财富资金流 12-28 收盘</td></tr>
+<tr><td>情绪与轮动</td><td>上周五放量杀跌（成交 1.23 万亿）后，今日缩量 919 亿至 1.13 万亿；主线由稀土/网安一日切换至光纤/机床/核聚变，属存量博弈“电风扇”行情</td><td>新浪 16:00 收评；腾讯行情 15:00</td></tr>
+<tr><td>外围与政策</td><td>美股圣诞休市（12-24 半日市后连续休市），外盘定价停在 12-24；证监会主席吴清带队走访央行、国资委、金融监管总局，共商稳市机制并谋划增量政策</td><td>新浪 12-28 早评；操盘必读 12-28 07:36</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>盘中与收盘的差异（全天视角）</h3>
+<ul class="clean small">
+<li><b>创业板冲高回落</b>：盘中一度涨超 1%（最高 2212.06），收盘仅 +0.23%，午后随科创50（−1.83%）走弱。</li>
+<li><b>光纤午后加速</b>：长飞光纤早盘直线涨停（229.78 元）后炸板，收盘 +7.59%；永鼎股份午后两度炸板再回封，说明分歧中有承接。</li>
+<li><b>网安午后二次拉升</b>：安妮股份 13:10 前还跌超 1%，随后 4 分钟内垂直涨停；神州信息则从 −9.65% 拉至涨停，属“准地天板”。</li>
+<li><b>早盘强、尾盘弱的题材</b>：固态电池（龙蟠科技、三峡新材）、工业母机（金帝股份、新锐股份）均在盘中触板后炸板，收盘未封。</li>
+</ul>
+
+<div class="tbc"><b>待证实（不计入上涨核心逻辑）：</b>①特斯拉收购埃马克对 A 股机床公司订单的实际传导路径与金额，暂无公司公告确认；②光纤光缆具体涨价幅度与 2027 年长协价格，仅有行业利润数据、无价格数据；③50 多家支付机构被盗划金额与涉及上市公司名单，来源为财新报道、监管与公司均未逐一确认；④“光通信近 5 日仍净流出”等资金统计为自媒体口径，未获一手数据印证。</div>
+</section>
+
+<!-- 五 -->
+<section id="s5" class="card">
+<h2>五、每只股票“为什么涨”逐一点评</h2>
+<p class="small muted">标注规则：<span class="badge b-new">新增</span> 表示相对 memory.md 已推送清单有新增催化；<span class="badge b-cont">延续</span> 表示此前已拆解，仅写新增信息。</p>
+
+<h3>主线高标</h3>
+<ul class="clean">
+<li><b>天融信 002212</b> <span class="badge b-cont">延续分析</span> <span class="pill p-limit">涨停</span><br>新增：晋级第 3 个连续涨停（9 天 5 板），封单 2.36 亿、换手 22.28%，成为全场唯一 3 板；龙虎榜营业部净买 2.52 亿。涨停属题材 beta（AI 黑客攻击事件）+ 高标抱团，无新增公告级利好。</li>
+<li><b>长进光子 688635</b> <span class="badge b-new">新增</span> <span class="pill p-limit">涨停</span><br>20cm 首板，科创板特种光纤标的；行业利润 +6.6 倍是板块级催化，个股无公告，属“超跌 + 小流通 + 高弹性”的资金选择（流通市值 29.73 亿）。</li>
+<li><b>神州信息 000555</b> <span class="badge b-cont">延续分析</span> <span class="pill p-limit">涨停</span><br>新增：日内“准地天板”，主力净买 7.68 亿居全市场第一，龙虎榜因日涨幅偏离 7%、振幅 15% 上榜；网安 + 信创双标签，是板块中最强的资金承接标的。</li>
+</ul>
+
+<h3>主线跟风与补涨</h3>
+<ul class="clean">
+<li><b>永鼎股份 600105</b> <span class="badge b-new">新增</span>：光通信 + 光芯片供货 + 回购，两度炸板回封，成交 25.25 亿，净买 7.65 亿——分歧最大但承接也最强。</li>
+<li><b>通鼎互联 002491</b> <span class="badge b-new">新增</span>：光纤光缆 + 抗辐照光纤 + 生产基地投产；年内涨幅已超 105%，属趋势加速型。</li>
+<li><b>中京电子 002579</b> <span class="badge b-new">新增</span>：PCB 环节资金流入第一（2.62 亿），上游电子布（宏和）、下游整机同步进钱，位置居中。</li>
+<li><b>安妮股份 002235</b> <span class="badge b-new">新增</span>：2 连板，防伪溯源 + 版权 + 行业智算，题材接力属性强、缺业绩验证；换手 21.97%。</li>
+<li><b>榕基软件 002474</b> <span class="badge b-cont">延续分析</span>：2 连板，网安二线接力，换手 27.27%，筹码交换剧烈。</li>
+<li><b>浙江东方 600120</b> <span class="badge b-cont">延续分析</span>：2 连板，量子科技 + 金控标签，封单 40.4 万手而换手仅 2.79%，属低位缩量连板。</li>
+<li><b>秦川机床 000837</b> <span class="badge b-new">新增</span>：3 天 2 板，工业母机龙头，主力净买 2.91 亿，成交 27.77 亿为机床板块最大。</li>
+<li><b>日发精机 002520</b> <span class="badge b-new">新增</span>：首板，数控螺纹磨床 + 业绩扭亏，属母机方向的弹性补涨。</li>
+<li><b>兰石重装 603169</b> <span class="badge b-cont">延续分析</span>：核聚变 + 核电装备，收盘封单 20.19 万手；较 12-18 首板时的催化（合肥大会）为同一逻辑的二次发酵。</li>
+<li><b>梅雁吉祥 600868</b> <span class="badge b-cont">延续分析</span>：2 连板，电力 + 锑银矿 + BPO 并表，低价小盘补涨，换手 10.99%。</li>
+<li><b>华宏科技 002645</b> <span class="badge b-cont">延续分析</span>：新增：2 连板 + 中信证券上调镨钕缺口预测；稀土回收逻辑从“反制筹码”转向“供需缺口”。</li>
+<li><b>国光电器 002045</b> <span class="badge b-cont">延续分析</span>：新增：股权激励（216 人、授予价约市价 5 折、2027—2028 扭亏考核）+ 8 亿闲置募资补流（新浪财经个股异动分析 12-28）；换手 29.41%、净买 3.97 亿。此前 12-08 至 12-21 曾 10 天 6 板，12-22/23 两连跌停，属高波动人气股。</li>
+</ul>
+<p class="small muted">无个股专属催化的（永鼎、通鼎、中京、安妮、榕基、浙江东方）本质是“随题材情绪 + 资金选择”，不应视为公司基本面变化。</p>
+</section>
+
+<!-- 六 -->
+<section id="s6" class="card">
+<h2>六、重点拆解：当日最强个股——天融信 002212（9 天 5 板 / 3 连板）</h2>
+
+<h3>1. 它是什么公司</h3>
+<p>天融信科技集团股份有限公司（002212），主营<b>网络安全 + 智算云</b>两大板块，以防火墙起家，产品覆盖边界安全、数据安全、云安全与智算云，客户以政企、关基行业为主，是国内网安行业老牌厂商之一。基本面仍在承压：2026 年前三季度营业收入 <b>8.50 亿元（−29.28%）</b>、归母净利润 <b>−4.85 亿元（亏损同比扩大 106.01%）</b>、扣非 −5.03 亿元、毛利率 56.10%、研发费用 4.90 亿元（费用率 57.63%）、经营现金流 −6.07 亿元（三季报 10-28 披露；新浪/网易 12-26 复核）。</p>
+
+<h3>2. 上涨的直接催化剂与逻辑链</h3>
+<p><b>逻辑链：</b>AI 黑客攻击支付机构账户（安全事件）→ 数据安全 / AI 安全需求预期抬升 → 网安板块情绪修复 → 公司“用 AI + 护 AI”全栈产品与后量子密码标签 → 资金选择唯一高标抱团。</p>
+<ul class="clean small">
+<li><b>事件源</b>：财新/《中国新闻周刊》报道 50 多家第三方支付机构银企直连结算账户遭 AI 工具入侵，个别被盗划数百万元，最近一次发生在 12-24 夜间（财联社 12-28 转述）。</li>
+<li><b>时间线</b>：12-16 起启动，12-24、12-25 连续涨停（12-25 为 8 天 4 板），12-25 晚间公司公告提示“后量子密码算法标准尚未发布、暂无相关产品收入”，12-28 早盘回封、走出 9 天 5 板并晋级 3 连板，收盘封单 25.34 万手约 2.36 亿元。</li>
+<li><b>区间表现</b>：12-16 至 12-28 的 9 个交易日内 5 个涨停，累计涨幅约 47%（第一财经 12-28）；当日成交 24.06 亿元、换手 22.28%，总市值 109.93 亿元。</li>
+</ul>
+
+<h3>3. 上涨的“助攻”因素</h3>
+<ul class="clean small">
+<li><b>题材共振</b>：网络安全 + 量子科技双标签，恰逢板块从“题材扩散”收缩为“高标抱团”，龙头稀缺性溢价。</li>
+<li><b>筹码与资金</b>：流通市值约 108.75 亿，规模适中；龙虎榜显示买卖居前营业部合计净买入 <b>2.52 亿元</b>（券商中国 12-28 14:41，上榜理由：3 日涨幅偏离累计 20% + 日涨幅偏离 7%）。</li>
+<li><b>板块配合</b>：神州信息“准地天板”净买 7.68 亿、安妮股份与榕基软件 2 连板，形成梯队支援；但证通电子、海能达同日跌停，说明支援是“点状”的。</li>
+</ul>
+
+<h3>4. 必须提示的风险（客观）</h3>
+<ul class="clean small">
+<li><b>业绩与股价严重背离</b>：前三季亏损 4.85 亿且同比扩大，营收下滑 29.28%，当前市值 110 亿对应的估值缺乏盈利支撑。</li>
+<li><b>题材已被公司自行“降温”</b>：12-25 晚公告明确后量子密码<b>暂无产品收入</b>，AI 安全业务收入占比亦未披露；若后续监管问询或再次异动公告，情绪可能快速反转。</li>
+<li><b>高位分歧</b>：9 天 5 板、换手 22.28%、成交 24 亿，属高位巨量换手；连板梯队仅 6 只、晋级率 14%，一旦断板缺少承接。</li>
+<li><b>研报与评级</b>：<span class="it">暂无/待更新</span>（截至 16:45 未取得针对本次行情的机构评级原文）；即便有评级，<b>评级≠立刻上涨</b>。</li>
+</ul>
+
+<div class="card2">
+<h3 style="margin-top:0">次强拆解：长进光子 688635（20cm，光通信弹性龙头）</h3>
+<p class="small">武汉长进光子技术股份有限公司，科创板特种光纤企业，核心产品<b>掺稀土光纤</b>（激光器、光放大器核心光学材料），国家级专精特新“小巨人”，由华中科技大学教授李进延创立，股东含哈勃投资、中移基金。2026-05-27 上市首日收 659.99 元（+1510%），今日收 157.27 元，<b>较首日收盘仍低约 76%</b>，属深度回撤后的超跌反弹；总市值 147.31 亿、流通市值仅 29.73 亿，换手 15.25%、成交 4.38 亿。<br>
+<b>催化</b>：前 11 月光纤制造利润 +6.6 倍（12-27）+ 算力需求 + 板块超跌。<br>
+<b>风险</b>：①上市半年即更换审计机构，前任立信发函反对（12-05 公告，12-11 报道）；②招股书与报道提及核心产品价格持续下滑；③次新股解禁：按上市后 12 个月限售安排推算，2027-05 前后起陆续解禁（推算，非公告口径）；④流通盘小、20cm 波动，单日换手 15% 说明筹码不稳。</p>
+</div>
+</section>
+
+<!-- 七 -->
+<section id="s7" class="card">
+<h2>七、盘后增量信息（收盘后至 16:45）</h2>
+<div class="tcap">交易所龙虎榜 12-28 16:26 起陆续披露；未覆盖个股标注“待公布”</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>事件</th><th>内容</th><th>来源与时点</th><th>对次日影响（1 句）</th></tr></thead>
+<tbody>
+<tr><td>龙虎榜</td><td>天融信因 3 日偏离 20% + 日偏离 7% 上榜，营业部净买 2.52 亿；神州信息因日涨幅偏离 7%、振幅 15% 上榜；华宏科技、榕基软件因 3 日偏离 20% 上榜；二六三（−10.03%）、凯莱英（−10.00%）、海能达（−9.96%）、汇金股份（−16.34%）因跌幅偏离上榜</td><td>交易所 12-28 16:26；券商中国 14:41</td><td>高标能否续板，取决于营业部资金次日是否继续净买</td></tr>
+<tr><td>稳市政策</td><td>证监会主席吴清带队分别赴央行、国资委、金融监管总局，就完善资本市场稳市机制、深化投融资综合改革交流，各方将“实施好存量政策，谋划出台更多增量政策”</td><td>操盘必读 12-28 07:36（周末消息）</td><td>封杀指数下行空间，利好宽基 ETF 与权重红利</td></tr>
+<tr><td>司法规范</td><td>最高法发布 6 件维护金融安全专题指导性案例（286—291 号），涉及非法经营、金融机构破产清算、上市公司退市、操纵市场行政处罚等</td><td>最高法 12-28 15:08</td><td>中长期强化退市与操纵打击，短线对 ST/问题股偏空</td></tr>
+<tr><td>外围变量</td><td>特朗普表态不签署芯片出口管制法案，按规则到期将自动生效；中方反制措施待观察</td><td>新浪 12-28（表舅是养基大户专栏）；早评 12-28</td><td>半导体、算力链次日波动放大，国产替代与稀土仍有反复</td></tr>
+<tr><td>退市与尾部风险</td><td>山鹰国际第 17 个交易日收盘低于 1 元、一字跌停 0.47 元（封单 978.5 万手），公司预计 12-31 收盘触及终止上市；中公教育盘中跌破 1 元（最低 0.92）；天普股份 6 连阴、6 日累计 −46.84%</td><td>新浪 12-28 15:00；金融界 15:46</td><td>问题股、ST 板块继续承压，注意持仓被动风险</td></tr>
+<tr><td>次日日程</td><td>12-29（周二）为本周第二个交易日；本周约 575 亿元解禁压力（媒体口径）；新股申购/上市安排 <span class="it">暂无/待更新</span></td><td>新浪 16:00 收评</td><td>关注解禁比例高的题材股，警惕高位放量</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbc"><b>龙虎榜待公布/暂无：</b>截至 16:45，交易所仅披露部分个股（涨幅/振幅/跌幅偏离类），长进光子、通鼎互联、永鼎股份、秦川机床等当日涨停股的完整席位明细<b>尚未全部披露</b>，本文不推测席位结构；机构专用席位数据以交易所次日完整榜单为准。</div>
+</section>
+
+<!-- 八 -->
+<section id="s8" class="card">
+<h2>八、风险提示（当日榜单需注意的 4 点）</h2>
+<ul class="clean">
+<li><span class="pill p-bad">高标分歧</span> <b>唯一高标、断板即缺承接。</b>连板股仅 6 只、连板晋级率 14.28%，三连板及以上只有天融信 1 只；上周五 4 连板的广东鸿图今日高开低走、盘中触及跌停（收 10.35，−2.91%），爱丽家居、大庆华科跌停——高位股兑现路径已经演示过一遍。</li>
+<li><span class="pill p-var">地量反弹</span> <b>1.13 万亿的“缩量封板”含金量有限。</b>成交创 2025-06-20 以来新低、炸板 16 只（炸板率 27%），光纤、机床、核聚变三条线均属超跌脉冲，一日一切；缩量下的封板稳定性差，次日高开低走概率不低。</li>
+<li><span class="pill p-watch">基本面脱节</span> <b>涨幅与业绩不匹配是普遍现象。</b>天融信前三季亏损 4.85 亿且已自证后量子零收入；长进光子上市半年换审计、股价较首日 −76%；国光电器靠股权激励与补流，非主营改善。题材定价一旦退潮，回撤幅度通常大于指数。</li>
+<li><span class="pill p-var">外部与筹码</span> <b>外围与解禁双重扰动。</b>芯片法案到期自动生效、中方反制节奏未定；现货黄金失守 3600 美元压制贵金属；本周约 575 亿解禁 + 山鹰国际/中公教育等面值退市案例，尾部风险仍在释放。</li>
+</ul>
+<div class="notice" style="margin-top:12px"><b>特别提示：</b>涨停与高涨幅不等于推荐。A股实行 T+1 交易，当日涨停不代表次日可卖出获利，追高存在明显的隔日风险；连板高度越高、换手越大，隔日波动越剧烈。</div>
+</section>
+
+<footer>
+<p><b>数据来源：</b>东方财富（涨停榜/资金流/龙虎榜）、同花顺问财与同花顺人气榜（仅圈定范围）、巨潮资讯与交易所披露（公告与龙虎榜）、东方财富研报中心/慧博投研/烽火研报（研报）、第一财经、财联社、金十、华尔街见闻、新浪财经、21财经、金融界、券商中国、雪球（社区观点，非事实）。所有引用均在正文标注来源与时点。</p>
+<p><b>数据说明：</b>①空值规则：取不到的数据统一写“暂无/待更新”，不估算、不编造；②待证实规则：无法从一手源核实的传闻只进灰底“待证实”块，不写入上涨核心逻辑；③龙虎榜规则：16:45 前未完整披露的标“龙虎榜待公布/暂无”；④收盘口径：所有行情为 2026-12-28 15:00 收盘数据，非盘中快照；⑤涨停板制度：主板 ±10%、创业板/科创板 ±20%、北交所 ±30%、ST 股 ±5%；⑥双源差异：涨停家数 44（不含 ST）与 53—54（含 ST）、跌停 46 与 60，均已在正文标注“两源分歧”。</p>
+<p><b>免责声明：</b>本文为公开信息整理与逻辑分析，非投资建议；涨停与高涨幅不等于推荐，追高需谨慎；个股价格与涨幅以收盘数据及公开报道为准，未核实处注明“暂无”；股票有风险，投资需谨慎。</p>
+<p><b>再次提示：</b>行情为 15:00 收盘数据，非盘中快照；盘后信息与龙虎榜截至 16:45，临近次日开盘可能变动。memory.md 已读取（含 2026-12-14 至 2026-12-25 共 8 期记录），本次已按去重规则对重复标的标注“延续分析”。</p>
+<p class="small">AI生成</p>
+</footer>
+
+</div>
+</body>
+</html>
